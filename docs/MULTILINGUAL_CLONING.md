@@ -32,9 +32,25 @@ FLEURS (CC-BY-4.0) + LCV, 500 rows/language (1.3–1.4 h each; 7.1 h total), ASC
 - **Model:** init from our published 7m-LCV; new model config with `n_bins=1024`, new tokenizer; **`reset_text_embedding: true`**; lr **2e-4**, warmup 500, 1500 steps, batch 8×8; flow/drifting objective same; run `/data/runs/pocket_multi_ipa_7m`.
 - **Eval:** FLEURS test: ref = first utterance, target = second utterance, 20 speakers/language; IPA target; ASR Whisper large-v3 → CER (zh/yue/ta) / WER (ms/en); ECAPA/WavLM to ref; UTMOS22/v2.
 
-## 4. Results
+## 4. Results — honest negative at 500–1000 steps
 
-*(appended after run; baseline = English 7m with ASCII; ASCII s500; IPA model checkpoints.)*
+**Baseline / earlier runs (Whisper large-v3, FLEURS test 20 speakers/lang):**
+
+| Run | Mandarin CER | Cantonese CER | Tamil CER | Malay WER | English WER | Real UTMOS22 |
+|---|---:|---:|---:|---:|---:|---:|
+| English 7m-LCV, ASCII front-end | 1.00 | 1.00 | 1.00 | .893 | .340 | 2.35–2.92 |
+| ASCII multilingual s500 (500 steps, English tokenizer) | 1.00 | 1.00 | 1.00 | .860 | .403 | 1.56–2.37 |
+
+**IPA+tone + new tokenizer (reset text embedding, lr 2e-4, 19 h, from our 7m-LCV):**
+- s500: Tamil quick ASR = “I'm sorry / Thank you”; training continued.
+- s1000: quick held-out check (3 speakers/language) Whisper heard: Mandarin → “City tour / Thank you / ありがとうございました”; English → “是的 是的 / Thank you”; Malay → “I felt like selber / Thank you / Remember, remember”. **Not intelligible in the target languages; not a usable multilingual cloner.** Training was stopped at 1000–1020 (valid loss 1.1041; 500: 1.1527).
+- **Conclusion:** following the IPA+tone + tokenizer-reset recipe is necessary but **not sufficient**: the Thai 7M used a 24-layer teacher, ~293 h and 45k/100k-step pruning/distillation; gabrione's 24-layer IPA model used 15k steps on MLS/FLEURS/CV from the English 24-layer. A 7m English model with a fresh random text embedding cannot learn five languages from 19 h in 1000 steps. **We do not publish a multilingual checkpoint yet.** The listening page shows the raw step-1000 clips only for transparency.
+
+**What would actually work (next):**
+1. Extend the **gabrione 24-layer IPA teacher** (CC-BY-4.0, 14 languages, tokenizer 4000; byte fallback carries tone digits) with zh/yue/ta/ms + replay; stage training, keep best valid; 1–2k-step stages first.
+2. Prune/distill to 7M per Thai recipe: teacher-answer cache → 8-layer×224 backbone (45k steps) → 7M head (100k steps) + Kyutai 2.6M decoder; days of L4 (not a simple cut).
+3. Cheaper parallel: Chinese-only teacher (Kokoro-82M-v1.1-zh / FLEURS-zh + Cantonese teacher) → 7m distillation; Tamil from our Tamil teacher; Malay from our Malay G2P + teacher; then merge via IPA tokenizer.
+4. Hokkien/Singlish: not covered; Hokkien G2P/corpus can be a later stage; Singlish needs consented TTS data.
 
 ## 5. Limits and next
 
