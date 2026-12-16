@@ -86,6 +86,11 @@ under "Not yet demonstrated".
   cloning requires hours/hundreds of speakers, phoneme-level forced alignment,
   consistent/joint training, and WER/UTMOS gates; possibly a larger decoder or
   a permitted real-cloning teacher.
+- **Consented publication:** the project owner's 7.45 s/15.15 s reference clips
+  and reference-vs-clone comparison are published at their explicit request in
+  `samples/user_voice/`; the full raw recording remains private. Do not
+  impersonate or reuse the voice; research preview, non-commercial; removal on
+  request.
 - **A working cloning path exists, but not in our 8M package.** External Kyutai
   Pocket TTS small models (`english_18m/7m/2m_2026-10`, MIT code, CC-BY-4.0
   gated weights) clone real speakers on our harness: LCV ECAPA normalized

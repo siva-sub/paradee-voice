@@ -95,6 +95,25 @@ Pocket TTS benchmark results (`results/eval_pocket_{2m,7m,18m}_report.json`,
   redistributed**; code is MIT; not our 8M ONNX package. The user's private
   voice clones remain unpublished. See Phase-6 report.
 
+## User's own consented voice comparison (published 2026-12-16)
+
+At the project owner's explicit request, the reference clips and clone
+comparison for their own voice are now public:
+
+- `samples/user_voice/` (GitHub + HF model repo + HF Space gallery): 7.45 s and
+  15.15 s reference clips, same-words clones (our fine-tuned 7m-LCV, official
+  Pocket TTS 7m/18m), held-out-sentence clones, reference→clone single files,
+  and `comparison.html`.
+- Terms/consent: reference recording of the project owner, published for
+  research comparison only; do **not** impersonate or reuse this voice,
+  including for training third-party voice-cloning models; samples/weights are
+  research preview, non-commercial (CC-BY-NC-4.0); removal on request. The full
+  raw recording and unrelated private artifacts are **not** published.
+- Public pages: https://github.com/siva-sub/paradee-voice/tree/main/samples/user_voice
+  and https://huggingface.co/spaces/sivasub987/paradee-voice-demo.
+- Docs updated: [PRIVATE_VOICE_TEST.md](PRIVATE_VOICE_TEST.md),
+  [LICENSING.md](LICENSING.md), [THIRD_PARTY_NOTICES.md] (repo root).
+
 ## Phase-7 our own fine-tune (2026-12-16)
 
 Added [PHASE7_OWN_FINETUNE.md](PHASE7_OWN_FINETUNE.md), configs
@@ -110,7 +129,9 @@ user private clips `samples/private_voice/ours7m_s250/` are not published.
 
 ## What is **not** published
 
-- The user's private voice recording, its derived clips, or any clone of it.
+- The **full raw** user voice recording and unrelated private artifacts (the
+  short reference clips and clone comparison are now published with explicit
+  consent in `samples/user_voice/`; do not impersonate or reuse the voice).
 - LibriTTS-R raw audio, speaker identities/transcripts beyond metadata, or any
   real-speaker clones.
 - Real-audio-trained checkpoints from Phase 4 (they failed intelligibility;
@@ -120,9 +141,10 @@ user private clips `samples/private_voice/ours7m_s250/` are not published.
   cloned upstream research repositories (`vendor/`). Selected evidence reports
   are included; the full local results remain in the working project/volume.
 - Any commercial-clean release: this is the **research-only** track.
-- Any Pocket TTS weights or voice-cloning assets; only links, code and our CC0
-  reference demo outputs are published. The user's private Pocket TTS clones
-  (`samples/private_voice/pocket_*`) are not published.
+- Any Pocket TTS weights or voice-cloning assets; only links, code, our CC0
+  reference demo outputs and the consented user-voice comparison
+  (`samples/user_voice/`) are published. Other private clips
+  (`samples/private_voice/`) are not published.
 
 ## Verification performed
 

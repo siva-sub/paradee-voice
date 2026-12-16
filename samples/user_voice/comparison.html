@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User reference vs clone — Paradee Voice</title>
+<style>
+ body{font-family:ui-sans-serif,system-ui,sans-serif;background:#0f1020;color:#f2f2fb;max-width:980px;margin:0 auto;padding:32px 18px 70px;line-height:1.5}
+ h1{font-size:1.9rem;margin:0 0 4px} h2{margin-top:36px;font-size:1.28rem;color:#dcdcff} h3{margin:18px 0 6px;font-size:1.02rem;color:#c9caff}
+ .card{background:#181a33;border:1px solid #2d2f58;border-radius:14px;padding:16px;margin:14px 0}
+ .good{background:#1a2e24;border:1px solid #3d7a57;color:#d6ffe6;padding:12px 16px;border-radius:12px;margin:16px 0}
+ .warn{background:#3a2a18;border:1px solid #8a6a2f;color:#ffe2a6;padding:12px 16px;border-radius:12px;margin:16px 0}
+ .muted{color:#b7b9d6} audio{width:100%;margin-top:6px} code{font-family:ui-monospace,monospace;font-size:.88rem}
+ a{color:#aeb0ff} table{border-collapse:collapse;width:100%;margin-top:10px;font-size:.92rem} th,td{border-bottom:1px solid #2d2f58;padding:7px 6px;text-align:left}
+ .row{display:grid;grid-template-columns:1fr 1fr;gap:14px} @media(max-width:720px){.row{grid-template-columns:1fr}}
+ .label{font-weight:600;margin-top:8px} .small{font-size:.85rem;color:#b7b9d6}
+</style></head><body>
+<h1>User reference vs clone comparison</h1>
+<p class="muted">Project owner's own voice · consented publication for research comparison · generated 2026-12-16</p>
+<div class="good"><strong>Consented reference.</strong> This is the project owner's own voice recording, provided for testing and now published at their explicit request so the reference and clones can be compared side by side. Only the 7.45 s and 15.15 s reference clips and the comparison clones are published; the full raw recording remains private. Do not impersonate or reuse this voice; research preview, non-commercial (CC-BY-NC-4.0). Removal on request.</div>
+
+<h2>1. Same words as the reference — the fairest comparison</h2>
+<p class="muted">The reference audio was transcribed with Whisper large-v3, and the clones were generated from that exact transcript using the same reference. Compare words, timing, timbre and prosody directly.</p>
+<div class="good"><strong>Reference 7.45 s transcript:</strong> “writing the Jest test for components. Agency, writing the docs. All running at the same time, it feels less like pair programming”<br>
+<strong>Extended reference 15.15 s transcript:</strong> “writing the Jest test for components, agency writing the docs, all running at the same time, it feels less like pair programming, not the usual spaghetti code we sometimes get from v0 or fast prototyping. Has anyone else tried this multi-agency”</div>
+
+<h3>1a. Our own fine-tuned checkpoint — 7m-LCV (step 250)</h3>
+<p class="muted">Our own trained checkpoint (fine-tuned Pocket TTS 7m on 628 LCV train voices / 2.32 h; no user voice). User metrics on held-out sentences: ECAPA .277 (normalized .406; anchor .612), WavLM .838, WER 5.14%, UTMOS22 4.187.</p>
+<div class="row">
+ <div class="card"><div class="label">Reference (7.45 s)</div><audio controls src="reference_7p45s.wav"></audio></div>
+ <div class="card"><div class="label">Our clone — fine-tuned 7m-LCV, same words (6.80 s)</div><audio controls src="our_7m_lcv_samewords.wav"></audio></div>
+</div>
+<div class="card"><div class="label">Reference → our same-words clone, one file</div><audio controls src="05_samewords_ref_then_our_7m_lcv.wav"></audio></div>
+
+<h3>1b. Best private clone — external Pocket TTS 18m with 15.15 s reference</h3>
+<p class="muted">Official Kyutai Pocket TTS 18m (external, not trained by us) with the 15.15 s concatenated reference. Held-out-sentence metrics: ECAPA .366 (normalized ≈.563), WavLM .945, WER 5.14%, UTMOS22 4.042.</p>
+<div class="row">
+ <div class="card"><div class="label">Extended reference (15.15 s)</div><audio controls src="reference_15p15s_concat.wav"></audio></div>
+ <div class="card"><div class="label">Official 18m clone, same words (12.72 s)</div><audio controls src="official_18m_15p15s_samewords.wav"></audio></div>
+</div>
+<div class="card"><div class="label">Extended reference → official 18m same-words clone, one file</div><audio controls src="06_samewords_ref15_then_official18m.wav"></audio></div>
+
+<h3>1c. Official baselines, same 7.45 s reference and words</h3>
+<div class="row">
+ <div class="card"><div class="label">Official 7m clone (same words)</div><audio controls src="official_7m_7p45s_samewords.wav"></audio></div>
+ <div class="card"><div class="label">Official 18m clone (same words)</div><audio controls src="official_18m_7p45s_samewords.wav"></audio></div>
+</div>
+<div class="card"><div class="label">Reference → official 7m</div><audio controls src="07_samewords_ref_then_official7m.wav"></audio></div>
+<div class="card"><div class="label">Reference → official 18m</div><audio controls src="08_samewords_ref_then_official18m.wav"></audio></div>
+
+<h2>2. Held-out sentence (all clones say the same unseen sentence)</h2>
+<p class="muted">Clone sentence: “As of August 2015, there were 169 proposed targets for these goals and 304 proposed indicators to show compliance.” The reference words differ; compare timbre only.</p>
+<div class="row">
+ <div class="card"><div class="label">Reference (7.45 s)</div><audio controls src="reference_7p45s.wav"></audio></div>
+ <div class="card"><div class="label">Our 7m-LCV clone (6.72 s)</div><audio controls src="our_7m_lcv_step250.wav"></audio></div>
+</div>
+<div class="card"><div class="label">Reference → our held-out clone</div><audio controls src="01_reference_then_our_7m_lcv.wav"></audio></div>
+<div class="row">
+ <div class="card"><div class="label">Extended reference (15.15 s)</div><audio controls src="reference_15p15s_concat.wav"></audio></div>
+ <div class="card"><div class="label">Official 18m clone (6.64 s)</div><audio controls src="official_18m_15p15s.wav"></audio></div>
+</div>
+<div class="card"><div class="label">Extended reference → best official clone</div><audio controls src="02_reference15s_then_official18m_best.wav"></audio></div>
+
+<h2>Summary</h2>
+<table><tr><th>Model</th><th>ECAPA same / norm</th><th>WavLM</th><th>WER</th><th>UTMOS22</th></tr>
+<tr><td>Our 7m-LCV (step 250) — our own</td><td>.277 / .406</td><td>.838</td><td>5.14%</td><td>4.187</td></tr>
+<tr><td>Official Pocket TTS 7m (7.45 s ref)</td><td>.282 / .415</td><td>.812</td><td>5.43%</td><td>4.215</td></tr>
+<tr><td>Official Pocket TTS 18m (7.45 s ref)</td><td>.336 / .510</td><td>.899</td><td>5.14%</td><td>4.042</td></tr>
+<tr><td>Official Pocket TTS 18m (15.15 s ref)</td><td>.366 / ≈.563</td><td>.945</td><td>5.14%</td><td>4.042</td></tr></table>
+<p class="small">Anchor same: .612 ECAPA; user real-diff floor .048. All clones are partial, not identity-grade. Same-words clones use the Whisper transcript of the reference; held-out metrics come from the 20-sentence protocol. Repo: https://github.com/siva-sub/paradee-voice · model card: https://huggingface.co/sivasub987/paradee-voice · gallery: https://huggingface.co/spaces/sivasub987/paradee-voice-demo · docs/PHASE6_POCKET_TTS.md, docs/PHASE7_OWN_FINETUNE.md, docs/PRIVATE_VOICE_TEST.md.</p>
+</body></html>

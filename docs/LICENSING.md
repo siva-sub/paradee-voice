@@ -57,6 +57,16 @@ Paradee Voice will be developed and released on **two licence tracks**:
 
 ---
 
+### 3e. Project owner's own voice comparison (published with consent, 2026-12-16)
+
+- Reference clips (7.45 s, 15.15 s) and clone comparison in `samples/user_voice/`
+  are the project owner's own consented recording, published at their explicit
+  request for research comparison. **Not** for impersonation or for training
+  third-party voice-cloning models; research preview, non-commercial
+  (CC-BY-NC-4.0 samples); removal on request. The full raw recording is not
+  published. Record consent in the project's provenance ledger; no third-party
+  voice or real-reader clone is included.
+
 ## 4. Datasets
 
 - **RPGForgeAI/librivox-character-voices** (Phase-5): 3,713 clips / 18.8 h;

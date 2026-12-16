@@ -6,9 +6,10 @@
 > trained **our own fine-tuned 7m-LCV checkpoint** on 628 LCV train voices
 > (Phase 6–7): it clones real speakers and the private test voice, at lower
 > WER/UTMOS than the base and with a smaller identity margin than an ideal
-> cloner. The external/derivative weights are not redistributed; private
-> voice/clones are not published. Details, metrics and negative results below
-> and in [`docs/`](docs/).
+> cloner. The external/derivative weights are not redistributed; the full raw
+> private recording is not published, while the consented reference and clone
+> comparison is public in [`samples/user_voice/`](samples/user_voice/). Details,
+> metrics and negative results below and in [`docs/`](docs/).
 
 Paradee Voice explores how far an **8M-parameter, fully-offline** extension of
 [Paradee-8M](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3) can go
@@ -51,6 +52,29 @@ real speakers, and a documented list of what failed.
      rejected, never read aloud.
 3. **A working `[speed]`/`[pause]`-capable offline clone API** (`ParadeeVoice`)
    and ONNX runtime are in this repo; see [Quickstart](#quickstart).
+
+## User reference vs clone (consented publication)
+
+The project owner provided their own voice for testing and explicitly asked for
+the reference + clone comparison to be public so others can hear it:
+
+- **Side-by-side page:** [`samples/user_voice/comparison.html`](samples/user_voice/comparison.html) (audio players; also in the HF Space gallery)
+- **Reference 7.45 s:** [`samples/user_voice/reference_7p45s.wav`](samples/user_voice/reference_7p45s.wav) · **15.15 s:** [`samples/user_voice/reference_15p15s_concat.wav`](samples/user_voice/reference_15p15s_concat.wav)
+- **Our own fine-tuned 7m-LCV, same words:** [`samples/user_voice/our_7m_lcv_samewords.wav`](samples/user_voice/our_7m_lcv_samewords.wav)
+- **Best private clone (external Pocket TTS 18m + 15.15 s ref), same words:** [`samples/user_voice/official_18m_15p15s_samewords.wav`](samples/user_voice/official_18m_15p15s_samewords.wav)
+- **Reference → our clone in one file:** [`samples/user_voice/05_samewords_ref_then_our_7m_lcv.wav`](samples/user_voice/05_samewords_ref_then_our_7m_lcv.wav)
+
+The reference was transcribed with Whisper large-v3 and clones are generated
+from that exact transcript, so words/timing/timbre can be compared directly.
+Metrics (held-out sentences): our 7m-LCV ECAPA .277 / normalized .406, WER
+5.14%, UTMOS22 4.187; official 18m + 15 s ref ECAPA .366 / ≈.563, WER 5.14%,
+UTMOS22 4.042; anchor .612 — partial, not identity-grade.
+
+**Consent/terms:** the project owner's own voice, published at their explicit
+request for research comparison only. Do **not** impersonate or reuse this
+voice, including for training third-party voice-cloning models; research
+preview, non-commercial (CC-BY-NC-4.0); removal on request. The full raw
+recording and unrelated private artifacts are not published.
 
 ## Our own fine-tuned real-cloning checkpoint (Phase 7)
 
@@ -95,7 +119,9 @@ evidence; benchmarked on our exact harness, they clone real speakers:
   `python run_pocket_demo.py --reference ... --text ...`.
 - The user's own voice is **partially cloned** for the first time: 18m + 15.15 s
   reference ECAPA .366 (≈.563 normalized; anchor .612), WER 5.14%, UTMOS22
-  4.042. Private clips are **not published**.
+  4.042. The consented reference clips and comparison clones are public in
+  [`samples/user_voice/`](samples/user_voice/); the full raw recording remains
+  private.
 - Quality trade-off: 7m/18m give WER 4.3–6.3% and UTMOS22 4.0–4.3 (base:
   1.4%/4.34). 7m is the best quality/size balance; 18m the best identity.
 - Pocket TTS is **external**: MIT code, CC-BY-4.0 gated weights, official
@@ -131,10 +157,12 @@ checkpoint is shipped. Full report: [`docs/PHASE5_LCV.md`](docs/PHASE5_LCV.md).
   not improve it (.199 / .073). It is intelligible and natural (WER 0.95%,
   UTMOS22 4.365) — which is exactly why ASR/UTMOS are not cloning gates.
 - **Our 8M package did not clone the private test voice.** The consented
-  own-voice recording (kept private, not in this repo) scored ECAPA −.034…+.014
-  with the base package. It is partially cloned by the external Pocket TTS path
-  (18m + 15.15 s ref ≈.563 normalized; 7m ≈.493) and by our fine-tuned 7m-LCV
-  (normalized .406); private clips not published.
+  own-voice recording scored ECAPA −.034…+.014 with the base package. It is
+  partially cloned by the external Pocket TTS path (18m + 15.15 s ref ≈.563
+  normalized; 7m ≈.493) and by our fine-tuned 7m-LCV (normalized .406). The
+  reference clips and comparison clones are published with consent in
+  [`samples/user_voice/`](samples/user_voice/); the full raw recording remains
+  private.
 - **Naive real-audio fine-tuning failed.** A 15-speaker / 240-utterance
   (~20 min) real corpus with approximate Whisper+G2P alignment was built; every
   real-decoder variant destroyed intelligibility (WER 46–153%, UTMOS22 1.2–1.6)
@@ -295,8 +323,9 @@ Next gates:
   research preview only, non-commercial (see [`LICENSE_WEIGHTS.md`](LICENSE_WEIGHTS.md)).
   This is the research-only track because of ECAPA/VoxCeleb-derived training and
   synthetic teacher provenance; it is **not** the commercial-clean track.
-- **Not included / not redistributed:** the user's private voice recording or
-  clones; LibriTTS-R audio or real-speaker clones; the ECAPA/WavLM/Whisper/
+- **Not included / not redistributed:** the full raw user voice recording and
+  unrelated private clips (the short consented reference clips and comparison
+  clips are public in `samples/user_voice/`); LibriTTS-R audio or real-speaker clones; the ECAPA/WavLM/Whisper/
   UTMOS evaluation models; any non-commercial teacher weights/outputs; upstream
   Kokoro voicepacks. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and
   [`docs/LICENSING.md`](docs/LICENSING.md).

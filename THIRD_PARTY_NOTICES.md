@@ -46,6 +46,15 @@ authors.
   official gated terms. Configs, scripts, logs/metrics and our CC0-reference
   demo output are published without weights.
 
+## Project owner's own voice (consented publication)
+
+- The 7.45 s and 15.15 s reference clips and reference-vs-clone comparison in
+  `samples/user_voice/` are the project owner's own recording, published at
+  their explicit request for research comparison. Do **not** impersonate or
+  reuse this voice, including for training third-party voice-cloning models;
+  research preview, non-commercial (CC-BY-NC-4.0); removal on request. The full
+  raw recording is not published. No third-party human voice is included.
+
 ## Training / evaluation tools (not shipped as model weights)
 
 - **SpeechBrain ECAPA-TDNN** (`speechbrain/spkrec-ecapa-voxceleb`) — Apache-2.0
