@@ -11,7 +11,20 @@
 > comparison is public in [`samples/user_voice/`](samples/user_voice/). Details,
 > metrics and negative results below and in [`docs/`](docs/).
 >
-> **Latest (16 Dec 2026): compact target-voice cloning + mechanics.** Our own
+> **Latest (16 Dec 2026): echo on cloning page traced to Breeze reference audio.**
+> Breeze short target refs UTMOS22 1.99–3.61 and direction refs 1.66–3.77 were
+> reverberant; Pocket clones inherited the echo. v3 was 4.07–4.45; clean user
+> 15 s clone 4.187. Echoey refs removed from the public clean gallery
+> ([`samples/compact_clone_clean/`](samples/compact_clone_clean/)); old
+> `samples/compact_clone/` is withdrawn. Target adaptation used those echoey
+> refs and must be re-run with a UTMOS22≥3.8/UTMOSv2≥2.6/ASR gate. Report:
+> [`docs/ECHO_REGRESSION_AND_REFERENCE_QUALITY.md`](docs/ECHO_REGRESSION_AND_REFERENCE_QUALITY.md).
+> The clean gallery uses Breeze long refs (UTMOS 3.74–4.40), official 18m long
+> clones (4.13–4.41), our 7m-LCV newsreader long clone (4.40/3.64), and the user
+> 15 s demo; identity/mechanics/levers remain in
+> [`docs/COMPACT_CLONING_AND_DIRECTION.md`](docs/COMPACT_CLONING_AND_DIRECTION.md)
+> and [`docs/LITERATURE_COMPACT_CLONING_AND_DESIGN.md`](docs/LITERATURE_COMPACT_CLONING_AND_DESIGN.md).<br><br>
+> **Target-voice cloning + mechanics:** Our own
 > **Pocket 7m-LCV** clones Breeze target references (old storyteller ECAPA .51,
 > newsreader .46; official 18m .62/.48; unseen designed voices .39–.60), while
 > the 8M style-vector base stays .00–.17. Longer 10–14 s references help some
