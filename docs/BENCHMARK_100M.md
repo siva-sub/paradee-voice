@@ -29,6 +29,8 @@ other codecs. No 100M-class model is shipped; our published model is the 7m-LCV
 |---|---|---:|---:|
 | **Our 7m-LCV** | 16.6M total / CC-BY-4.0 | .457 / .523 | .936 / .895 |
 | Our clean s500 (LCV+5 long refs) | 16.6M / CC-BY-4.0 | .456 / .521 | .937 / .897 |
+| Our LibriTTS s500 (LCV+LibriTTS 7.1 h, step 500) | 16.6M / CC-BY-4.0 | .446 / .506 | .933 / .883 |
+| Our LibriTTS s1500 (best valid; step 1500) | 16.6M / CC-BY-4.0 | .409 / .456 | .918 / .848 |
 | **Pocket 100M** | 100M / CC-BY-4.0 gated | **.552 / .656** | **.945 / .918** |
 | open-Supertonic 2 | 114.5M / OpenRAIL-M | .201 / .163 | .856 / .672 |
 
@@ -40,6 +42,8 @@ other codecs. No 100M-class model is shipped; our published model is the 7m-LCV
 |---|---:|---:|---:|
 | **Our 7m-LCV** | .547 / .769 | .952 / 1.042 | 4.30 / 3.01 |
 | Our clean s500 | .537 / .746 | .954 / 1.056 | 4.31 / 3.05 |
+| Our LibriTTS s500 | .546 / .769 | .952 / 1.045 | — |
+| Our LibriTTS s1500 (best valid) | .511 / .689 | .949 / 1.033 | — |
 | **Pocket 100M** | **.660 / 1.027** | **.960 / 1.095** | **4.37 / 3.35** |
 | open-Supertonic 2 | .288 / .207 | .915 / .815 | **4.47 / 3.55** |
 
@@ -55,8 +59,13 @@ other codecs. No 100M-class model is shipped; our published model is the 7m-LCV
      than the 6× parameter difference for WavLM/naturalness; ECAPA/speaker identity
      is where the 100M wins.
 2. **Our 7m is the closest compact cloner** in this comparison: 16.6M total,
-   64 MB fp32, on-device CPU RTF ~0.12; clean s500 ≈ old 7m; the 100M is 235 MB
-   fp32 class and not shipped.
+   64 MB fp32, on-device CPU RTF ~0.12; clean s500 ≈ old 7m. **Training more with
+   LibriTTS-R did not improve our harness**: step 500 neutral (LCV .446 vs .457;
+   real .546 vs .547), step 1500 (best valid, loss 1.0804) **worse** (LCV .409,
+   real .511; WavLM .918/.949); step 2000 valid 1.0858 worse still. So the
+   LCV+LibriTTS mix/2000 steps is **not adopted**; our published 7m-LCV remains
+   the best checkpoint for this harness. The 100M is 235 MB fp32 class and not
+   shipped.
 3. **open-Supertonic 2 is the most natural (UTMOS 4.47/3.55) but clones our test
    voices less well** (ECAPA .201/.288; WavLM .856/.915) despite 115M. Its claimed
    WavLM .875 on 229 held-out VCTK speakers is consistent with our WavLM .86–.92;
@@ -108,6 +117,6 @@ decoder for quality; offer fastdec only as an optional low-power mode with warni
 
 Scripts: `scripts/gen_pocket_eval.py` (LCV/real generation for 100M or local config),
 `scripts/eval_supertonic.py`, `scripts/eval_generated_identity.py`,
-`scripts/eval_fastdec.py` (if present), `eval_supertonic`/`gen_pocket_eval`/
+`eval_supertonic`/`gen_pocket_eval`/
 `eval_generated_identity` Modal stages in `modal_app.py`. Raw reports:
 `results/bench100m/`, `results/fastdec/`, `results/eval_fastdec/`.
