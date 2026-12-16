@@ -1,0 +1,254 @@
+[
+ {
+  "label": "d_news_00 | Breeze ref",
+  "f0_med": 136.26,
+  "rate": 3.51,
+  "rms_db": -25.04,
+  "dur": 4.56
+ },
+ {
+  "label": "d_news_00 | ours7m_s250",
+  "f0_med": 112.61,
+  "rate": 3.51,
+  "rms_db": -25.36,
+  "dur": 4.56
+ },
+ {
+  "label": "d_news_00 | official18m",
+  "f0_med": 157.43,
+  "rate": 3.12,
+  "rms_db": -25.04,
+  "dur": 5.12
+ },
+ {
+  "label": "d_news_01 | Breeze ref",
+  "f0_med": 110.68,
+  "rate": 5.88,
+  "rms_db": -23.81,
+  "dur": 2.72
+ },
+ {
+  "label": "d_news_01 | ours7m_s250",
+  "f0_med": 105.07,
+  "rate": 4.26,
+  "rms_db": -24.25,
+  "dur": 3.76
+ },
+ {
+  "label": "d_news_01 | official18m",
+  "f0_med": 127.14,
+  "rate": 3.77,
+  "rms_db": -25.09,
+  "dur": 4.24
+ },
+ {
+  "label": "d_news_02 | Breeze ref",
+  "f0_med": 99.75,
+  "rate": 3.45,
+  "rms_db": -31.21,
+  "dur": 4.64
+ },
+ {
+  "label": "d_news_02 | ours7m_s250",
+  "f0_med": 111.32,
+  "rate": 2.99,
+  "rms_db": -36.55,
+  "dur": 5.36
+ },
+ {
+  "label": "d_news_02 | official18m",
+  "f0_med": 121.04,
+  "rate": 2.99,
+  "rms_db": -31.97,
+  "dur": 5.36
+ },
+ {
+  "label": "d_news_03 | Breeze ref",
+  "f0_med": 208.93,
+  "rate": 5.71,
+  "rms_db": -21.4,
+  "dur": 2.8
+ },
+ {
+  "label": "d_news_03 | ours7m_s250",
+  "f0_med": 205.34,
+  "rate": 3.12,
+  "rms_db": -22.19,
+  "dur": 5.12
+ },
+ {
+  "label": "d_news_03 | official18m",
+  "f0_med": 248.46,
+  "rate": 3.28,
+  "rms_db": -24.45,
+  "dur": 4.88
+ },
+ {
+  "label": "d_news_04 | Breeze ref",
+  "f0_med": 152.07,
+  "rate": 3.92,
+  "rms_db": -20.51,
+  "dur": 4.08
+ },
+ {
+  "label": "d_news_04 | ours7m_s250",
+  "f0_med": 145.2,
+  "rate": 3.57,
+  "rms_db": -21.11,
+  "dur": 4.48
+ },
+ {
+  "label": "d_news_04 | official18m",
+  "f0_med": 162.98,
+  "rate": 3.64,
+  "rms_db": -21.51,
+  "dur": 4.4
+ },
+ {
+  "label": "d_news_05 | Breeze ref",
+  "f0_med": 186.14,
+  "rate": 7.41,
+  "rms_db": -21.81,
+  "dur": 2.16
+ },
+ {
+  "label": "d_news_05 | ours7m_s250",
+  "f0_med": 172.67,
+  "rate": 4.17,
+  "rms_db": -22.47,
+  "dur": 3.84
+ },
+ {
+  "label": "d_news_05 | official18m",
+  "f0_med": 197.21,
+  "rate": 4.26,
+  "rms_db": -22.79,
+  "dur": 3.76
+ },
+ {
+  "label": "d_sg_00 | Breeze ref",
+  "f0_med": 264.76,
+  "rate": 3.7,
+  "rms_db": -23.63,
+  "dur": 4.32
+ },
+ {
+  "label": "d_sg_00 | ours7m_s250",
+  "f0_med": 237.24,
+  "rate": 3.33,
+  "rms_db": -22.31,
+  "dur": 4.8
+ },
+ {
+  "label": "d_sg_00 | official18m",
+  "f0_med": 275.69,
+  "rate": 3.33,
+  "rms_db": -23.49,
+  "dur": 4.8
+ },
+ {
+  "label": "d_sg_01 | Breeze ref",
+  "f0_med": 366.94,
+  "rate": 5.13,
+  "rms_db": -24.5,
+  "dur": 3.12
+ },
+ {
+  "label": "d_sg_01 | ours7m_s250",
+  "f0_med": 302.38,
+  "rate": 3.28,
+  "rms_db": -24.46,
+  "dur": 4.88
+ },
+ {
+  "label": "d_sg_01 | official18m",
+  "f0_med": 387.64,
+  "rate": 3.51,
+  "rms_db": -27.26,
+  "dur": 4.56
+ },
+ {
+  "label": "d_sg_02 | Breeze ref",
+  "f0_med": 211.36,
+  "rate": 4.35,
+  "rms_db": -30.88,
+  "dur": 3.68
+ },
+ {
+  "label": "d_sg_02 | ours7m_s250",
+  "f0_med": 208.93,
+  "rate": 3.03,
+  "rms_db": -31.62,
+  "dur": 5.28
+ },
+ {
+  "label": "d_sg_02 | official18m",
+  "f0_med": 245.61,
+  "rate": 3.12,
+  "rms_db": -27.4,
+  "dur": 5.12
+ },
+ {
+  "label": "d_sg_03 | Breeze ref",
+  "f0_med": 309.45,
+  "rate": 4.55,
+  "rms_db": -22.63,
+  "dur": 3.52
+ },
+ {
+  "label": "d_sg_03 | ours7m_s250",
+  "f0_med": 287.06,
+  "rate": 2.67,
+  "rms_db": -23.63,
+  "dur": 6.0
+ },
+ {
+  "label": "d_sg_03 | official18m",
+  "f0_med": 320.36,
+  "rate": 3.03,
+  "rms_db": -24.44,
+  "dur": 5.28
+ },
+ {
+  "label": "d_sg_04 | Breeze ref",
+  "f0_med": 249.9,
+  "rate": 4.55,
+  "rms_db": -26.18,
+  "dur": 3.52
+ },
+ {
+  "label": "d_sg_04 | ours7m_s250",
+  "f0_med": 223.93,
+  "rate": 3.85,
+  "rms_db": -25.97,
+  "dur": 4.16
+ },
+ {
+  "label": "d_sg_04 | official18m",
+  "f0_med": 280.51,
+  "rate": 3.92,
+  "rms_db": -26.36,
+  "dur": 4.08
+ },
+ {
+  "label": "d_sg_05 | Breeze ref",
+  "f0_med": 285.41,
+  "rate": 6.45,
+  "rms_db": -22.12,
+  "dur": 2.48
+ },
+ {
+  "label": "d_sg_05 | ours7m_s250",
+  "f0_med": 274.1,
+  "rate": 3.77,
+  "rms_db": -21.71,
+  "dur": 4.24
+ },
+ {
+  "label": "d_sg_05 | official18m",
+  "f0_med": 311.24,
+  "rate": 3.28,
+  "rms_db": -23.74,
+  "dur": 4.88
+ }
+]

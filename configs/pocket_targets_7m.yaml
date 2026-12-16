@@ -1,0 +1,45 @@
+# Fine-tune the official Pocket TTS 7m model on LCV train readers (2.32 h) + Breeze target/direction voices.
+model_config: /data/runs/pocket_targets/model_config_7m.yaml
+start_from_pretrained: true
+
+data:
+  train_jsonl: /data/runs/pocket_targets/train_aligned.jsonl
+  valid_jsonl: /data/runs/pocket_targets/valid_aligned.jsonl
+  max_duration_sec: 20.0
+  max_voice_prompt_sec: 5.0
+  loader_procs: 2
+  num_bucket_batches: 3
+
+flow:
+  type: drifting
+  kwargs:
+    temp: 10.0
+    temp_loss_weight: 1.0
+    num_neg: 64
+
+flow_batch_multiplier: 1
+eos_loss_weight: 0.1
+text_dropout: 0.2
+voice_dropout: 0.2
+
+optim:
+  type: adamw
+  lr: 5e-5
+  muon_lr: 5e-4
+  schedule: constant
+  warmup_steps: 100
+  betas: [0.9, 0.999]
+  weight_decay: 0.0
+  max_norm: 3.0
+
+run_dir: /data/runs/pocket_targets_7m
+batch_size: 8
+grad_accum_steps: 8
+max_steps: 1000
+stats_ema_steps: 200
+ema_decay: 0.999
+log_freq: 20
+valid_freq: 250
+ckpt_freq: 250
+num_ckpt_keep: 4
+sample_cfg_coef: 2.0

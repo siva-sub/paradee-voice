@@ -11,7 +11,21 @@
 > comparison is public in [`samples/user_voice/`](samples/user_voice/). Details,
 > metrics and negative results below and in [`docs/`](docs/).
 >
-> **Latest (16 Dec 2026): v2 intonation was WITHDRAWN (echo/breakdown) and replaced by the clean v3 fix.**
+> **Latest (16 Dec 2026): compact target-voice cloning + mechanics.** Our own
+> **Pocket 7m-LCV** clones Breeze target references (old storyteller ECAPA .51,
+> newsreader .46; official 18m .62/.48; unseen designed voices .39–.60), while
+> the 8M style-vector base stays .00–.17. Longer 10–14 s references help some
+> weak targets (SG .16→.25; 18m warm .25→.32); target-adapted 7m (LCV 628 + 29
+> Breeze clips) was mixed/negative (SG .16→.24, news .46→.43, haughty .19→.16).
+> Direction via reference clips transfers partially; no WORLD/PSOLA. The report
+> explains the mechanics (in-context latents vs 32+16-d bottleneck) and levers
+> for improving ours (per-voice 5–30 min adaptation, 200 h+ data, identity
+> reward, longer refs, compact 2m/7m no-encoder packaging, caption→reference
+> design generator) — **absence of an existing small joint system is a research
+> gap, not proof of impossibility**. See [`samples/compact_clone/`](samples/compact_clone/),
+> [`docs/COMPACT_CLONING_AND_DIRECTION.md`](docs/COMPACT_CLONING_AND_DIRECTION.md),
+> [`docs/LITERATURE_COMPACT_CLONING_AND_DESIGN.md`](docs/LITERATURE_COMPACT_CLONING_AND_DESIGN.md).<br><br>
+> v2 intonation was WITHDRAWN (echo/breakdown) and replaced by the clean v3 fix.**
 > Root cause: phase-vocoder time-stretch + WORLD F0 resynthesis (UTMOS22 collapsed to
 > 1.2–1.8 vs base 4.0–4.45; even safer WORLD/Praat PSOLA degraded UTMOSv2 to 1.9–2.6).
 > **v3** removes time-stretch and all F0 resynthesis: base TTS speed + voice choice +
@@ -52,6 +66,44 @@ real speakers, and a documented list of what failed.
 - 🌏 Multilingual status: [`samples/multilingual/`](samples/multilingual/)
 - 📊 Evidence: [`results/evidence/`](results/evidence/) and [`docs/`](docs/)
 - 📄 Model card: [`MODEL_CARD.md`](MODEL_CARD.md)
+
+## Compact target-voice cloning, target adaptation and mechanics (16 Dec 2026)
+
+- **Why v3 didn’t match targets:** it selected one of 4 base voices; target
+  identity .00–.17. Architecture limit of 32+16-d style vectors; 8M continuous
+  cloning also failed (LCV norm .015; real .002).
+- **Working compact cloner:** our Pocket 7m-LCV (6.9M flow-LM+decoder; 16.6M
+  total incl. Mimi; 64 MB fp32) clones in-context. Breeze targets ECAPA/WavLM:
+  old storyteller .51/.97, newsreader .46/.94, warm .23/.84, haughty .19/.97,
+  SG .16/.85; official 18m .62/.48/.25/.26/.13. v3 base .00–.17. Unseen designed
+  voices: 7m-LCV .39–.60 (haughty .21); 18m .29–.64.
+- **Longer references:** Breeze voice-clone long refs (10–14 s) of the same
+  target; short→long clone target ECAPA: ours SG .16→.25, news .46→.49; 18m warm
+  .25→.32, news .48→.54; old 18m .62→.53; haughty worse (.19→.14) where long-ref
+  drift was .49. Reference quality/identity drift matters; user voice 7.45→15.15 s
+  earlier .415→.563.
+- **Target adaptation (real training, mixed/negative):** 7m from official on
+  657 rows (628 LCV + 29 Breeze target/direction); 1000 steps; best valid step
+  250 (1.1175; 500 1.1192; 750 1.1265). Seen: SG .16→.24, news .46→.43, old
+  .51→.52, warm .23→.21, haughty .19→.16; held-out changes ≤.03. 29 short clips
+  insufficient; next: per-voice 5–30 min adaptation, 200 h+ corpora, identity
+  reward.
+- **Direction with cloning:** styled reference clips of the target voice drive
+  delivery (serious/excited/whisper/sad/playful/fast); F0/rate/LEVEL transfer
+  partially; identity drops under heavy style (Breeze direction refs already
+  drift .28–.72). Keep neutral voice ref + style ref/controller; no WORLD/PSOLA.
+- **Mechanics / path:** Pocket has no speaker-encoder bottleneck; reference→12.5
+  Hz latents→KV state→causal backbone+flow head→Mimi. Levers: reference
+  length/quality, target data, capacity (18m>7m), identity/prompt-consistency
+  objective, reference/style separation, compact packaging (7m no-encoder+states,
+  2m int8 ~12 MB), caption→reference design generator. **Not “no one has done it
+  → impossible”; it is an engineering gap with measurable levers.**
+- **Samples:** [`samples/compact_clone/`](samples/compact_clone/); reports:
+  [`docs/COMPACT_CLONING_AND_DIRECTION.md`](docs/COMPACT_CLONING_AND_DIRECTION.md),
+  [`docs/LITERATURE_COMPACT_CLONING_AND_DESIGN.md`](docs/LITERATURE_COMPACT_CLONING_AND_DESIGN.md);
+  target-adapted weights private (`local_pocket_weights/targets_s250/`).
+- **Compactness:** 2m 11.7M/45 MB; 7m 16.6M/64 MB; 18m 27.9M/107 MB. 7m-LCV is
+  the current compact clone; ≤12 MB needs 2m int8 or 7m no-encoder+states.
 
 ## v3 clean fix — echo/breakdown removed (16 Dec 2026)
 

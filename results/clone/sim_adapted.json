@@ -1,0 +1,79 @@
+[
+ {
+  "label": "seen warm_woman | targets_s250 clone vs ref",
+  "ref": "/data/runs/targets_eval/ref_seen_warm_woman.wav",
+  "cand": "/data/runs/targets_eval/targets_s250__warm_woman.wav",
+  "ecapa": 0.211,
+  "wavlm": 0.843
+ },
+ {
+  "label": "seen sg_auntie | targets_s250 clone vs ref",
+  "ref": "/data/runs/targets_eval/ref_seen_sg_auntie.wav",
+  "cand": "/data/runs/targets_eval/targets_s250__sg_auntie.wav",
+  "ecapa": 0.243,
+  "wavlm": 0.862
+ },
+ {
+  "label": "seen old_storyteller | targets_s250 clone vs ref",
+  "ref": "/data/runs/targets_eval/ref_seen_old_storyteller.wav",
+  "cand": "/data/runs/targets_eval/targets_s250__old_storyteller.wav",
+  "ecapa": 0.524,
+  "wavlm": 0.974
+ },
+ {
+  "label": "seen newsreader | targets_s250 clone vs ref",
+  "ref": "/data/runs/targets_eval/ref_seen_newsreader.wav",
+  "cand": "/data/runs/targets_eval/targets_s250__newsreader.wav",
+  "ecapa": 0.425,
+  "wavlm": 0.936
+ },
+ {
+  "label": "seen haughty | targets_s250 clone vs ref",
+  "ref": "/data/runs/targets_eval/ref_seen_haughty.wav",
+  "cand": "/data/runs/targets_eval/targets_s250__haughty.wav",
+  "ecapa": 0.164,
+  "wavlm": 0.96
+ },
+ {
+  "label": "held h_warm | targets_s250 clone vs ref",
+  "ref": "/data/runs/targets_eval/ref_held_h_warm.wav",
+  "cand": "/data/runs/targets_eval/targets_s250__h_warm.wav",
+  "ecapa": 0.401,
+  "wavlm": 0.923
+ },
+ {
+  "label": "held h_old | targets_s250 clone vs ref",
+  "ref": "/data/runs/targets_eval/ref_held_h_old.wav",
+  "cand": "/data/runs/targets_eval/targets_s250__h_old.wav",
+  "ecapa": 0.529,
+  "wavlm": 0.966
+ },
+ {
+  "label": "held h_news | targets_s250 clone vs ref",
+  "ref": "/data/runs/targets_eval/ref_held_h_news.wav",
+  "cand": "/data/runs/targets_eval/targets_s250__h_news.wav",
+  "ecapa": 0.418,
+  "wavlm": 0.959
+ },
+ {
+  "label": "held h_oldwoman | targets_s250 clone vs ref",
+  "ref": "/data/runs/targets_eval/ref_held_h_oldwoman.wav",
+  "cand": "/data/runs/targets_eval/targets_s250__h_oldwoman.wav",
+  "ecapa": 0.597,
+  "wavlm": 0.93
+ },
+ {
+  "label": "held h_haughty | targets_s250 clone vs ref",
+  "ref": "/data/runs/targets_eval/ref_held_h_haughty.wav",
+  "cand": "/data/runs/targets_eval/targets_s250__h_haughty.wav",
+  "ecapa": 0.226,
+  "wavlm": 0.944
+ },
+ {
+  "label": "held h_brit | targets_s250 clone vs ref",
+  "ref": "/data/runs/targets_eval/ref_held_h_brit.wav",
+  "cand": "/data/runs/targets_eval/targets_s250__h_brit.wav",
+  "ecapa": 0.485,
+  "wavlm": 0.885
+ }
+]
