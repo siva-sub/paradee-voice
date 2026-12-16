@@ -1,0 +1,27 @@
+{
+ "clean_s500__haughty.wav": {
+  "utmos22": 3.89,
+  "utmosv2": 3.072,
+  "hnr_2_4k": 2.73
+ },
+ "clean_s500__newsreader.wav": {
+  "utmos22": 4.368,
+  "utmosv2": 3.625,
+  "hnr_2_4k": 3.05
+ },
+ "clean_s500__old_storyteller.wav": {
+  "utmos22": 4.302,
+  "utmosv2": 2.727,
+  "hnr_2_4k": 2.41
+ },
+ "clean_s500__sg_auntie.wav": {
+  "utmos22": 4.459,
+  "utmosv2": 2.984,
+  "hnr_2_4k": 5.07
+ },
+ "clean_s500__warm_woman.wav": {
+  "utmos22": 3.748,
+  "utmosv2": 2.543,
+  "hnr_2_4k": 5.68
+ }
+}

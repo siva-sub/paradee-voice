@@ -1,0 +1,22 @@
+{
+ "news_long_ref.wav": {
+  "utmos22": 4.231,
+  "utmosv2": 3.873,
+  "hnr_2_4k": 2.35
+ },
+ "ondevice_clean_news.wav": {
+  "utmos22": 4.404,
+  "utmosv2": 3.637,
+  "hnr_2_4k": 2.19
+ },
+ "ondevice_user.wav": {
+  "utmos22": 3.993,
+  "utmosv2": 3.416,
+  "hnr_2_4k": 1.76
+ },
+ "user_ref.wav": {
+  "utmos22": 3.156,
+  "utmosv2": 3.135,
+  "hnr_2_4k": 1.26
+ }
+}

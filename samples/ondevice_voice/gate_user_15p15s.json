@@ -1,0 +1,16 @@
+{
+ "pass": true,
+ "strict": true,
+ "features": {
+  "duration": 15.15,
+  "speech_ratio": 0.75,
+  "clipping": 0.0,
+  "rms_db": -15.8,
+  "spectral_flatness": 0.011,
+  "echo_score": 0.6,
+  "hnr_2_4khz_db": 1.26
+ },
+ "utmos22": null,
+ "reasons": [],
+ "warnings": []
+}

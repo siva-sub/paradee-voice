@@ -11,7 +11,8 @@
 > comparison is public in [`samples/user_voice/`](samples/user_voice/). Details,
 > metrics and negative results below and in [`docs/`](docs/).
 >
-> **Latest (16 Dec 2026): echo on cloning page traced to Breeze reference audio.**
+> **Latest (16 Dec 2026): on-device voice encoding + local cloning.** `scripts/ondevice_voice.py` records → gate → encodes a voice state on your own device (~1–1.6 MB) → clones locally, offline (7m-LCV, 64 MB; CPU RTF 0.12; encode 1.8–5.7 s). Gate rejects short/echoey refs; auto-window picks 10–20 s. Clean long-ref demo: UTMOS 4.40/3.64, ECAPA .567/WavLM .985; private user 15 s clone: ECAPA .336, UTMOS 3.99/3.42. See [`samples/ondevice_voice/`](samples/ondevice_voice/) and [`docs/ONDEVICE_VOICE.md`](docs/ONDEVICE_VOICE.md). Per-voice adaptation (5–30 min, desktop GPU) recipe in the guide; no audio leaves the device.<br><br>
+> **Echo on cloning page traced to Breeze reference audio.**
 > Breeze short target refs UTMOS22 1.99–3.61 and direction refs 1.66–3.77 were
 > reverberant; Pocket clones inherited the echo. v3 was 4.07–4.45; clean user
 > 15 s clone 4.187. Echoey refs removed from the public clean gallery
@@ -79,6 +80,29 @@ real speakers, and a documented list of what failed.
 - 🌏 Multilingual status: [`samples/multilingual/`](samples/multilingual/)
 - 📊 Evidence: [`results/evidence/`](results/evidence/) and [`docs/`](docs/)
 - 📄 Model card: [`MODEL_CARD.md`](MODEL_CARD.md)
+
+## On-device voice encoding + local cloning (16 Dec 2026)
+
+- **Tool:** `scripts/ondevice_voice.py` (`gate`, `encode`, `speak`, `list`,
+  `remove`). Local 7m-LCV config; `HF_HUB_OFFLINE=1`; no network, no upload; state
+  `~1.0–1.6 MB` under `~/.paradee_voice/voices/`; reference audio not copied (hash
+  + metrics only).
+- **Echo prevention:** gate 8–30 s (recommend 10–20 s), speech ≥.40, clipping
+  ≤.5%, flatness ≤.30, echo ≤.85, optional UTMOS22 ≥3.8; auto-window for longer
+  recordings; no DSP. Rejects Breeze short/direction refs and 7.45 s user ref;
+  passes 15.15 s user, long clean refs; 65 s user → 15.0 s window.
+- **Measured:** encode 15.15 s user 5.7 s; encode 9.84 s clean news 1.8 s;
+  speak 4.24 s in 0.50 s (RTF 0.12, CPU); clean news output UTMOS 4.40/3.64,
+  ECAPA .567/WavLM .985; private user 15 s output UTMOS 3.99/3.42, ECAPA .336,
+  WavLM .956; ASR clean; no echo.
+- **Tune model:** zero-shot encode ≠ training. Per-voice 5–30 min clean speech
+  (desktop GPU, full FT/LoRA) is the exact-match route; clean target-adapt run
+  (LCV 628 + 5 quality-gated long refs) launched; results replace contaminated
+  target-adapt numbers. Compact packaging (7m no-encoder+states, 2m int8) and
+  caption→reference design generator remain next steps.
+- **Samples:** [`samples/ondevice_voice/`](samples/ondevice_voice/); guide:
+  [`docs/ONDEVICE_VOICE.md`](docs/ONDEVICE_VOICE.md); echo:
+  [`docs/ECHO_REGRESSION_AND_REFERENCE_QUALITY.md`](docs/ECHO_REGRESSION_AND_REFERENCE_QUALITY.md).
 
 ## Compact target-voice cloning, target adaptation and mechanics (16 Dec 2026)
 

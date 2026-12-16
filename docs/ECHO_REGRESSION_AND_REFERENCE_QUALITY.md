@@ -78,3 +78,14 @@ drift in identity, so they are poor (and echoey) training/cloning references.
 - Literature: `LITERATURE_COMPACT_CLONING_AND_DESIGN.md` (reference length and
   quality, data/objective levers), `LITERATURE_PROSODY_EDITING_ARTIFACTS.md`
   (phase-vocoder/WORLD artifacts and UTMOS gates).
+
+## 5. Clean re-run (2026-12-16 22:10)
+
+Clean target adaptation: 7m from official on LCV 628 + **5 quality-gated long
+clean refs** (no short Breeze/direction refs); 1000 steps; best valid step 500
+(1.1203). Clone-vs-long-ref ECAPA mean: clean s500 **.508** vs old 7m .493 /
+official 18m .506; haughty .461→.575; warm .420→.407; output UTMOS: news 4.37/3.63,
+SG 4.46/2.98, old 4.30/2.73, haughty 3.89/3.07, warm 3.75/2.54 (**warm below
+output gate — flag/filter**). No echoey refs; clean data and clean long refs; echo
+is not reintroduced. Use UTMOS22≥3.8 / UTMOSv2≥2.6 on **outputs** as well, not
+only references. Samples: `samples/ondevice_voice/clean_adapt/`.

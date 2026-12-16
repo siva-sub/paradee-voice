@@ -1,0 +1,18 @@
+{
+ "pass": true,
+ "strict": true,
+ "features": {
+  "duration": 9.84,
+  "speech_ratio": 0.67,
+  "clipping": 0.0,
+  "rms_db": -23.2,
+  "spectral_flatness": 0.0624,
+  "echo_score": 0.61,
+  "hnr_2_4khz_db": 2.35
+ },
+ "utmos22": null,
+ "reasons": [],
+ "warnings": [
+  "duration 9.84 s outside recommended 10-20 s; 10-20 s dry neutral references are the best identity/echo trade-off."
+ ]
+}

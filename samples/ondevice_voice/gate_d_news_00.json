@@ -1,0 +1,18 @@
+{
+ "pass": false,
+ "strict": true,
+ "features": {
+  "duration": 4.56,
+  "speech_ratio": 0.55,
+  "clipping": 0.0,
+  "rms_db": -25.0,
+  "spectral_flatness": 0.2528,
+  "echo_score": 0.68,
+  "hnr_2_4khz_db": 1.46
+ },
+ "utmos22": null,
+ "reasons": [
+  "reference too short (4.56 s < 8 s). Short/expressive references were the echo/identity problem; record 10-20 s clean speech."
+ ],
+ "warnings": []
+}

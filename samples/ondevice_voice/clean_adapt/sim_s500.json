@@ -1,0 +1,37 @@
+[
+ {
+  "label": "warm_woman | clean_s500 clone vs long ref",
+  "ref": "/data/runs/clean_eval/ref_long_warm_woman.wav",
+  "cand": "/data/runs/clean_eval/clean_s500__warm_woman.wav",
+  "ecapa": 0.407,
+  "wavlm": 0.898
+ },
+ {
+  "label": "sg_auntie | clean_s500 clone vs long ref",
+  "ref": "/data/runs/clean_eval/ref_long_sg_auntie.wav",
+  "cand": "/data/runs/clean_eval/clean_s500__sg_auntie.wav",
+  "ecapa": 0.496,
+  "wavlm": 0.912
+ },
+ {
+  "label": "old_storyteller | clean_s500 clone vs long ref",
+  "ref": "/data/runs/clean_eval/ref_long_old_storyteller.wav",
+  "cand": "/data/runs/clean_eval/clean_s500__old_storyteller.wav",
+  "ecapa": 0.506,
+  "wavlm": 0.959
+ },
+ {
+  "label": "newsreader | clean_s500 clone vs long ref",
+  "ref": "/data/runs/clean_eval/ref_long_newsreader.wav",
+  "cand": "/data/runs/clean_eval/clean_s500__newsreader.wav",
+  "ecapa": 0.558,
+  "wavlm": 0.986
+ },
+ {
+  "label": "haughty | clean_s500 clone vs long ref",
+  "ref": "/data/runs/clean_eval/ref_long_haughty.wav",
+  "cand": "/data/runs/clean_eval/clean_s500__haughty.wav",
+  "ecapa": 0.575,
+  "wavlm": 0.939
+ }
+]

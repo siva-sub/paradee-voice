@@ -1,0 +1,12 @@
+[
+ {
+  "label": "ondevice clean news vs long ref",
+  "ref": "/data/runs/ondevice_probe/news_long_ref.wav",
+  "cand": "/data/runs/ondevice_probe/ondevice_clean_news.wav"
+ },
+ {
+  "label": "ondevice user clone (15 s) vs ref",
+  "ref": "/data/runs/ondevice_probe/user_ref.wav",
+  "cand": "/data/runs/ondevice_probe/ondevice_user.wav"
+ }
+]

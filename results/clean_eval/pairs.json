@@ -1,0 +1,27 @@
+[
+ {
+  "label": "warm_woman | clean_s250 clone vs long ref",
+  "ref": "/data/runs/clean_eval/ref_long_warm_woman.wav",
+  "cand": "/data/runs/clean_eval/clean_s250__warm_woman.wav"
+ },
+ {
+  "label": "sg_auntie | clean_s250 clone vs long ref",
+  "ref": "/data/runs/clean_eval/ref_long_sg_auntie.wav",
+  "cand": "/data/runs/clean_eval/clean_s250__sg_auntie.wav"
+ },
+ {
+  "label": "old_storyteller | clean_s250 clone vs long ref",
+  "ref": "/data/runs/clean_eval/ref_long_old_storyteller.wav",
+  "cand": "/data/runs/clean_eval/clean_s250__old_storyteller.wav"
+ },
+ {
+  "label": "newsreader | clean_s250 clone vs long ref",
+  "ref": "/data/runs/clean_eval/ref_long_newsreader.wav",
+  "cand": "/data/runs/clean_eval/clean_s250__newsreader.wav"
+ },
+ {
+  "label": "haughty | clean_s250 clone vs long ref",
+  "ref": "/data/runs/clean_eval/ref_long_haughty.wav",
+  "cand": "/data/runs/clean_eval/clean_s250__haughty.wav"
+ }
+]

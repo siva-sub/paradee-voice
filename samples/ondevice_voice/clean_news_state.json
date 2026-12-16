@@ -1,0 +1,31 @@
+{
+ "name": "clean_news",
+ "state_sha256_16": "28f015f778d0ab97",
+ "reference_sha256_16": "dbf0bd04d597279e",
+ "reference_filename": "long_newsreader.wav",
+ "encoded_seconds": 9.84,
+ "window": null,
+ "gate": {
+  "pass": true,
+  "strict": true,
+  "features": {
+   "duration": 9.84,
+   "speech_ratio": 0.67,
+   "clipping": 0.0,
+   "rms_db": -23.2,
+   "spectral_flatness": 0.0624,
+   "echo_score": 0.61,
+   "hnr_2_4khz_db": 2.35
+  },
+  "utmos22": null,
+  "reasons": [],
+  "warnings": [
+   "duration 9.84 s outside recommended 10-20 s; 10-20 s dry neutral references are the best identity/echo trade-off."
+  ]
+ },
+ "model": "ours7m_s250",
+ "state_bytes": 1018256,
+ "model_load_seconds": 0.15,
+ "encode_seconds": 1.77,
+ "created": "2026-12-16 21:51:48"
+}
