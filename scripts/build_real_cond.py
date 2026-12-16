@@ -36,6 +36,9 @@ def main():
         row = torch.load(vp, map_location="cpu", weights_only=False)
         feat = corpus.mean_feature(s).float()
         for r in row["targets"]:
+            if len(r["ids"]) > 512:
+                print("skip overlong", s, r.get("target_id"), len(r["ids"]), flush=True)
+                continue
             F = int(r["pred_dur"].sum()); T = len(r["ids"])
             aln = _align_matrix(r["pred_dur"], F)[None].to(dev)
             ids = r["ids"].long()[None].to(dev); L = torch.tensor([T], device=dev)

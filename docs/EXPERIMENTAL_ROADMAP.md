@@ -271,3 +271,23 @@ Executed since the plan was written; details in
   phoneme-level forced alignment + real teacher/stronger decoder + joint
   consistent training, with WER/UTMOS/listening gates. Phase-2 remains the
   best usable model; no Phase-4 checkpoint is shipped.
+
+---
+
+## Phase-5 outcome update (2026-12-16)
+
+- Assessed and used `RPGForgeAI/librivox-character-voices`: 3,713 voices /
+  18.8 h, 3,300 CC0 + 413 CC-BY; selected 926 CC0 clips/642 readers;
+  reader-disjoint corpus 888 prepared voices (449 train readers / 2.32 h;
+  96 dev; 97 test), reference = first 6 s, target = disjoint remaining speech.
+- Baseline on 60 unseen LCV readers: ECAPA .095, normalized **.015** vs real
+  anchor .791; UTMOS22 4.335; WER 1.38% → natural generic TTS, not cloning.
+- Text-only LCV adaptation: best real identity movement so far (normalized
+  .035; cross-dataset .059; user −.015) but WER 5.86%/UTMOS22 3.465; frozen-core
+  WER 4.43%/UTMOS22 2.829, no LCV identity gain.
+- Real decoder fine-tuning at 30× Phase-4 speakers still collapses: WER
+  100–102%, UTMOS22 1.27–1.31; student-consistent also WER 100%/UTMOS 1.30.
+- **Next gate:** exact phoneme-level forced alignment, better F0/energy targets,
+  a real-speech-capable decoder/head or permitted real-cloning teacher, joint
+  consistent training with synthetic replay, and WER/UTMOS/listening gates.
+  Phase-2 remains the best usable model; no LCV checkpoint is shipped.

@@ -86,6 +86,21 @@ under "Not yet demonstrated".
   cloning requires hours/hundreds of speakers, phoneme-level forced alignment,
   consistent/joint training, and WER/UTMOS gates; possibly a larger decoder or
   a permitted real-cloning teacher.
+- **Phase-5 LCV scale test (449 readers / 2.32 h) is also negative.** On 60
+  unseen LibriVox Character Voices readers the Phase-2 baseline is intelligible
+  and natural (UTMOS22 4.335, WER 1.38%) but identity is near chance (ECAPA
+  .095 vs real anchor .791; normalized .015). Real text fine-tuning moves
+  identity slightly (normalized .035; cross-dataset .002→.059) but degrades WER
+  to 5.86% and UTMOS22 to 3.465; frozen-core adapters degrade quality without
+  identity gain. Every real-decoder variant collapses intelligibility (WER
+  100–102%, UTMOS22 1.27–1.31), even with 30× the speakers and 7× the audio of
+  Phase 4. The user's voice was not improved (best LCV text ECAPA −.015 vs
+  anchor .612). LCV-trained checkpoints are experimental and not shipped. See
+  [PHASE5_LCV.md](PHASE5_LCV.md).
+- The LCV dataset (3,713 voices; 3,300 CC0 + 413 CC-BY) is high-quality reference
+  data but one clip per voice and approximate alignment; its card forbids
+  impersonating readers. We used only the CC0 subset and publish no raw clips
+  or real-reader clones.
 - No human listening or MOS; naturalness claims rely on UTMOS22/UTMOSv2, which
   are English-centric predictors, not listeners. Int8 ONNX remains stochastic
   (unseeded RandomNormalLike; waveform cosine ~.946 between draws).

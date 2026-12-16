@@ -48,6 +48,27 @@ real speakers, and a documented list of what failed.
 3. **A working `[speed]`/`[pause]`-capable offline clone API** (`ParadeeVoice`)
    and ONNX runtime are in this repo; see [Quickstart](#quickstart).
 
+## Phase-5 LCV benchmark (2026-12-16, negative)
+
+Using the CC0 subset of [`RPGForgeAI/librivox-character-voices`](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices)
+(3,713 voices / 18.8 h), we built a reader-disjoint corpus of **888 real
+character voices** (449 train readers / 2.32 h; 96 dev; 97 test) with reference =
+first 6 s and target = disjoint remaining speech:
+
+- **Baseline on 60 unseen readers:** natural/intelligible (UTMOS22 4.335,
+  WER 1.38%) but identity near chance — ECAPA **.095** vs real anchor **.791**
+  (normalized **.015**).
+- **Text-only LCV adaptation:** best real identity movement so far (normalized
+  .035; cross-dataset .002→.059; user −.038→−.015) but WER 5.86%, UTMOS22 3.465.
+- **Real decoder fine-tuning at 30× Phase-4 speakers:** still collapses
+  intelligibility (WER 100–102%, UTMOS22 1.27–1.31), teacher-forced or
+  student-consistent. Frozen-core adapters also degrade quality (WER 4.43%,
+  UTMOS22 2.829) with no identity gain.
+
+**Conclusion:** the real-speaker gap is not just data scale; it is structural
+(alignment, F0/N, decoder/conditioning, style bottleneck). No LCV-trained
+checkpoint is shipped. Full report: [`docs/PHASE5_LCV.md`](docs/PHASE5_LCV.md).
+
 ## What does **not** work (honest limits)
 
 - **Real human speakers are not cloned.** On 6 unseen LibriTTS-R speakers the

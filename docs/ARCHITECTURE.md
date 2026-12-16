@@ -592,3 +592,20 @@ training plan:
 4. **Gates:** every future real adaptation must be checked with WER, UTMOS,
    real anchors and the user's consented voice in the same run. ECAPA alone can
    improve while audio becomes unintelligible.
+
+---
+
+## 17. Phase-5 revision (2026-12-16)
+
+The LCV scale test ([PHASE5_LCV.md](PHASE5_LCV.md)) used 449 reader-disjoint
+real speakers / 2.32 h and still failed: every real-audio decoder variant
+collapsed intelligibility (WER 100–102%, UTMOS22 1.27–1.31), while text-only
+adaptation moved real identity slightly (LCV ECAPA normalized .015→.035;
+cross-dataset .002→.059) at a heavy quality cost (WER 5.86%, UTMOS22 3.465).
+Frozen-core adapters did not preserve quality. This rules out a simple
+data-volume story: the bottleneck is the real-audio conditioning/alignment/
+decoder path and the 32+16-d style interface, not training-speaker count.
+The Phase-2 architecture remains the best usable model; the next credible
+architecture change is exact forced alignment + a real-speech-capable decoder
+or permitted real-cloning teacher, not further fine-tuning of the current
+source-filter decoder.

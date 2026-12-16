@@ -442,3 +442,47 @@ latency misses the 100 ms target.
   Text-only adaptation degrades WER with no identity gain. User voice remains
   uncloned; Phase-2 remains the best usable model; no real-trained checkpoint
   shipped. Detailed report: [PHASE4_EXPERIMENTS.md](PHASE4_EXPERIMENTS.md).
+
+## 12. Phase-5 LibriVox Character Voices at 449-speaker scale (2026-12-16)
+
+- **Dataset:** `RPGForgeAI/librivox-character-voices` — 3,713 voices, 18.8 h,
+  mono 24 kHz, 5–30 s clips with exact transcripts; 3,300 CC0 LibriVox drama +
+  305 LibriTTS-R + 108 VCTK CC-BY 4.0; 1,858 male / 1,855 female; 2,082 acted /
+  1,631 read; 762 credited readers. One clip per voice; card forbids
+  impersonating readers. Used CC0 only; no raw clips published.
+- **Corpus:** CC0, duration≥16 s, reader-disjoint 70/15/15 split, up to
+  2 clips/reader. Selected 926 clips / 642 readers; prepared 888 voices
+  (629 train / 132 dev / 127 test = 449 / 96 / 97 readers), 2.32 h / 0.49 h /
+  0.47 h target audio (mean 13.4 s). Reference = first 6 s; target = remaining
+  speech (disjoint words); Whisper large-v3 + G2P alignment; F0/N from audio;
+  `t_en` Kokoro text encoder; compact ref features. Fixed 12 NaN descriptors
+  (`lcv_repair.py`); 2 overlong rows (>512 tokens) skipped.
+- **Baseline (60 unseen test readers):** ECAPA gen-vs-ref .095 (normalized
+  **.015**; real anchor .791, cross floor .084); WavLM .761/.429; quality
+  (20 voices): UTMOS22 **4.335**, UTMOSv2 3.386, WER **1.38%**, CER 0.88%,
+  F0 168.4 Hz, HNR 2.67 dB. Subgroups: female .012 / male .026; acted .025 /
+  read .014; adult .030 / young .082 / old −.031 / child −.096. Natural generic
+  TTS, no real cloning.
+- **Text** (from Phase-2; 3000 steps): dev base 5.860/F0 RMSE 110.7/N 4.10/dur
+  MAE 1.82; LCV full step1000 **5.066/107.6/3.79/1.03** (step2000 5.336, step
+  3000 5.421 → overfit); frozen-core+adapter **4.953/89.4/3.51/1.38**.
+  Full + base decoder on test60: ECAPA .107/norm .035; WavLM .776/.460; quality
+  UTMOS22 3.465, WER 5.86%, CER 2.59%. Cross-dataset: ECAPA .161/norm .059
+  (base .133/.002), WavLM .822/.691; user −.015; 2086 WER 12.29%/UTMOS 2.918,
+  siva 7.14%/3.611. Frozen-core + base decoder: LCV .082/−.002; UTMOS 2.829,
+  WER 4.43%; cross .145/.022; 2086 WER 16.0%/UTMOS 1.499, siva 8.57%/3.162.
+- **Decoder:** LCV teacher-real dev mel **1.922**, full_mel **1.814** (best at
+  5000; Phase-4 was 2.175/1.855); LCV student-consistent 3.233/2.552. Full
+  pipeline: A (base text + LCV decoder) ECAPA .068/−.023, WavLM .610/.007,
+  UTMOS22 1.314, WER **101.5%**; v1 (LCV text + LCV decoder) .069/−.020,
+  WavLM .601/−.026, UTMOS22 1.272, WER **100.4%**; v1c (LCV text + student-cond
+  decoder) .040/−.062, WavLM .551/−.166, UTMOS22 1.301, WER **100.0%** (10
+  voices).
+- **Outcome:** negative at 30× the speakers and 7× the audio of Phase 4. Real
+  decoder fine-tuning still collapses intelligibility; text-only adaptation
+  moves real identity slightly but costs WER ×4–10 and UTMOS −0.9…−2.3;
+  frozen-core does not preserve quality. The real-speaker gap is structural
+  (approximate alignment, weak real F0/N, decoder/conditioning mismatch, style
+  bottleneck), not only data scale. User voice remains uncloned; Phase-2 remains
+  the only usable model; LCV-trained checkpoints not shipped. Full report:
+  [PHASE5_LCV.md](PHASE5_LCV.md).

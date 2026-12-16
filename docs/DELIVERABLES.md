@@ -32,6 +32,9 @@ evidence paths are relative to `paradee_voice/`.
 
 ## C. Experimental roadmap — complete
 
+- **[PHASE5_LCV.md](PHASE5_LCV.md)** — LibriVox Character Voices assessment,
+  449-reader reader-disjoint corpus, baseline (ECAPA .095 / normalized .015;
+  WER 1.38%, UTMOS22 4.335) and real-training negative result at 30× scale.
 - **[PHASE4_EXPERIMENTS.md](PHASE4_EXPERIMENTS.md)** — real-audio training
   pipeline (Whisper/G2P alignment, F0/N extraction, compact features) and its
   negative result (all real-decoder variants destroy intelligibility).
@@ -88,6 +91,7 @@ evidence paths are relative to `paradee_voice/`.
 | Phase-3 real-domain diagnosis/adaptation | [PHASE3_EXPERIMENTS.md](PHASE3_EXPERIMENTS.md), `results/real_feature_probe_report.json`, `results/real_feature_ood.json`, `results/real_oracle_probe_report.json`, `results/real_mapper2_report.json`, `results/real_retrieval_eval/` |
 | User's own-voice test | [PRIVATE_VOICE_TEST.md](PRIVATE_VOICE_TEST.md), `results/private_voice/`, `samples/private_voice/` |
 | Phase-4 real-audio training | [PHASE4_EXPERIMENTS.md](PHASE4_EXPERIMENTS.md), `/data/corpus/real_pilot`, `results/train_*_real.log`, `results/real_audio_metrics*.json` |
+| Phase-5 LCV benchmark/training | [PHASE5_LCV.md](PHASE5_LCV.md), `results/evidence/lcv/`, `scripts/*lcv*.py`, `/data/corpus/lcv_real` |
 | Phase-2 real-speaker re-check | Addendum in [REAL_SPEAKER_PROBE.md](REAL_SPEAKER_PROBE.md), `results/real_speaker_probe_phase2/`, `results/real_speaker_probe_phase2_identity_report.json` |
 | Voice-design prototype | [VOICE_DESIGN_PROTOTYPE.md](VOICE_DESIGN_PROTOTYPE.md), `results/design/` |
 | Phase-2 negative arms | multi-style and reference-F0 logs in `results/train_*_ms.log`, `results/train_text_f0ref*.log`, [PHASE2_EXPERIMENTS.md](PHASE2_EXPERIMENTS.md) |

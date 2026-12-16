@@ -1,0 +1,313 @@
+{
+  "/data/runs/eval_lcv_frozen60": {
+    "-Jrs-jLUa6wtAe9fQn2B1": {
+      "n": 5,
+      "utmos22": 3.2101940631866457,
+      "utmosv2": 2.851953125,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.022988505747126436,
+        "cer": 0.008,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 168.19268998197512,
+      "hnr": 2.304200380629501,
+      "duration_s": 4.345
+    },
+    "3V99y7KU7krubMVk89CJm": {
+      "n": 5,
+      "utmos22": 1.2972586154937744,
+      "utmosv2": 2.2056640625,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.06896551724137931,
+        "cer": 0.036,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": NaN,
+      "hnr": NaN,
+      "duration_s": 5.415
+    },
+    "4TU_FuGa2dxvCkNXc8dBP": {
+      "n": 5,
+      "utmos22": 3.0732834815979,
+      "utmosv2": 2.602734375,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.022988505747126436,
+        "cer": 0.008,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 220.10984449194697,
+      "hnr": 4.429698760872332,
+      "duration_s": 4.91
+    },
+    "5mDegfTT0it-1I0FYSWom": {
+      "n": 5,
+      "utmos22": 3.175690269470215,
+      "utmosv2": 2.619921875,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.04597701149425287,
+        "cer": 0.016,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 98.64605615842984,
+      "hnr": 0.6251887104957736,
+      "duration_s": 4.015000000000001
+    },
+    "6ho6tud5MqsuPWf398Jlp": {
+      "n": 5,
+      "utmos22": 2.9917187690734863,
+      "utmosv2": 2.558984375,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.022988505747126436,
+        "cer": 0.008,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 131.9735530408471,
+      "hnr": 1.4997510204708937,
+      "duration_s": 4.4399999999999995
+    },
+    "9lgcZpqzGGxp9XT4Zo4os": {
+      "n": 5,
+      "utmos22": 1.566712236404419,
+      "utmosv2": 2.3330078125,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.08045977011494253,
+        "cer": 0.036,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": NaN,
+      "hnr": NaN,
+      "duration_s": 5.21
+    },
+    "AWxWhaqVWrdo-38esSJ5p": {
+      "n": 5,
+      "utmos22": 3.075049638748169,
+      "utmosv2": 2.9453125,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.034482758620689655,
+        "cer": 0.01,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 158.53602360872398,
+      "hnr": 2.281492833748697,
+      "duration_s": 4.195
+    },
+    "AhyELOCtjJHOScwX4e0oA": {
+      "n": 5,
+      "utmos22": 3.102517080307007,
+      "utmosv2": 2.650390625,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.08045977011494253,
+        "cer": 0.044,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 197.04639116985442,
+      "hnr": 2.8217197120214674,
+      "duration_s": 3.8199999999999994
+    },
+    "AmHJZCGWG78k3isbqMd90": {
+      "n": 5,
+      "utmos22": 3.293141794204712,
+      "utmosv2": 2.82421875,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.034482758620689655,
+        "cer": 0.01,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 190.25765243669153,
+      "hnr": 2.915218941488409,
+      "duration_s": 4.675
+    },
+    "As_wyYyOwN8t-99D4fy99": {
+      "n": 5,
+      "utmos22": 2.969002676010132,
+      "utmosv2": 2.74375,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.05747126436781609,
+        "cer": 0.026,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 73.27163711753215,
+      "hnr": NaN,
+      "duration_s": 3.62
+    },
+    "BRU2jLz43jNPwolhKrXHx": {
+      "n": 5,
+      "utmos22": 3.2105708599090574,
+      "utmosv2": 2.6203125,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.05747126436781609,
+        "cer": 0.018,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 84.02772579179427,
+      "hnr": NaN,
+      "duration_s": 3.55
+    },
+    "DjCvbrA3DZAlTSPUA0iSp": {
+      "n": 5,
+      "utmos22": 3.1752963066101074,
+      "utmosv2": 2.772265625,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.034482758620689655,
+        "cer": 0.01,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 183.6529750012011,
+      "hnr": 2.984417697989559,
+      "duration_s": 4.195
+    },
+    "DoYJWbsBWb0OhX84_pZbu": {
+      "n": 5,
+      "utmos22": 3.1281907081604006,
+      "utmosv2": 2.623046875,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.034482758620689655,
+        "cer": 0.008,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 190.53002465163848,
+      "hnr": 2.636855741623239,
+      "duration_s": 4.710000000000001
+    },
+    "ETArNX9E6RZ2BtJ-GVeCB": {
+      "n": 5,
+      "utmos22": 2.9338287353515624,
+      "utmosv2": 2.815234375,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.022988505747126436,
+        "cer": 0.008,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 235.92871329844525,
+      "hnr": 4.966650709776453,
+      "duration_s": 5.035000000000001
+    },
+    "FhKgYk2uBHrZU0KRrJzU9": {
+      "n": 5,
+      "utmos22": 3.178271007537842,
+      "utmosv2": 2.81484375,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.034482758620689655,
+        "cer": 0.01,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 173.473757562021,
+      "hnr": 2.7927290460228167,
+      "duration_s": 4.525
+    },
+    "FrbHaCpfSy-Hi3CNsVTgq": {
+      "n": 5,
+      "utmos22": 2.9191184520721434,
+      "utmosv2": 2.610546875,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.06896551724137931,
+        "cer": 0.032,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 188.32930606073018,
+      "hnr": 2.9143701952151866,
+      "duration_s": 3.9799999999999995
+    },
+    "HoOumJl5j7VTSzvyKjBCw": {
+      "n": 5,
+      "utmos22": 1.300982403755188,
+      "utmosv2": 1.937890625,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.04597701149425287,
+        "cer": 0.018,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": NaN,
+      "hnr": NaN,
+      "duration_s": 5.765
+    },
+    "JsU0bW9zwE4dc5v784u3o": {
+      "n": 5,
+      "utmos22": 2.991082525253296,
+      "utmosv2": 2.812109375,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.034482758620689655,
+        "cer": 0.012,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 224.4344725999102,
+      "hnr": 4.582916355143414,
+      "duration_s": 4.295
+    },
+    "OhogZe_AZSBFqQKiOaO6s": {
+      "n": 5,
+      "utmos22": 2.9669455528259276,
+      "utmosv2": 2.405859375,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.022988505747126436,
+        "cer": 0.008,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 207.2700722848809,
+      "hnr": 3.4563692570717555,
+      "duration_s": 4.764999999999999
+    },
+    "R6NsJMFO5d9oWtz1By54a": {
+      "n": 5,
+      "utmos22": 3.0224788665771483,
+      "utmosv2": 2.0642578125,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 0.05747126436781609,
+        "cer": 0.02,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 92.22408113493037,
+      "hnr": 0.5859914176402855,
+      "duration_s": 3.4899999999999998
+    },
+    "_macro": {
+      "n_voices": 20,
+      "utmos22": 2.8290667021274567,
+      "utmosv2": 2.590615234375,
+      "wer": 0.044252873563218394,
+      "cer": 0.017300000000000003,
+      "f0_mean": NaN,
+      "hnr": NaN
+    }
+  }
+}

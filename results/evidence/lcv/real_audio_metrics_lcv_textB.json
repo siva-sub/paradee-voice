@@ -1,0 +1,34 @@
+{
+  "/data/runs/eval_real_lcv_textB": {
+    "2086": {
+      "n": 20,
+      "utmos22": 2.9181921243667603,
+      "utmosv2": 2.527734375,
+      "wer": {
+        "n_utterances": 20,
+        "wer": 0.12285714285714286,
+        "cer": 0.0792280345352971,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 73.60386252488986,
+      "hnr": NaN,
+      "duration_s": 5.785
+    },
+    "siva": {
+      "n": 20,
+      "utmos22": 3.610977756977081,
+      "utmosv2": 2.688720703125,
+      "wer": {
+        "n_utterances": 20,
+        "wer": 0.07142857142857142,
+        "cer": 0.042153377348908075,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 108.62350183461258,
+      "hnr": 1.5720096683120732,
+      "duration_s": 6.11875
+    }
+  }
+}

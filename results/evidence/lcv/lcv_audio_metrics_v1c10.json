@@ -1,0 +1,163 @@
+{
+  "/data/runs/eval_lcv_v1c60": {
+    "-Jrs-jLUa6wtAe9fQn2B1": {
+      "n": 5,
+      "utmos22": 1.3143007040023804,
+      "utmosv2": 1.4546875,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 1.0,
+        "cer": 1.0,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 194.09972936273476,
+      "hnr": -0.01162309574027039,
+      "duration_s": 6.01
+    },
+    "3V99y7KU7krubMVk89CJm": {
+      "n": 5,
+      "utmos22": 1.2732144117355346,
+      "utmosv2": 1.982421875,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 1.0,
+        "cer": 1.0,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": NaN,
+      "hnr": NaN,
+      "duration_s": 6.345000000000001
+    },
+    "4TU_FuGa2dxvCkNXc8dBP": {
+      "n": 5,
+      "utmos22": 1.3167929649353027,
+      "utmosv2": 1.2236328125,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 1.0,
+        "cer": 0.986,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 276.7704610000613,
+      "hnr": 0.2467576236662313,
+      "duration_s": 6.15
+    },
+    "5mDegfTT0it-1I0FYSWom": {
+      "n": 5,
+      "utmos22": 1.2716733932495117,
+      "utmosv2": 1.289453125,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 1.0,
+        "cer": 0.994,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 119.23945375400046,
+      "hnr": 0.13639895175132882,
+      "duration_s": 6.200000000000001
+    },
+    "6ho6tud5MqsuPWf398Jlp": {
+      "n": 5,
+      "utmos22": 1.3425508975982665,
+      "utmosv2": 1.9263671875,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 1.0,
+        "cer": 1.0,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 115.32862714013349,
+      "hnr": NaN,
+      "duration_s": 6.285
+    },
+    "9lgcZpqzGGxp9XT4Zo4os": {
+      "n": 5,
+      "utmos22": 1.296457004547119,
+      "utmosv2": 1.7486328125,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 1.0,
+        "cer": 0.994,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 72.45304202934365,
+      "hnr": NaN,
+      "duration_s": 6.29
+    },
+    "AWxWhaqVWrdo-38esSJ5p": {
+      "n": 5,
+      "utmos22": 1.3131991386413575,
+      "utmosv2": 1.6783203125,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 1.0,
+        "cer": 0.958,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": NaN,
+      "hnr": NaN,
+      "duration_s": 5.96
+    },
+    "AhyELOCtjJHOScwX4e0oA": {
+      "n": 5,
+      "utmos22": 1.3026026487350464,
+      "utmosv2": 1.5390625,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 1.0,
+        "cer": 0.986,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": NaN,
+      "hnr": NaN,
+      "duration_s": 6.029999999999999
+    },
+    "AmHJZCGWG78k3isbqMd90": {
+      "n": 5,
+      "utmos22": 1.3109889268875121,
+      "utmosv2": 1.4056640625,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 1.0,
+        "cer": 1.0,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 198.5801729439126,
+      "hnr": 0.13862998333577586,
+      "duration_s": 6.1450000000000005
+    },
+    "As_wyYyOwN8t-99D4fy99": {
+      "n": 5,
+      "utmos22": 1.2681268453598022,
+      "utmosv2": 1.73203125,
+      "wer": {
+        "n_utterances": 5,
+        "wer": 1.0,
+        "cer": 1.0,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 96.57211490819851,
+      "hnr": 0.029764696966730453,
+      "duration_s": 6.130000000000001
+    },
+    "_macro": {
+      "n_voices": 10,
+      "utmos22": 1.3009906935691833,
+      "utmosv2": 1.5980273437499999,
+      "wer": 1.0,
+      "cer": 0.9917999999999999,
+      "f0_mean": NaN,
+      "hnr": NaN
+    }
+  }
+}

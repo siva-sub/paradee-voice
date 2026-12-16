@@ -36,9 +36,11 @@ class PilotCorpus:
                 v = vp.stem
                 if v not in self.splits["train"] + self.splits["dev"] + self.splits["test"]:
                     self.splits["train"].append(v)
-        self.train_rows = [r for v in self.splits["train"] if v in self.voices for r in self.voices[v]["targets"]]
-        self.dev_rows = [r for v in self.splits["dev"] if v in self.voices for r in self.voices[v]["targets"]]
-        self.test_rows = [r for v in self.splits["test"] if v in self.voices for r in self.voices[v]["targets"]]
+        # Text-side positions are fixed at 512 (BOS + up to 510 phonemes + EOS);
+        # drop overlong real rows (e.g. LCV target spans with >510 phonemes).
+        self.train_rows = [r for v in self.splits["train"] if v in self.voices for r in self.voices[v]["targets"] if len(r["ids"]) <= 512]
+        self.dev_rows = [r for v in self.splits["dev"] if v in self.voices for r in self.voices[v]["targets"] if len(r["ids"]) <= 512]
+        self.test_rows = [r for v in self.splits["test"] if v in self.voices for r in self.voices[v]["targets"] if len(r["ids"]) <= 512]
         # ref features
         feat_voices = {}
         for root in self.roots:

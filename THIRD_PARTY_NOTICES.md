@@ -36,6 +36,13 @@ authors.
 - **Whisper large-v3 / faster-whisper** — MIT; used for WER/CER and approximate
   word alignment in the Phase-4 experiments; not shipped.
 - **UTMOS22-strong (SpeechMOS v1.2.0)** and **UTMOSv2** — MIT; evaluation-only.
+- **LibriVox Character Voices** (`RPGForgeAI/librivox-character-voices`) —
+  3,713 reference clips / 18.8 h from LibriVox dramatic readings; 3,300 clips
+  CC0 1.0, 305 LibriTTS-R + 108 VCTK CC BY 4.0. Used for the Phase-5 reader-
+  disjoint benchmark and training; **no raw clips or real-reader clones are
+  redistributed**. The dataset card asks users not to impersonate the readers.
+  Credit: RPGForgeAI and the LibriVox volunteers; LibriTTS-R (Koizumi et al.,
+  2023) and VCTK (Yamagishi et al., 2019) for the CC-BY clips.
 - **LibriTTS-R dev.clean** — CC BY 4.0, Koizumi et al. (2023), derived from
   LibriTTS/LibriSpeech/LibriVox. Used in the real-speaker probe and Phase-4
   experiments; **raw audio and real-speaker clones are not redistributed**.

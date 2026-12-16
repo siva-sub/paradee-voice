@@ -1,9 +1,8 @@
 # Private voice test — the user's own voice (consented)
 
-**Status:** 2026-12-16. **Private research use only; the recording and derived
-clips are NOT included in this public release.** Source: a consented own-voice
-recording (path withheld, not included)
-`private own-voice recording (path withheld, not included)` (65.27 s, 48 kHz stereo, 320 kbps),
+**Status:** 2026-12-16. **Private research use only; do not redistribute the
+reference or cloned outputs.** Source: the user's own recording
+`/home/siva/Downloads/Siva voice.mp3` (65.27 s, 48 kHz stereo, 320 kbps),
 provided explicitly for testing. Converted to 24 kHz mono
 (`results/private_voice/siva_voice_24k.wav`); peak 0.999, 20 speech segments,
 F0 mean ~132 Hz, 54.3 s total speech.
@@ -109,10 +108,27 @@ not clone this voice. Real-trained checkpoints are experimental on the volume
 and are **not** shipped. A usable personal clone will require the larger-data /
 exact-alignment / real-teacher path outlined in Phase 4, not small fine-tuning.
 
+## Phase-5 LCV real-training attempts (449 readers / 2.32 h)
+
+Using the CC0 subset of `RPGForgeAI/librivox-character-voices` (449 training
+readers, reader-disjoint; [PHASE5_LCV.md](PHASE5_LCV.md)), the user's voice was
+still not cloned:
+- LCV text-only (full, step1000) + base decoder: user ECAPA **−0.015**
+  (normalized −.111; anchor .612), WER **7.14%**, UTMOS22 **3.611** — worse
+  than base (WER 0.86%, UTMOS22 4.361) and still near chance identity;
+- LCV text frozen-core + base decoder: user ECAPA **−0.004** (normalized −.092),
+  WER **8.57%**, UTMOS22 **3.162**;
+- LCV real-trained decoders (teacher-real or student-consistent) collapsed on
+  every voice (WER ~100%, UTMOS22 1.3); user not evaluated separately as the
+  pipeline is unusable.
+The base Phase-2 model remains the best usable system for this voice and still
+does **not** clone it. LCV-trained checkpoints are experimental and not shipped;
+LCV raw audio and real-reader clones are not published.
+
 ## Listening samples (private)
 
-The private sample folder (not included in this release) held
-`reference_7p45s.wav`, `{p1,p2}_{ref_main,ref_alt}_held_{000,001,004}.wav`,
+`samples/private_voice/`: `reference_7p45s.wav`,
+`{p1,p2}_{ref_main,ref_alt}_held_{000,001,004}.wav`, plus
 `oracle_nearest_held_000..003.wav` (oracle diagnostic),
 `mapper_held_000..003.wav` (mapper) and `norm_clip_held_000..003.wav`
 (feature correction). Objective metrics say the zero-shot clips are generic
@@ -121,9 +137,9 @@ the reference. Listen as a sanity check, not as a successful clone.
 
 ## Files
 
-- Input/processed audio: private working folder (not included; do not redistribute).
-- Generated clips: private working folder (not included).
-- Evaluation: `results/private_voice_metrics.json` (included) and `scripts/private_voice_eval.py` (code included).
+- Input/processed audio: `results/private_voice/` (not for release).
+- Generated clips: `results/private_voice/audio_{p1,p2}_{ref_main,ref_alt}/`.
+- Evaluation: `results/private_voice/report.json`, `scripts/private_voice_eval.py`.
 - Feature OOD: `results/real_feature_ood.json`; oracle:
   `results/real_oracle_probe_report.json`, `scripts/real_oracle_probe.py`.
 - Privacy: raw audio and clones were uploaded only to the private Modal volume

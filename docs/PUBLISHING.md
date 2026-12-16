@@ -60,6 +60,22 @@ are **CC-BY-NC-4.0**; code is **Apache-2.0**. See
   free and shows the working samples. Local interactive inference is
   `run_demo.py` (validated from a fresh clone and from an HF download).
 
+## Phase-5 LCV update (2026-12-16)
+
+Added to the GitHub/HF docs and evidence: [PHASE5_LCV.md](PHASE5_LCV.md) and
+`results/evidence/lcv/` with the LCV reader-disjoint benchmark (60 unseen
+readers; baseline ECAPA normalized .015, WER 1.38%, UTMOS22 4.335), text-side
+and decoder-side real fine-tuning at 449 training readers/2.32 h, and its
+negative result (real decoders still WER ~100%; text-only WER 5.86%/UTMOS 3.465;
+frozen-core WER 4.43%/UTMOS 2.829). LCV scripts (`select_lcv.py`,
+`lcv_download.py`, `prepare_lcv_corpus.py`, `merge_lcv_shards.py`,
+`lcv_repair.py`, `eval_lcv.py`, `lcv_metrics.py`) and Modal stages are included.
+Dataset: https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices
+(CC0 LibriVox drama + CC-BY LibriTTS-R/VCTK; **not redistributed**; no
+impersonation of readers). LCV-trained checkpoints remain experimental and are
+**not** uploaded or shipped. No LCV clips, real-reader clones or user audio are
+published.
+
 ## What is **not** published
 
 - The user's private voice recording, its derived clips, or any clone of it.

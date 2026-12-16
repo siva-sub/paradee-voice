@@ -1,0 +1,34 @@
+{
+  "/data/runs/eval_real_lcv_frozen": {
+    "2086": {
+      "n": 20,
+      "utmos22": 1.499019694328308,
+      "utmosv2": 2.257763671875,
+      "wer": {
+        "n_utterances": 20,
+        "wer": 0.16,
+        "cer": 0.07668867445403758,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": NaN,
+      "hnr": NaN,
+      "duration_s": 3.2875
+    },
+    "siva": {
+      "n": 20,
+      "utmos22": 3.161850166320801,
+      "utmosv2": 2.764453125,
+      "wer": {
+        "n_utterances": 20,
+        "wer": 0.08571428571428572,
+        "cer": 0.0335195530726257,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 79.61577394952903,
+      "hnr": NaN,
+      "duration_s": 3.59125
+    }
+  }
+}

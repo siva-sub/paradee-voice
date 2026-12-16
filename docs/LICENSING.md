@@ -57,7 +57,16 @@ Paradee Voice will be developed and released on **two licence tracks**:
 
 ---
 
-## 4. Datasets: status, obligations, exclusions
+## 4. Datasets
+
+- **RPGForgeAI/librivox-character-voices** (Phase-5): 3,713 clips / 18.8 h;
+  3,300 LibriVox drama clips **CC0 1.0** (public domain recordings; metadata
+  released CC0) and 413 LibriTTS-R/VCTK clips **CC BY 4.0** (attribute LibriTTS-R
+  and VCTK). Dataset card: do not impersonate the readers. We used only the CC0
+  subset for Phase-5 and publish no raw clips/real-reader clones. Treat the
+  CC0 subset as clean-track-eligible *for character/reference use* subject to
+  the no-impersonation condition and counsel review; CC-BY clips require
+  attribution. See [PHASE5_LCV.md](PHASE5_LCV.md).: status, obligations, exclusions
 
 **Commercial-clean / conditional:**
 

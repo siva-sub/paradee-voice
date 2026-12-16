@@ -282,6 +282,36 @@ source-filter decoder cannot be adapted to real speech; real-audio training
 needs hours/hundreds of speakers, phoneme-level forced alignment, joint
 consistent training and WER/UTMOS gates. Phase-2 remains the best usable model.
 
+### 3.3e Phase-5 LibriVox Character Voices (LCV) benchmark — negative
+
+Full report: [PHASE5_LCV.md](PHASE5_LCV.md). Dataset:
+`RPGForgeAI/librivox-character-voices` (3,713 voices, 18.8 h; CC0 LibriVox
+drama + CC-BY LibriTTS-R/VCTK). Reader-disjoint corpus: 888 prepared voices
+(449 train readers / 629 targets / 2.32 h; 96 dev readers; 97 test readers),
+reference = first 6 s, target = remaining speech (disjoint words).
+
+Iteration 1 = 60 unseen test voices; quality = 20 voices × 5 heldout sentences.
+
+| Model | LCV ECAPA / norm | LCV WavLM / norm | UTMOS22 | WER | Cross-dataset ECAPA / norm | User ECAPA |
+|---|---:|---:|---:|---:|---:|---:|
+| Phase-2 base | .095 / .015 | .761 / .429 | **4.335** | **1.38%** | .133 / .002 | −.038 |
+| LCV text full + base decoder | **.107 / .035** | **.776 / .460** | 3.465 | 5.86% | **.161 / .059** | −.015 |
+| LCV text frozen-core + base decoder | .082 / −.002 | .748 / .382 | 2.829 | 4.43% | .145 / .022 | −.004 |
+| Base text + LCV teacher-real decoder | .068 / −.023 | .610 / .007 | 1.314 | **101.5%** | — | — |
+| LCV text + LCV teacher-real decoder | .069 / −.020 | .601 / −.026 | 1.272 | **100.4%** | — | — |
+| LCV text + LCV student-consistent decoder | .040 / −.062 | .551 / −.166 | 1.301 | **100.0%** | — | — |
+
+Baseline LCV per-voice ECAPA normalized quartiles −.092…+.117; anchor .791;
+cross-voice floor .084. Subgroups: female .012 / male .026; acted .025 /
+read .014; adult .030 / young .082 / old −.031 / child −.096.
+
+**At 30× the speakers and 7× the audio of Phase 4, real-audio decoder training
+still collapses intelligibility**; text-only training moves identity slightly
+but degrades WER ×4–10 and UTMOS22 by 0.9–2.3; frozen-core does not preserve
+quality. The real-speaker gap is structural (alignment, F0/N, decoder/conditioning,
+style bottleneck), not just data volume. No variant is usable; Phase-2 remains
+the best model.
+
 ### 3.4 Efficiency: measured export vs projections
 
 | Component | Params | Measured/quantised size | Status |
