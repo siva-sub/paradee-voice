@@ -16,6 +16,7 @@ real speakers, and a documented list of what failed.
 
 - 🤗 Model checkpoint: **https://huggingface.co/sivasub987/paradee-voice**
 - 💻 Code & docs: **https://github.com/siva-sub/paradee-voice**
+- 🎧 Static sample gallery: **https://huggingface.co/spaces/sivasub987/paradee-voice-demo**
 - 🎧 Working samples: [`samples/`](samples/) (synthetic voices only; see below)
 - 📊 Evidence: [`results/evidence/`](results/evidence/) and [`docs/`](docs/)
 - 📄 Model card: [`MODEL_CARD.md`](MODEL_CARD.md)
