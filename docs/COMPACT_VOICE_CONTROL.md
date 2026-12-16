@@ -3,6 +3,11 @@
 **Question.** Can a compact package (8–12M parameters, ≤12 MB int8/ONNX) do
 **voice direction** and **voice design** without shipping a 0.5B–3.5B model?
 
+> **Update (v2):** for text-driven intonation, modulation and emphasis (`*word*`,
+> question/exclamation contours, F0 range/final contour, WORLD F0 editing), see
+> [`COMPACT_INTONATION_V2.md`](COMPACT_INTONATION_V2.md) and
+> `samples/compact_control_v2/`. The v1 prototype below is the baseline.
+
 **Answer (this prototype).** Partly. We trained a **0.54M-parameter, 2.1 MB
 controller from scratch** and paired it with our existing **8M Paradee ONNX
 base** (8.46 MB): **8.43M parameters, 10.56 MB total**. It gives working

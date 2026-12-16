@@ -1,0 +1,51 @@
+{
+ "design_eval": {
+  "voice_acc": 0.9090909361839294,
+  "mae": {
+   "pitch_delta": 2.8820831775665283,
+   "rate": 0.46882209181785583,
+   "energy_offset": 2.8837594985961914,
+   "range_st": 2.1125965118408203,
+   "final_slope": 4.156161785125732,
+   "whisper": 1.0
+  },
+  "n": 11
+ },
+ "design_expr": {
+  "voice_acc": 1.0,
+  "mae": {
+   "pitch_delta": 2.862644910812378,
+   "rate": 0.29636138677597046,
+   "energy_offset": 3.1568315029144287,
+   "range_st": 0.595062792301178,
+   "final_slope": 1.6691020727157593,
+   "whisper": 1.0
+  },
+  "n": 7
+ },
+ "direction_eval": {
+  "mae": {
+   "d_pitch": 8.163482666015625,
+   "log_rate_ratio": 0.05322188138961792,
+   "d_energy": 2.5300779342651367,
+   "range_ratio": 0.20003122091293335,
+   "d_final": 0.9271339178085327,
+   "whisper": 1.0
+  },
+  "n": 2
+ },
+ "direction_expr": {
+  "mae": {
+   "d_pitch": 3.0490214824676514,
+   "log_rate_ratio": 0.27295058965682983,
+   "d_energy": 3.3523151874542236,
+   "range_ratio": 0.1628435254096985,
+   "d_final": 1.8742949962615967,
+   "whisper": 1.0
+  },
+  "n": 5
+ },
+ "n_train_design": 17,
+ "n_train_direction": 15,
+ "controller_params": 542096
+}

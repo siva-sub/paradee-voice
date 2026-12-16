@@ -11,7 +11,16 @@
 > comparison is public in [`samples/user_voice/`](samples/user_voice/). Details,
 > metrics and negative results below and in [`docs/`](docs/).
 >
-> **Latest (16 Dec 2026):** a compact **voice direction/design controller**
+> **Latest (16 Dec 2026):** a v2 **intonation / voice-modulation / text-emphasis**
+> controller: F0 range and final-contour targets, WORLD F0-contour editing,
+> `*word*` emphasis, question rises, exclamation boosts and comma continuations;
+> 12 held-out expressive cases vs Breeze reference and neutral base. Raw
+> expressive design pitch MAE 2.86 st, direction 3.05 st; calibrated demos; base
+> TTS not retrained; no human MOS. See [`samples/compact_control_v2/`](samples/compact_control_v2/)
+> and [`docs/COMPACT_INTONATION_V2.md`](docs/COMPACT_INTONATION_V2.md). Still
+> reference-only: Breeze (3.5B) / OmniVoice (0.6B); **no new-language compact TTS
+> yet** (Mandarin/Cantonese/Singlish planned).<br><br>
+> A compact **voice direction/design controller**
 > (0.54M, trained from scratch) is paired with our 8M base = **8.43M params /
 > 10.56 MB**; Breeze TTS 2 (3.5B) and OmniVoice (0.6B) are **reference-only** and
 > not shipped. **Breeze TTS 2 voice design/direction reference samples** and a
@@ -40,6 +49,30 @@ real speakers, and a documented list of what failed.
 - 🌏 Multilingual status: [`samples/multilingual/`](samples/multilingual/)
 - 📊 Evidence: [`results/evidence/`](results/evidence/) and [`docs/`](docs/)
 - 📄 Model card: [`MODEL_CARD.md`](MODEL_CARD.md)
+
+## Compact intonation, voice modulation & text emphasis — v2 (16 Dec 2026)
+
+- **Package:** same 8M English base + **0.54M controller v2** (trained from
+  scratch; 17 design + 15 direction Breeze reference clips + 12 new expressive
+  held-out cases) = **8.43M params / ~10.6 MB**.
+- **New:** utterance-level **F0 range / final-contour** targets and text
+  features; **WORLD/pyworld F0-contour editing**; text frontend with
+  `*word*`/`**word**`/`[em]`/ALL-CAPS emphasis (+2.8 st F0, +~60% energy),
+  question rises (+2.8 st over clause), exclamation boosts, comma continuation,
+  content-word modulation; calibrated style range expansion.
+- **Held-out expressive eval (12 cases):** F0 range increased in 8/12 (SG auntie
+  5.48→6.76 st; haughty 3.02→4.22; news 4.53→5.28); final contours moved in
+  intended directions in most; raw design-expressive pitch MAE 2.86 st, rate
+  .30 w/s, range .60 st, final 1.67 st; direction-expressive pitch 3.05 st.
+  Small-n; no human MOS; **base TTS not retrained; 4 English voices; emphasis
+  timing approximated; no learned emotion/events**.
+- **Samples:** [`samples/compact_control_v2/`](samples/compact_control_v2/)
+  (Breeze reference vs neutral base vs v2; emphasis highlighted); report:
+  [`docs/COMPACT_INTONATION_V2.md`](docs/COMPACT_INTONATION_V2.md); code:
+  `scripts/prosody_*.py`; controller: `models/voice_control_v2/`.
+- **Next:** train the 8M TTS itself with expressive/design data (typed
+  emotion/event rows + caption→48-d style encoder over 200–500+ speakers);
+  from-scratch Mandarin/Cantonese/Singlish. Breeze/OmniVoice remain reference-only.
 
 ## Compact voice direction & design (16 Dec 2026)
 

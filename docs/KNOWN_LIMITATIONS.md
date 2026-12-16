@@ -6,6 +6,14 @@ under "Not yet demonstrated".
 
 ## 0. Latest (16 Dec 2026) — compact control and multilingual status
 
+- **Compact v2 intonation/emphasis** (`docs/COMPACT_INTONATION_V2.md`): the
+  controller now predicts F0 range/final contour and text features; WORLD
+  contour editing + `*word*` emphasis, question rises, exclamation boosts and
+  comma continuations. Held-out expressive eval: F0 range increased in 8/12
+  cases; final contours changed in intended directions in most; raw expressive
+  design pitch MAE 2.86 st, direction expressive 3.05 st; calibrated demos;
+  **base TTS still not retrained**, 4 English voices, approximate word timing,
+  no human MOS, no learned emotion/events.
 - **Compact direction/design prototype** (`docs/COMPACT_VOICE_CONTROL.md`):
   our 8M English ONNX base + a 0.54M controller trained from scratch (8.43M
   params, 10.56 MB). It only controls **prosody** (pitch/pace/energy/whisper)
