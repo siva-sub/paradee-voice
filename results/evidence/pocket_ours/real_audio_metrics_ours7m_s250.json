@@ -1,0 +1,34 @@
+{
+  "/data/runs/pocket_eval/ours7m_s250/real": {
+    "2086": {
+      "n": 20,
+      "utmos22": 4.222488689422607,
+      "utmosv2": 2.91845703125,
+      "wer": {
+        "n_utterances": 20,
+        "wer": 0.04,
+        "cer": 0.008125952260030472,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 124.5533231894107,
+      "hnr": 2.069006544106608,
+      "duration_s": 5.432
+    },
+    "siva": {
+      "n": 20,
+      "utmos22": 4.187201702594757,
+      "utmosv2": 2.984765625,
+      "wer": {
+        "n_utterances": 20,
+        "wer": 0.05142857142857143,
+        "cer": 0.018283392585068562,
+        "backend": "jiwer:unknown",
+        "normalization": "lowercase; [^a-z0-9 ] -> space; collapse ws"
+      },
+      "f0_mean": 131.20081971670143,
+      "hnr": 0.8677493067671065,
+      "duration_s": 5.732
+    }
+  }
+}

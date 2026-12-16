@@ -32,6 +32,9 @@ evidence paths are relative to `paradee_voice/`.
 
 ## C. Experimental roadmap — complete
 
+- **[PHASE7_OWN_FINETUNE.md](PHASE7_OWN_FINETUNE.md)** — our own fine-tuned
+  Pocket TTS 7m on 628 LCV train voices; clones at near-official quality, not
+  from scratch; checkpoint private.
 - **[PHASE6_POCKET_TTS.md](PHASE6_POCKET_TTS.md)** — working real-speaker
   cloning path via Kyutai Pocket TTS small models on our harness; user's voice
   partially cloned (private; 18m + 15 s ref ≈.563 normalized).
@@ -98,6 +101,7 @@ evidence paths are relative to `paradee_voice/`.
 | Phase-4 real-audio training | [PHASE4_EXPERIMENTS.md](PHASE4_EXPERIMENTS.md), `/data/corpus/real_pilot`, `results/train_*_real.log`, `results/real_audio_metrics*.json` |
 | Phase-5 LCV benchmark/training | [PHASE5_LCV.md](PHASE5_LCV.md), `results/evidence/lcv/`, `scripts/*lcv*.py`, `/data/corpus/lcv_real` |
 | Phase-6 Pocket TTS working clone | [PHASE6_POCKET_TTS.md](PHASE6_POCKET_TTS.md), `samples/pocket_tts/`, `run_pocket_demo.py`, `results/eval_pocket_*_report.json` |
+| Phase-7 own fine-tune | [PHASE7_OWN_FINETUNE.md](PHASE7_OWN_FINETUNE.md), `configs/pocket_ours_7m.yaml`, `scripts/build_pocket_lcv_manifest.py`, `results/evidence/pocket_ours/` |
 | Phase-2 real-speaker re-check | Addendum in [REAL_SPEAKER_PROBE.md](REAL_SPEAKER_PROBE.md), `results/real_speaker_probe_phase2/`, `results/real_speaker_probe_phase2_identity_report.json` |
 | Voice-design prototype | [VOICE_DESIGN_PROTOTYPE.md](VOICE_DESIGN_PROTOTYPE.md), `results/design/` |
 | Phase-2 negative arms | multi-style and reference-F0 logs in `results/train_*_ms.log`, `results/train_text_f0ref*.log`, [PHASE2_EXPERIMENTS.md](PHASE2_EXPERIMENTS.md) |

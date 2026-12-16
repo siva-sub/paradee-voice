@@ -309,3 +309,17 @@ Executed since the plan was written; details in
   or distill 18m into 8–12M; port in-context flow-matching recipe and train on
   LibriTTS-R/HiFiTTS-2; improve user clone with 10–20 s clean reference/default
   100M model; keep private voice private.
+
+---
+
+## Phase-7 outcome update (2026-12-16)
+
+- Trained our own fine-tune: official Pocket TTS 7m on 628 LCV train voices /
+  2.32 h, 1000 steps (best step 250) on one L4.
+- Our 7m-LCV checkpoint clones real speakers: LCV ECAPA .451/.521, real macro
+  .520/.768, user .277/.406, WER 4.0–6.0%, UTMOS22 4.12–4.22 — comparable to
+  official 7m but not better; official 18m best identity; our 8M ONNX still
+  does not clone.
+- Checkpoint private (gated CC-BY-4.0 derivative); next: fine-tune on
+  HiFiTTS-2/LibriTTS-R 200 h+ (5–20k steps), or from-scratch/distill to 8–12M
+  ONNX; license review before releasing derivative weights.

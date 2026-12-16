@@ -48,6 +48,29 @@ real speakers, and a documented list of what failed.
 3. **A working `[speed]`/`[pause]`-capable offline clone API** (`ParadeeVoice`)
    and ONNX runtime are in this repo; see [Quickstart](#quickstart).
 
+## Our own fine-tuned real-cloning checkpoint (Phase 7)
+
+We fine-tuned official Pocket TTS 7m on **628 LCV train voices / 2.32 h**
+(reader-disjoint; no user voice) for 1000 steps; best validation at step 250
+(64 MB fp32; 16.6M total params incl. Mimi). This is **our own trained
+checkpoint** (a fine-tune, not from scratch):
+
+| Model | LCV ECAPA / norm | Real ECAPA / norm | User ECAPA / norm | LCV WER / UTMOS22 | 2086 WER / UTMOS22 | User WER / UTMOS22 |
+|---|---:|---:|---:|---:|---:|---:|
+| Phase-2 base (8M ONNX) | .095 / .015 | .133 / .002 | −.038 / −.152 | 1.38% / 4.335 | 1.14% / 4.418 | 0.86% / 4.361 |
+| Official Pocket TTS 7m | .459 / .531 | .548 / .821 | .282 / .415 | 5.75% / 4.181 | 4.29% / 4.312 | 5.43% / 4.215 |
+| **Ours 7m-LCV (step 250)** | **.451 / .521** | **.520 / .768** | **.277 / .406** | **5.98% / 4.124** | **4.00% / 4.222** | **5.14% / 4.187** |
+| Official Pocket TTS 18m | .487 / .570 | .561 / .852 | .336 / .510 | 6.32% / 4.197 | 5.43% / 4.315 | 5.14% / 4.042 |
+
+Our checkpoint **clones real speakers** and matches official 7m within noise
+(slightly lower identity, small real-speaker WER gains), but does **not** beat
+the official small models; official 18m remains best identity (user .510, ≈.563
+with 15 s ref). It is a fine-tune from pretrained Pocket TTS, not from scratch;
+from-scratch needs ~400k steps on ~2000 h. Weights are **private/experimental**
+(derivative of gated CC-BY-4.0 weights, not redistributed); configs, logs,
+metrics and a CC0 demo (`samples/pocket_tts/ours7m_lcv_clone_mrs_jones.wav`) are
+published. Full report: [`docs/PHASE7_OWN_FINETUNE.md`](docs/PHASE7_OWN_FINETUNE.md).
+
 ## Working real-speaker cloning path (Phase 6, external model)
 
 Our 8M ONNX package does **not** clone real speakers. A literature review

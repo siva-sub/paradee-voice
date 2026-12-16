@@ -99,6 +99,17 @@ under "Not yet demonstrated".
   the 2m total size (11.7M) is near our parameter budget and it is the weakest
   cloner. A compressed/ONNX 2m–7m build or in-house port remains future work.
   See [PHASE6_POCKET_TTS.md](PHASE6_POCKET_TTS.md).
+- **Our own fine-tuned cloning checkpoint (Phase-7) works but is a fine-tune,
+  not from scratch.** Fine-tuning official Pocket TTS 7m on 628 LCV train voices
+  / 2.32 h for 1000 steps (best step 250) gives real cloning: LCV ECAPA .451 /
+  normalized .521, real macro .520 / .768, user .277 / .406, WER 4.0–6.0%,
+  UTMOS22 4.12–4.22 — comparable to official 7m (.459/.531; .548/.821;
+  .282/.415) but not better; official 18m remains the best identity model and
+  our 8M ONNX package still does not clone. The checkpoint is a derivative of
+  gated CC-BY-4.0 Pocket TTS weights, 64 MB fp32 / 16.6M total params, private/
+  experimental and not redistributed. From-scratch training needs ~400k steps
+  on ~2000 h (days on one L4, ~17 h on an H100); 2.32 h is insufficient to beat
+  the official model. See [PHASE7_OWN_FINETUNE.md](PHASE7_OWN_FINETUNE.md).
 - **Phase-5 LCV scale test (449 readers / 2.32 h) is also negative.** On 60
   unseen LibriVox Character Voices readers the Phase-2 baseline is intelligible
   and natural (UTMOS22 4.335, WER 1.38%) but identity is near chance (ECAPA

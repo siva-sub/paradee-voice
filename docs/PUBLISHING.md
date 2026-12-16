@@ -95,6 +95,19 @@ Pocket TTS benchmark results (`results/eval_pocket_{2m,7m,18m}_report.json`,
   redistributed**; code is MIT; not our 8M ONNX package. The user's private
   voice clones remain unpublished. See Phase-6 report.
 
+## Phase-7 our own fine-tune (2026-12-16)
+
+Added [PHASE7_OWN_FINETUNE.md](PHASE7_OWN_FINETUNE.md), configs
+(`configs/pocket_model_7m.yaml`, `configs/pocket_ours_7m.yaml`), the LCV-to-
+Pocket manifest builder, training code path (`pocket_ours_train` Modal stage),
+log and metrics (`results/evidence/pocket_ours/`), and a CC0-reference demo
+(`samples/pocket_tts/ours7m_lcv_clone_mrs_jones.wav`). Result: our own 7m-LCV
+checkpoint clones real speakers at near-official quality (LCV ECAPA .451/.521;
+real .520/.768; user .277/.406; WER 4.0–6.0%, UTMOS22 4.12–4.22), but does not
+beat official 7m and is a fine-tune, not from scratch. **Weights are private/
+experimental (derivative of gated CC-BY-4.0 Pocket TTS) and are not published**;
+user private clips `samples/private_voice/ours7m_s250/` are not published.
+
 ## What is **not** published
 
 - The user's private voice recording, its derived clips, or any clone of it.

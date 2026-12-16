@@ -334,6 +334,25 @@ speakers; our 8M ONNX package does not.** Quality is lower than the base (WER
 18m the best identity. Pocket TTS is external (weights not redistributed; not the
 8M ONNX package; 45–107 MB fp32). Public CC0-reference demo: `samples/pocket_tts/`.
 
+### 3.3g Phase-7: our own Pocket TTS 7m fine-tune on LCV
+
+Full report: [PHASE7_OWN_FINETUNE.md](PHASE7_OWN_FINETUNE.md). Fine-tuned the
+official Pocket TTS 7m on 628 LCV train voices (449 readers, 2.32 h; no user
+voice), drifting objective, AdamW lr 5e-5, effective batch 64, 1000 steps on
+one L4; best validation at step 250 (1.1177 vs 1.1212/1.1215/1.1491 later).
+
+| Model | LCV ECAPA / norm | Real ECAPA / norm | User ECAPA / norm | LCV WER / UTMOS22 | 2086 WER / UTMOS22 | User WER / UTMOS22 |
+|---|---:|---:|---:|---:|---:|---:|
+| Official Pocket TTS 7m | .459 / .531 | .548 / .821 | .282 / .415 | 5.75% / 4.181 | 4.29% / 4.312 | 5.43% / 4.215 |
+| **Ours 7m-LCV (step 250)** | .451 / .521 | .520 / .768 | .277 / .406 | 5.98% / 4.124 | 4.00% / 4.222 | 5.14% / 4.187 |
+| Official Pocket TTS 18m | .487 / .570 | .561 / .852 | .336 / .510 | 6.32% / 4.197 | 5.43% / 4.315 | 5.14% / 4.042 |
+
+Our checkpoint **clones** (base: LCV .095/.015; real .133/.002; user −.038) at
+near-official 7m quality, with small WER gains on real speakers; it is a
+fine-tune of pretrained Pocket TTS weights, not from scratch, and does not beat
+the official small models. Checkpoint private (derivative of gated CC-BY-4.0
+weights); recipes/logs/metrics and CC0 demo published.
+
 ### 3.4 Efficiency: measured export vs projections
 
 | Component | Params | Measured/quantised size | Status |

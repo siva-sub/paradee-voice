@@ -22,10 +22,11 @@ def main():
     ap.add_argument("--model", default="english_18m_2026-10",
                     help="english_18m_2026-10 (best identity), english_7m_2026-10 (best balance), english_2m_2026-10")
     ap.add_argument("--seed", type=int, default=2026)
+    ap.add_argument("--config", default="", help="local Pocket TTS model config YAML (e.g. our fine-tuned 7m-LCV checkpoint)")
     args = ap.parse_args()
     import numpy as np, soundfile as sf, torch
     from pocket_tts import TTSModel
-    model = TTSModel.load_model(language=args.model)
+    model = TTSModel.load_model(config=args.config) if args.config else TTSModel.load_model(language=args.model)
     state = model.get_state_for_audio_prompt(args.reference)
     torch.manual_seed(args.seed)
     audio = model.generate_audio(state, args.text, copy_state=True).detach().cpu().numpy().squeeze()

@@ -517,3 +517,31 @@ latency misses the 100 ms target.
   45–107 MB fp32, PyTorch CPU, not our ONNX package, not redistributed;
   public demo uses a CC0 LibriVox reference (`samples/pocket_tts/`); user
   voice/clones remain private.
+
+## 14. Phase-7 our own fine-tuned real-cloning checkpoint (2026-12-16)
+
+- **Question:** the Phase-6 working clone was an external Pocket TTS benchmark;
+  now train our own version.
+- **Method:** fine-tune official Pocket TTS 7m (`english_7m_2026-10`) on LCV
+  train readers: 628 rows / 449 readers / 2.32 h (target anchor.wav, transcript,
+  word timings reconstructed from our frame alignment; reader-disjoint valid 132
+  rows); drifting objective (temp 10, num_neg 64), AdamW lr 5e-5, warmup 100,
+  constant, wd 0, max_norm 3, batch 8 × grad_accum 8 (effective 64), 1000 steps,
+  one Modal L4; ~22 min training + ~1 min latent precompute. Patched upstream
+  training code locally: keep drifting sampler head on fine-tune; disable
+  torch.compile/Muon compile (Triton/libcuda build failure); used AdamW.
+- **Validation:** step 250 1.1177 (best); 500 1.1212; 750 1.1215; 1000 1.1491
+  (overfit). Selected step 250; our checkpoint is a 64 MB fp32 exported
+  `model.safetensors` / `checkpoint_00000250.pt`, private.
+- **Results (ours 7m-LCV step 250 vs official 7m):** LCV ECAPA .451/.521 vs
+  .459/.531 (WavLM norm .887 vs .873); real macro .520/.768 vs .548/.821;
+  user .277/.406 vs .282/.415; LCV WER 5.98%/UTMOS22 4.124 vs 5.75%/4.181;
+  2086 WER 4.00%/UTMOS 4.222 vs 4.29%/4.312; user WER 5.14%/UTMOS 4.187 vs
+  5.43%/4.215. Official 18m remains best identity (LCV .487/.570; real
+  .561/.852; user .336/.510, ≈.563 with 15 s ref).
+- **Outcome:** we trained our own real-cloning checkpoint; it works and clones
+  at near-official 7m quality, with small real-speaker WER gains and slightly
+  lower identity, but does not beat official 7m and is a fine-tune, not from
+  scratch. Weights private/experimental (gated CC-BY-4.0 derivative); recipes,
+  logs, metrics and a CC0 demo published. Report:
+  [PHASE7_OWN_FINETUNE.md](PHASE7_OWN_FINETUNE.md).

@@ -39,6 +39,13 @@ authors.
   not part of our Apache-2.0 code / CC-BY-NC-4.0 weights package. Do not use it
   to impersonate readers or real people.
 
+- **Phase-7 derivative checkpoint:** our fine-tuned Pocket TTS 7m (`ours7m-LCV`,
+  trained on CC0 LCV train readers) is a derivative of the gated CC-BY-4.0
+  Pocket TTS weights. It is kept private/experimental and is **not
+  redistributed**; any redistribution must satisfy CC-BY-4.0 attribution and the
+  official gated terms. Configs, scripts, logs/metrics and our CC0-reference
+  demo output are published without weights.
+
 ## Training / evaluation tools (not shipped as model weights)
 
 - **SpeechBrain ECAPA-TDNN** (`speechbrain/spkrec-ecapa-voxceleb`) — Apache-2.0

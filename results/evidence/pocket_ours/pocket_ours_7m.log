@@ -1,0 +1,264 @@
+✓ Initialized. View run at 
+https://modal.com/apps/sivasub987/main/ap-6BzWjwjmK1DnAlaj7lHq31
+✓ Created objects.
+├── ✓ Uploaded /home/siva/tamil tts/paradee_voice/modal_app.py
+├── ✓ Uploaded /home/siva/tamil tts/paradee_voice/tests
+├── ✓ Uploaded /home/siva/tamil tts/paradee_voice/src
+├── ✓ Uploaded /home/siva/tamil tts/paradee_voice/scripts
+├── ✓ Uploaded /home/siva/tamil tts/paradee_voice/vendor/paradee
+├── ✓ Created Function probe_style.
+├── ✓ Created Function gen_corpus.
+├── ✓ Created Function probe_oracle.
+├── ✓ Created Function smoke.
+├── ✓ Created Function train_vhead.
+├── ✓ Created Function precompute_refs.
+├── ✓ Created Function inspect_models.
+├── ✓ Created Function train_text.
+├── ✓ Created Function prepare_encoder_data.
+├── ✓ Created Function train_vhead_gan.
+├── ✓ Created Function compute_descriptors.
+├── ✓ Created Function eval_style_mapping.
+├── ✓ Created Function gen_blends.
+├── ✓ Created Function analyze_oracle.
+├── ✓ Created Function run_tests.
+├── ✓ Created Function inspect_oracle_styles.
+├── ✓ Created Function revise_split.
+├── ✓ Created Function export_continuous.
+├── ✓ Created Function train_encoder.
+├── ✓ Created Function eval_continuous.
+├── ✓ Created Function eval_generated.
+├── ✓ Created Function real_feature_probe.
+├── ✓ Created Function check_mel.
+├── ✓ Created Function eval_real_phase2.
+├── ✓ Created Function export_encoder.
+├── ✓ Created Function real_feature_ood.
+├── ✓ Created Function train_real_mapper.
+├── ✓ Created Function real_oracle_probe.
+├── ✓ Created Function real_retrieval_eval.
+├── ✓ Created Function private_voice_eval.
+├── ✓ Created Function fix_eval_voices.
+├── ✓ Created Function debug_bank.
+├── ✓ Created Function real_feature_variants.
+├── ✓ Created Function real_prepare_probe.
+├── ✓ Created Function asr_probe.
+├── ✓ Created Function eval_lcv.
+├── ✓ Created Function eval_generated_identity.
+├── ✓ Created Function build_real_cond.
+├── ✓ Created Function prepare_real_corpus.
+├── ✓ Created Function eval_real_trained.
+├── ✓ Created Function lcv_download.
+├── ✓ Created Function real_corpus_check.
+├── ✓ Created Function pocket_ours_train.
+├── ✓ Created Function lcv_merge.
+├── ✓ Created Function real_target_stats.
+├── ✓ Created Function train_lcv_mapper.
+├── ✓ Created Function whisper_probe2.
+├── ✓ Created Function lcv_repair.
+└── ✓ Created Function lcv_prepare.
+installing training deps...
+
+[notice] A new release of pip is available: 25.1.1 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+
+[notice] A new release of pip is available: 25.1.1 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+patched muon compile
+starting training: /usr/local/bin/python -m training.train /data/runs/pocket_ours/train_config_7m.yaml
+[16-12 11:00:55 INFO train] logging to /data/runs/pocket_ours_7m/logs/train_20261216-110055.log
+[16-12 11:00:55 INFO train] torch 2.15.0+cu132 | cuda (NVIDIA L4) | world size 1
+[16-12 11:00:55 INFO train] resolved config from /data/runs/pocket_ours/train_config_7m.yaml:
+data:
+  train_jsonl: /data/runs/pocket_ours/train_aligned.jsonl
+  valid_jsonl: /data/runs/pocket_ours/valid_aligned.jsonl
+  max_duration_sec: 20.0
+  max_voice_prompt_sec: 5.0
+  prompt_trim_max_sec: 0.5
+  final_punct_dropout: 0.3
+  shuffle: true
+  loader_procs: 2
+  num_bucket_batches: 3
+  precompute: true
+flow:
+  type: drifting
+  kwargs:
+    temp: 10.0
+    temp_loss_weight: 1.0
+    num_neg: 64
+optim:
+  lr: 5.0e-05
+  weight_decay: 0.0
+  betas:
+  - 0.9
+  - 0.999
+  eps: 1.0e-08
+  max_norm: 3.0
+  warmup_steps: 100
+  schedule: constant
+  lr_min_ratio: 0.0
+  type: adamw
+  muon_lr: 0.0005
+  muon_momentum: 0.95
+  muon_head: false
+  muon_rms_match: false
+  muon_polar_steps: 6
+refl:
+  enabled: false
+  rows: 4
+  temp: 0.3
+  max_sec: 20.0
+  utmos_weight: 0.0
+  ctc_weight: 0.0
+  ctc_model: facebook/wav2vec2-large-960h-lv60-self
+  reward_decoder: ''
+  max_shift: 480
+rl:
+  enabled: false
+  text_file: ''
+  anchor_text_file: ''
+  anchor_rows: 8
+  group: 64
+  sigma: 0.5546
+  temp: 0.3
+  max_sec: 20.0
+  asr: openai/whisper-large-v3-turbo
+  rl_weight: 2.668
+  anchor_weight: 2.0
+  weight_noise: 0.0
+  weight_noise_chunk: 32
+model_config: /data/runs/pocket_ours/model_config_7m.yaml
+model_overrides: {}
+start_from_pretrained: true
+freeze_head: false
+reset_text_embedding: false
+run_dir: /data/runs/pocket_ours_7m
+batch_size: 8
+grad_accum_steps: 8
+max_steps: 1000
+seed: 42
+flow_batch_multiplier: 1
+eos_loss_weight: 0.1
+text_dropout: 0.2
+voice_dropout: 0.2
+stats_ema_steps: 200
+stats_ema_decay: 0.999
+log_freq: 20
+valid_freq: 250
+compile: true
+num_valid_batches: 50
+sample_sentences:
+- The quick brown fox jumps over the lazy dog.
+- Training is still running; this voice is a work in progress.
+- How much wood would a woodchuck chuck if a woodchuck could chuck wood?
+sample_freq: 10000
+sample_temp: 0.3
+sample_cfg_coef: 2.0
+ckpt_freq: 250
+num_ckpt_keep: 4
+ema_decay: 0.999
+distill_cfg_coef: 0.0
+distill_teacher_config: ''
+distill_teacher_overrides: {}
+distill_teacher_weights: ''
+distill_teacher_use_ema: true
+student_init_from: ''
+init_from_use_ema: true
+distill_teacher_cache: ''
+head_distill: false
+head_distill_from: ''
+head_distill_loss: mse
+head_distill_samples: 1
+head_distill_temp: 1.0
+head_init_from: ''
+[16-12 11:00:55 INFO pocket_tts.modules.text_conditioner] Loading sentencepiece tokenizer from /data/runs/pocket_ours/weights/english_7m/tokenizer.model
+[16-12 11:00:57 INFO train] flow_lm + objective: 4.2M trainable params
+[16-12 11:01:00 INFO train] starting training loop, first step can take a few minutes (compilation etc.)
+collect2: fatal error: cannot find ‘ld’
+compilation terminated.
+[16-12 11:01:14 INFO train] first step took 14s, including compilation
+[16-12 11:01:14 INFO train] step 1 | lr 5.00e-07 | grad 6.48 | 0.07 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1538', 'temp': '10.0000', 'std_mean': '4.2208', 'flow_loss': '1.1312', 'eos_loss': '0.2634', 'loss': '1.1575'}
+[16-12 11:01:15 INFO train] step 2 | lr 1.00e-06 | grad 6.71 | 0.75 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1283', 'temp': '10.0000', 'std_mean': '4.2113', 'flow_loss': '1.1030', 'eos_loss': '0.1785', 'loss': '1.1208'}
+[16-12 11:01:16 INFO train] step 3 | lr 1.50e-06 | grad 6.60 | 0.72 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1406', 'temp': '10.0000', 'std_mean': '4.3408', 'flow_loss': '1.1100', 'eos_loss': '0.1926', 'loss': '1.1292'}
+[16-12 11:01:23 INFO train] step 4 | lr 2.00e-06 | grad 6.44 | 0.16 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1585', 'temp': '10.0000', 'std_mean': '4.2589', 'flow_loss': '1.1299', 'eos_loss': '0.1220', 'loss': '1.1421'}
+[16-12 11:01:32 INFO train] step 5 | lr 2.50e-06 | grad 6.36 | 0.10 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1634', 'temp': '10.0000', 'std_mean': '4.4885', 'flow_loss': '1.1337', 'eos_loss': '0.0958', 'loss': '1.1433'}
+[16-12 11:01:40 INFO train] step 6 | lr 3.00e-06 | grad 6.59 | 0.13 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1318', 'temp': '10.0000', 'std_mean': '4.2224', 'flow_loss': '1.1093', 'eos_loss': '0.1451', 'loss': '1.1238'}
+[16-12 11:01:50 INFO train] step 7 | lr 3.50e-06 | grad 5.61 | 0.10 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1722', 'temp': '10.0000', 'std_mean': '4.4405', 'flow_loss': '1.1430', 'eos_loss': '0.1273', 'loss': '1.1557'}
+[16-12 11:01:57 INFO train] step 8 | lr 4.00e-06 | grad 5.79 | 0.13 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1490', 'temp': '10.0000', 'std_mean': '4.2471', 'flow_loss': '1.1223', 'eos_loss': '0.1493', 'loss': '1.1373'}
+[16-12 11:02:06 INFO train] step 9 | lr 4.50e-06 | grad 5.92 | 0.11 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1361', 'temp': '10.0000', 'std_mean': '4.2407', 'flow_loss': '1.1092', 'eos_loss': '0.1183', 'loss': '1.1211'}
+[16-12 11:02:11 INFO train] step 10 | lr 5.00e-06 | grad 5.04 | 0.22 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1408', 'temp': '10.0000', 'std_mean': '4.2435', 'flow_loss': '1.1136', 'eos_loss': '0.1592', 'loss': '1.1295'}
+[16-12 11:02:11 INFO train] per-step logging done, logging every 20 steps from now on
+[16-12 11:02:24 INFO train] step 20 | lr 1.00e-05 | grad 2.78 | 0.76 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1669', 'temp': '9.9999', 'std_mean': '4.3487', 'flow_loss': '1.1405', 'eos_loss': '0.2140', 'loss': '1.1619'}
+[16-12 11:02:51 INFO train] step 40 | lr 2.00e-05 | grad 1.79 | 0.74 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1458', 'temp': '9.9996', 'std_mean': '4.2591', 'flow_loss': '1.1233', 'eos_loss': '0.0930', 'loss': '1.1326'}
+[16-12 11:03:18 INFO train] step 60 | lr 3.00e-05 | grad 2.55 | 0.74 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1439', 'temp': '9.9990', 'std_mean': '4.2598', 'flow_loss': '1.1192', 'eos_loss': '0.0635', 'loss': '1.1256'}
+[16-12 11:03:45 INFO train] step 80 | lr 4.00e-05 | grad 5.65 | 0.75 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.2350', 'temp': '9.9982', 'std_mean': '4.3158', 'flow_loss': '1.2082', 'eos_loss': '0.0636', 'loss': '1.2145'}
+[16-12 11:04:12 INFO train] step 100 | lr 5.00e-05 | grad 3.08 | 0.75 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.2034', 'temp': '9.9971', 'std_mean': '4.2989', 'flow_loss': '1.1752', 'eos_loss': '0.0750', 'loss': '1.1827'}
+[16-12 11:04:39 INFO train] step 120 | lr 5.00e-05 | grad 2.30 | 0.72 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1743', 'temp': '9.9959', 'std_mean': '4.3209', 'flow_loss': '1.1404', 'eos_loss': '0.0530', 'loss': '1.1457'}
+[16-12 11:05:06 INFO train] step 140 | lr 5.00e-05 | grad 2.43 | 0.74 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1316', 'temp': '9.9948', 'std_mean': '4.2617', 'flow_loss': '1.1004', 'eos_loss': '0.0356', 'loss': '1.1039'}
+[16-12 11:05:33 INFO train] step 160 | lr 5.00e-05 | grad 2.88 | 0.75 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1745', 'temp': '9.9937', 'std_mean': '4.3119', 'flow_loss': '1.1394', 'eos_loss': '0.0383', 'loss': '1.1432'}
+[16-12 11:06:00 INFO train] step 180 | lr 5.00e-05 | grad 2.39 | 0.75 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1439', 'temp': '9.9926', 'std_mean': '4.2938', 'flow_loss': '1.1100', 'eos_loss': '0.0587', 'loss': '1.1159'}
+[16-12 11:06:27 INFO train] step 200 | lr 5.00e-05 | grad 5.03 | 0.75 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1582', 'temp': '9.9915', 'std_mean': '4.3233', 'flow_loss': '1.1231', 'eos_loss': '0.0627', 'loss': '1.1293'}
+[16-12 11:06:53 INFO train] step 220 | lr 5.00e-05 | grad 3.41 | 0.75 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1774', 'temp': '9.9906', 'std_mean': '4.2889', 'flow_loss': '1.1427', 'eos_loss': '0.0435', 'loss': '1.1471'}
+[16-12 11:07:20 INFO train] step 240 | lr 5.00e-05 | grad 2.90 | 0.74 it/s | rss 5.5+6.9 GiB | {'drifting_loss': '1.1340', 'temp': '9.9895', 'std_mean': '4.2569', 'flow_loss': '1.0994', 'eos_loss': '0.0406', 'loss': '1.1034'}
+[16-12 11:07:34 INFO training.dataloader.manifest] indexed 132 entries from /data/runs/pocket_ours/valid_aligned.jsonl (rank 0/1)
+[16-12 11:08:09 INFO train] valid @ step 250: {'drifting_loss': '1.1457', 'temp': '9.9890', 'std_mean': '4.2927', 'flow_loss': '1.1121', 'eos_loss': '0.0558', 'loss': '1.1177'}
+[16-12 11:08:10 INFO training.checkpointing] saved /data/runs/pocket_ours_7m/checkpoint_00000250.pt
+[16-12 11:08:10 INFO training.checkpointing] exported pocket-tts weights to /data/runs/pocket_ours_7m/model.safetensors
+[16-12 11:08:23 INFO train] step 260 | lr 5.00e-05 | grad 6.01 | 0.32 it/s | rss 5.7+6.9 GiB | {'drifting_loss': '1.1798', 'temp': '9.9885', 'std_mean': '4.3999', 'flow_loss': '1.1431', 'eos_loss': '0.0679', 'loss': '1.1499'}
+[16-12 11:08:50 INFO train] step 280 | lr 5.00e-05 | grad 3.53 | 0.75 it/s | rss 5.7+6.9 GiB | {'drifting_loss': '1.1315', 'temp': '9.9875', 'std_mean': '4.2682', 'flow_loss': '1.0950', 'eos_loss': '0.0381', 'loss': '1.0988'}
+[16-12 11:09:17 INFO train] step 300 | lr 5.00e-05 | grad 2.19 | 0.75 it/s | rss 5.7+6.9 GiB | {'drifting_loss': '1.1555', 'temp': '9.9864', 'std_mean': '4.2523', 'flow_loss': '1.1215', 'eos_loss': '0.1092', 'loss': '1.1324'}
+[16-12 11:09:44 INFO train] step 320 | lr 5.00e-05 | grad 5.33 | 0.74 it/s | rss 5.7+6.9 GiB | {'drifting_loss': '1.2270', 'temp': '9.9854', 'std_mean': '4.3072', 'flow_loss': '1.1925', 'eos_loss': '0.0341', 'loss': '1.1959'}
+[16-12 11:10:10 INFO train] step 340 | lr 5.00e-05 | grad 2.61 | 0.75 it/s | rss 5.7+6.9 GiB | {'drifting_loss': '1.1327', 'temp': '9.9844', 'std_mean': '4.2707', 'flow_loss': '1.0977', 'eos_loss': '0.0294', 'loss': '1.1006'}
+[16-12 11:10:37 INFO train] step 360 | lr 5.00e-05 | grad 2.42 | 0.74 it/s | rss 5.7+6.9 GiB | {'drifting_loss': '1.1087', 'temp': '9.9833', 'std_mean': '4.2379', 'flow_loss': '1.0757', 'eos_loss': '0.0429', 'loss': '1.0800'}
+[16-12 11:11:04 INFO train] step 380 | lr 5.00e-05 | grad 2.11 | 0.75 it/s | rss 5.7+6.9 GiB | {'drifting_loss': '1.1263', 'temp': '9.9823', 'std_mean': '4.2501', 'flow_loss': '1.0951', 'eos_loss': '0.0707', 'loss': '1.1022'}
+[16-12 11:11:31 INFO train] step 400 | lr 5.00e-05 | grad 2.77 | 0.75 it/s | rss 5.7+6.9 GiB | {'drifting_loss': '1.1136', 'temp': '9.9814', 'std_mean': '4.2467', 'flow_loss': '1.0815', 'eos_loss': '0.0338', 'loss': '1.0849'}
+[16-12 11:11:57 INFO train] step 420 | lr 5.00e-05 | grad 3.11 | 0.75 it/s | rss 5.7+6.9 GiB | {'drifting_loss': '1.1335', 'temp': '9.9805', 'std_mean': '4.2696', 'flow_loss': '1.0994', 'eos_loss': '0.0632', 'loss': '1.1057'}
+[16-12 11:12:24 INFO train] step 440 | lr 5.00e-05 | grad 2.46 | 0.75 it/s | rss 5.7+6.9 GiB | {'drifting_loss': '1.1559', 'temp': '9.9794', 'std_mean': '4.3071', 'flow_loss': '1.1216', 'eos_loss': '0.0535', 'loss': '1.1270'}
+[16-12 11:12:51 INFO train] step 460 | lr 5.00e-05 | grad 5.61 | 0.75 it/s | rss 5.7+6.9 GiB | {'drifting_loss': '1.1472', 'temp': '9.9786', 'std_mean': '4.2981', 'flow_loss': '1.1109', 'eos_loss': '0.0311', 'loss': '1.1140'}
+[16-12 11:13:17 INFO train] step 480 | lr 5.00e-05 | grad 3.68 | 0.75 it/s | rss 5.7+6.9 GiB | {'drifting_loss': '1.1311', 'temp': '9.9777', 'std_mean': '4.2892', 'flow_loss': '1.0971', 'eos_loss': '0.0394', 'loss': '1.1010'}
+[16-12 11:13:44 INFO train] step 500 | lr 5.00e-05 | grad 3.03 | 0.75 it/s | rss 5.7+6.9 GiB | {'drifting_loss': '1.1075', 'temp': '9.9768', 'std_mean': '4.2779', 'flow_loss': '1.0732', 'eos_loss': '0.0497', 'loss': '1.0782'}
+[16-12 11:13:44 INFO training.dataloader.manifest] indexed 132 entries from /data/runs/pocket_ours/valid_aligned.jsonl (rank 0/1)
+[16-12 11:14:04 INFO train] valid @ step 500: {'drifting_loss': '1.1488', 'temp': '9.9768', 'std_mean': '4.2636', 'flow_loss': '1.1161', 'eos_loss': '0.0508', 'loss': '1.1212'}
+[16-12 11:14:04 INFO training.checkpointing] saved /data/runs/pocket_ours_7m/checkpoint_00000500.pt
+[16-12 11:14:04 INFO training.checkpointing] exported pocket-tts weights to /data/runs/pocket_ours_7m/model.safetensors
+[16-12 11:14:31 INFO train] step 520 | lr 5.00e-05 | grad 5.04 | 0.42 it/s | rss 5.9+6.9 GiB | {'drifting_loss': '1.1273', 'temp': '9.9759', 'std_mean': '4.2613', 'flow_loss': '1.0947', 'eos_loss': '0.0461', 'loss': '1.0993'}
+[16-12 11:14:58 INFO train] step 540 | lr 5.00e-05 | grad 5.36 | 0.74 it/s | rss 5.9+6.9 GiB | {'drifting_loss': '1.1359', 'temp': '9.9750', 'std_mean': '4.2907', 'flow_loss': '1.1017', 'eos_loss': '0.0388', 'loss': '1.1056'}
+[16-12 11:15:25 INFO train] step 560 | lr 5.00e-05 | grad 4.10 | 0.75 it/s | rss 5.9+6.9 GiB | {'drifting_loss': '1.1197', 'temp': '9.9741', 'std_mean': '4.2859', 'flow_loss': '1.0857', 'eos_loss': '0.0374', 'loss': '1.0895'}
+[16-12 11:15:52 INFO train] step 580 | lr 5.00e-05 | grad 4.07 | 0.75 it/s | rss 5.9+6.9 GiB | {'drifting_loss': '1.1191', 'temp': '9.9733', 'std_mean': '4.2302', 'flow_loss': '1.0864', 'eos_loss': '0.0541', 'loss': '1.0918'}
+[16-12 11:16:19 INFO train] step 600 | lr 5.00e-05 | grad 3.28 | 0.74 it/s | rss 5.9+6.9 GiB | {'drifting_loss': '1.1321', 'temp': '9.9724', 'std_mean': '4.2677', 'flow_loss': '1.0995', 'eos_loss': '0.0569', 'loss': '1.1051'}
+[16-12 11:16:46 INFO train] step 620 | lr 5.00e-05 | grad 2.78 | 0.74 it/s | rss 5.9+6.9 GiB | {'drifting_loss': '1.1456', 'temp': '9.9714', 'std_mean': '4.2795', 'flow_loss': '1.1110', 'eos_loss': '0.0680', 'loss': '1.1178'}
+[16-12 11:17:12 INFO train] step 640 | lr 5.00e-05 | grad 3.42 | 0.75 it/s | rss 5.9+6.9 GiB | {'drifting_loss': '1.1137', 'temp': '9.9703', 'std_mean': '4.2598', 'flow_loss': '1.0838', 'eos_loss': '0.0461', 'loss': '1.0884'}
+[16-12 11:17:39 INFO train] step 660 | lr 5.00e-05 | grad 3.39 | 0.75 it/s | rss 5.9+6.9 GiB | {'drifting_loss': '1.1382', 'temp': '9.9694', 'std_mean': '4.2486', 'flow_loss': '1.1051', 'eos_loss': '0.0520', 'loss': '1.1103'}
+[16-12 11:18:06 INFO train] step 680 | lr 5.00e-05 | grad 3.26 | 0.75 it/s | rss 5.9+6.9 GiB | {'drifting_loss': '1.0983', 'temp': '9.9686', 'std_mean': '4.2312', 'flow_loss': '1.0648', 'eos_loss': '0.0525', 'loss': '1.0701'}
+[16-12 11:18:33 INFO train] step 700 | lr 5.00e-05 | grad 8.20 | 0.75 it/s | rss 5.9+6.9 GiB | {'drifting_loss': '1.1582', 'temp': '9.9677', 'std_mean': '4.2555', 'flow_loss': '1.1229', 'eos_loss': '0.0374', 'loss': '1.1266'}
+[16-12 11:18:59 INFO train] step 720 | lr 5.00e-05 | grad 5.33 | 0.75 it/s | rss 5.9+6.9 GiB | {'drifting_loss': '1.1053', 'temp': '9.9668', 'std_mean': '4.2467', 'flow_loss': '1.0721', 'eos_loss': '0.0398', 'loss': '1.0760'}
+[16-12 11:19:26 INFO train] step 740 | lr 5.00e-05 | grad 2.46 | 0.75 it/s | rss 5.9+6.9 GiB | {'drifting_loss': '1.1456', 'temp': '9.9659', 'std_mean': '4.3050', 'flow_loss': '1.1144', 'eos_loss': '0.0625', 'loss': '1.1206'}
+[16-12 11:19:40 INFO training.dataloader.manifest] indexed 132 entries from /data/runs/pocket_ours/valid_aligned.jsonl (rank 0/1)
+[16-12 11:19:59 INFO train] valid @ step 750: {'drifting_loss': '1.1470', 'temp': '9.9655', 'std_mean': '4.2481', 'flow_loss': '1.1167', 'eos_loss': '0.0489', 'loss': '1.1215'}
+[16-12 11:20:00 INFO training.checkpointing] saved /data/runs/pocket_ours_7m/checkpoint_00000750.pt
+[16-12 11:20:01 INFO training.checkpointing] exported pocket-tts weights to /data/runs/pocket_ours_7m/model.safetensors
+[16-12 11:20:14 INFO train] step 760 | lr 5.00e-05 | grad 3.30 | 0.41 it/s | rss 6.1+6.9 GiB | {'drifting_loss': '1.1300', 'temp': '9.9651', 'std_mean': '4.2642', 'flow_loss': '1.0978', 'eos_loss': '0.0608', 'loss': '1.1039'}
+[16-12 11:20:41 INFO train] step 780 | lr 5.00e-05 | grad 4.41 | 0.75 it/s | rss 6.1+6.9 GiB | {'drifting_loss': '1.1740', 'temp': '9.9642', 'std_mean': '4.2946', 'flow_loss': '1.1408', 'eos_loss': '0.0394', 'loss': '1.1448'}
+[16-12 11:21:08 INFO train] step 800 | lr 5.00e-05 | grad 5.50 | 0.74 it/s | rss 6.1+6.9 GiB | {'drifting_loss': '1.0941', 'temp': '9.9634', 'std_mean': '4.1955', 'flow_loss': '1.0663', 'eos_loss': '0.0491', 'loss': '1.0712'}
+[16-12 11:21:35 INFO train] step 820 | lr 5.00e-05 | grad 4.39 | 0.74 it/s | rss 6.1+6.9 GiB | {'drifting_loss': '1.1072', 'temp': '9.9625', 'std_mean': '4.2681', 'flow_loss': '1.0736', 'eos_loss': '0.0408', 'loss': '1.0776'}
+[16-12 11:22:02 INFO train] step 840 | lr 5.00e-05 | grad 6.45 | 0.74 it/s | rss 6.1+6.9 GiB | {'drifting_loss': '1.1207', 'temp': '9.9617', 'std_mean': '4.2162', 'flow_loss': '1.0916', 'eos_loss': '0.0647', 'loss': '1.0981'}
+[16-12 11:22:29 INFO train] step 860 | lr 5.00e-05 | grad 5.02 | 0.75 it/s | rss 6.1+6.9 GiB | {'drifting_loss': '1.1151', 'temp': '9.9609', 'std_mean': '4.2902', 'flow_loss': '1.0842', 'eos_loss': '0.0624', 'loss': '1.0904'}
+[16-12 11:22:56 INFO train] step 880 | lr 5.00e-05 | grad 6.29 | 0.74 it/s | rss 6.1+6.9 GiB | {'drifting_loss': '1.1353', 'temp': '9.9600', 'std_mean': '4.3091', 'flow_loss': '1.1043', 'eos_loss': '0.0557', 'loss': '1.1099'}
+[16-12 11:23:23 INFO train] step 900 | lr 5.00e-05 | grad 4.43 | 0.74 it/s | rss 6.1+6.9 GiB | {'drifting_loss': '1.1146', 'temp': '9.9591', 'std_mean': '4.2585', 'flow_loss': '1.0852', 'eos_loss': '0.0473', 'loss': '1.0900'}
+[16-12 11:23:49 INFO train] step 920 | lr 5.00e-05 | grad 4.12 | 0.75 it/s | rss 6.1+6.9 GiB | {'drifting_loss': '1.1348', 'temp': '9.9583', 'std_mean': '4.2356', 'flow_loss': '1.1044', 'eos_loss': '0.0384', 'loss': '1.1083'}
+[16-12 11:24:16 INFO train] step 940 | lr 5.00e-05 | grad 2.92 | 0.74 it/s | rss 6.1+6.9 GiB | {'drifting_loss': '1.1189', 'temp': '9.9575', 'std_mean': '4.2106', 'flow_loss': '1.0898', 'eos_loss': '0.0335', 'loss': '1.0931'}
+[16-12 11:24:43 INFO train] step 960 | lr 5.00e-05 | grad 2.67 | 0.75 it/s | rss 6.1+6.9 GiB | {'drifting_loss': '1.1034', 'temp': '9.9568', 'std_mean': '4.2253', 'flow_loss': '1.0746', 'eos_loss': '0.0480', 'loss': '1.0794'}
+[16-12 11:25:10 INFO train] step 980 | lr 5.00e-05 | grad 14.42 | 0.74 it/s | rss 6.1+6.9 GiB | {'drifting_loss': '1.0911', 'temp': '9.9559', 'std_mean': '4.2105', 'flow_loss': '1.0639', 'eos_loss': '0.0351', 'loss': '1.0674'}
+[16-12 11:25:37 INFO train] step 1000 | lr 5.00e-05 | grad 3.69 | 0.74 it/s | rss 6.1+6.9 GiB | {'drifting_loss': '1.0958', 'temp': '9.9551', 'std_mean': '4.2067', 'flow_loss': '1.0665', 'eos_loss': '0.0484', 'loss': '1.0713'}
+[16-12 11:25:37 INFO training.dataloader.manifest] indexed 132 entries from /data/runs/pocket_ours/valid_aligned.jsonl (rank 0/1)
+[16-12 11:25:58 INFO train] valid @ step 1000: {'drifting_loss': '1.1703', 'temp': '9.9551', 'std_mean': '4.2279', 'flow_loss': '1.1443', 'eos_loss': '0.0480', 'loss': '1.1491'}
+[16-12 11:25:58 INFO training.checkpointing] saved /data/runs/pocket_ours_7m/checkpoint_00001000.pt
+[16-12 11:26:00 INFO training.checkpointing] exported pocket-tts weights to /data/runs/pocket_ours_7m/model.safetensors
+[16-12 11:26:00 INFO training.checkpointing] saved /data/runs/pocket_ours_7m/checkpoint_00001000.pt
+[16-12 11:26:00 INFO training.checkpointing] exported pocket-tts weights to /data/runs/pocket_ours_7m/model.safetensors
+[16-12 11:26:00 INFO train] peak GPU memory 3.4 GiB
+[16-12 11:26:00 INFO train] done
+/usr/local/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 3 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+{"returncode": 0, "config": "/data/runs/pocket_ours/train_config_7m.yaml"}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/sivasub987/main/ap-6BzWjwjmK1DnAlaj7lHq31

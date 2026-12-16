@@ -152,6 +152,16 @@ and `pocket_18m_15sref/`, `pocket_7m_15sref/` (15.15 s concat ref); generated
 with `scripts/gen_pocket_eval.py` and the concat test. Public demo uses a **CC0
 LibriVox reference** (`samples/pocket_tts/`), not the user's voice.
 
+## Phase-7: our own fine-tuned 7m-LCV on the private voice
+
+Fine-tuning official Pocket TTS 7m on LCV train readers (628 voices / 2.32 h;
+no user voice) produced our own checkpoint with user ECAPA **.277** / normalized
+**.406**, WavLM .838, WER **5.14%**, UTMOS22 **4.187** — essentially matching
+official 7m (.282/.415; WER 5.43%; UTMOS 4.215) and better WER, not better
+identity. Official 18m + 15.15 s reference remains the best private clone
+(ECAPA .366, ≈.563 normalized; WER 5.14%, UTMOS 4.042). Private clips:
+`samples/private_voice/ours7m_s250/` (not published); checkpoint private.
+
 ## Listening samples (private)
 
 `samples/private_voice/`: `reference_7p45s.wav`,

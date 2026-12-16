@@ -14,6 +14,10 @@ https://github.com/kyutai-labs/pocket-tts, https://huggingface.co/kyutai/pocket-
   research preview of real-speaker voice cloning. The reference is a public
   domain LibriVox character recording, not a private person."
 
+- `ours7m_lcv_clone_mrs_jones.wav` — **our own fine-tuned Pocket TTS 7m**
+  (trained on 628 LCV train voices / 2.32 h; checkpoint private, not published;
+  near-official quality). See `docs/PHASE7_OWN_FINETUNE.md`.
+
 This is a **research demonstration of character-voice conditioning, not an
 impersonation of the reader**; the dataset card asks users not to impersonate
 individual readers. The user's own voice and its Pocket TTS clones are private

@@ -626,3 +626,15 @@ is not the path. Next architectural options: (i) adopt/package Pocket TTS small
 flow-matching recipe to an 8–12M ONNX runtime and train on LibriTTS-R/HiFiTTS-2;
 (iii) distill Pocket 18m/7m into our runtime. See
 [PHASE6_POCKET_TTS.md](PHASE6_POCKET_TTS.md).
+
+---
+
+## 19. Phase-7 own fine-tune (2026-12-16)
+
+We fine-tuned the official Pocket TTS 7m (in-context flow matching + Mimi) on
+628 LCV train voices / 2.32 h for 1000 steps and selected step 250. Our own
+checkpoint clones real speakers at near-official 7m quality (LCV ECAPA .451 /
+normalized .521; real .520/.768; user .277/.406) but does not beat official 7m;
+the 8M ONNX architecture remains non-cloning. Checkpoint private/experimental;
+next: larger fine-tune on HiFiTTS-2/LibriTTS-R or from-scratch/distillation to
+an 8–12M ONNX runtime. See [PHASE7_OWN_FINETUNE.md](PHASE7_OWN_FINETUNE.md).
