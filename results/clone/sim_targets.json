@@ -1,0 +1,142 @@
+[
+ {
+  "label": "warm_woman | ours7m_s250 clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_warm_woman.wav",
+  "cand": "/data/runs/clone_probe/ours7m_s250__warm_woman.wav",
+  "ecapa": 0.234,
+  "wavlm": 0.844
+ },
+ {
+  "label": "warm_woman | official7m clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_warm_woman.wav",
+  "cand": "/data/runs/clone_probe/official7m__warm_woman.wav",
+  "ecapa": 0.225,
+  "wavlm": 0.845
+ },
+ {
+  "label": "warm_woman | official18m clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_warm_woman.wav",
+  "cand": "/data/runs/clone_probe/official18m__warm_woman.wav",
+  "ecapa": 0.249,
+  "wavlm": 0.853
+ },
+ {
+  "label": "warm_woman | v3 base-voice output vs ref",
+  "ref": "/data/runs/clone_probe/ref_warm_woman.wav",
+  "cand": "/data/runs/clone_probe/v3__warm_woman.wav",
+  "ecapa": 0.167,
+  "wavlm": 0.813
+ },
+ {
+  "label": "sg_auntie | ours7m_s250 clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_sg_auntie.wav",
+  "cand": "/data/runs/clone_probe/ours7m_s250__sg_auntie.wav",
+  "ecapa": 0.163,
+  "wavlm": 0.852
+ },
+ {
+  "label": "sg_auntie | official7m clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_sg_auntie.wav",
+  "cand": "/data/runs/clone_probe/official7m__sg_auntie.wav",
+  "ecapa": 0.236,
+  "wavlm": 0.841
+ },
+ {
+  "label": "sg_auntie | official18m clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_sg_auntie.wav",
+  "cand": "/data/runs/clone_probe/official18m__sg_auntie.wav",
+  "ecapa": 0.127,
+  "wavlm": 0.806
+ },
+ {
+  "label": "sg_auntie | v3 base-voice output vs ref",
+  "ref": "/data/runs/clone_probe/ref_sg_auntie.wav",
+  "cand": "/data/runs/clone_probe/v3__sg_auntie.wav",
+  "ecapa": 0.006,
+  "wavlm": 0.649
+ },
+ {
+  "label": "old_storyteller | ours7m_s250 clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_old_storyteller.wav",
+  "cand": "/data/runs/clone_probe/ours7m_s250__old_storyteller.wav",
+  "ecapa": 0.513,
+  "wavlm": 0.974
+ },
+ {
+  "label": "old_storyteller | official7m clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_old_storyteller.wav",
+  "cand": "/data/runs/clone_probe/official7m__old_storyteller.wav",
+  "ecapa": 0.527,
+  "wavlm": 0.969
+ },
+ {
+  "label": "old_storyteller | official18m clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_old_storyteller.wav",
+  "cand": "/data/runs/clone_probe/official18m__old_storyteller.wav",
+  "ecapa": 0.623,
+  "wavlm": 0.977
+ },
+ {
+  "label": "old_storyteller | v3 base-voice output vs ref",
+  "ref": "/data/runs/clone_probe/ref_old_storyteller.wav",
+  "cand": "/data/runs/clone_probe/v3__old_storyteller.wav",
+  "ecapa": 0.054,
+  "wavlm": 0.32
+ },
+ {
+  "label": "newsreader | ours7m_s250 clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_newsreader.wav",
+  "cand": "/data/runs/clone_probe/ours7m_s250__newsreader.wav",
+  "ecapa": 0.457,
+  "wavlm": 0.941
+ },
+ {
+  "label": "newsreader | official7m clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_newsreader.wav",
+  "cand": "/data/runs/clone_probe/official7m__newsreader.wav",
+  "ecapa": 0.375,
+  "wavlm": 0.921
+ },
+ {
+  "label": "newsreader | official18m clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_newsreader.wav",
+  "cand": "/data/runs/clone_probe/official18m__newsreader.wav",
+  "ecapa": 0.484,
+  "wavlm": 0.916
+ },
+ {
+  "label": "newsreader | v3 base-voice output vs ref",
+  "ref": "/data/runs/clone_probe/ref_newsreader.wav",
+  "cand": "/data/runs/clone_probe/v3__newsreader.wav",
+  "ecapa": -0.027,
+  "wavlm": 0.662
+ },
+ {
+  "label": "haughty | ours7m_s250 clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_haughty.wav",
+  "cand": "/data/runs/clone_probe/ours7m_s250__haughty.wav",
+  "ecapa": 0.19,
+  "wavlm": 0.968
+ },
+ {
+  "label": "haughty | official7m clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_haughty.wav",
+  "cand": "/data/runs/clone_probe/official7m__haughty.wav",
+  "ecapa": 0.181,
+  "wavlm": 0.957
+ },
+ {
+  "label": "haughty | official18m clone vs ref",
+  "ref": "/data/runs/clone_probe/ref_haughty.wav",
+  "cand": "/data/runs/clone_probe/official18m__haughty.wav",
+  "ecapa": 0.258,
+  "wavlm": 0.956
+ },
+ {
+  "label": "haughty | v3 base-voice output vs ref",
+  "ref": "/data/runs/clone_probe/ref_haughty.wav",
+  "cand": "/data/runs/clone_probe/v3__haughty.wav",
+  "ecapa": 0.005,
+  "wavlm": 0.782
+ }
+]

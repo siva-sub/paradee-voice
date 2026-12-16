@@ -1,0 +1,247 @@
+[
+ {
+  "label": "warm_woman | long Breeze ref vs short target",
+  "ref": "/data/runs/longref_clones/shortref_warm_woman.wav",
+  "cand": "/data/runs/longref_clones/longref_warm_woman.wav",
+  "ecapa": 0.616,
+  "wavlm": 0.963
+ },
+ {
+  "label": "warm_woman | ours7m_s250 LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_warm_woman.wav",
+  "cand": "/data/runs/longref_clones/ours7m_s250__long_warm_woman.wav",
+  "ecapa": 0.213,
+  "wavlm": 0.883
+ },
+ {
+  "label": "warm_woman | ours7m_s250 LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_warm_woman.wav",
+  "cand": "/data/runs/longref_clones/ours7m_s250__long_warm_woman.wav",
+  "ecapa": 0.42,
+  "wavlm": 0.902
+ },
+ {
+  "label": "warm_woman | targets_s250 LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_warm_woman.wav",
+  "cand": "/data/runs/longref_clones/targets_s250__long_warm_woman.wav",
+  "ecapa": 0.256,
+  "wavlm": 0.896
+ },
+ {
+  "label": "warm_woman | targets_s250 LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_warm_woman.wav",
+  "cand": "/data/runs/longref_clones/targets_s250__long_warm_woman.wav",
+  "ecapa": 0.384,
+  "wavlm": 0.91
+ },
+ {
+  "label": "warm_woman | official18m LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_warm_woman.wav",
+  "cand": "/data/runs/longref_clones/official18m__long_warm_woman.wav",
+  "ecapa": 0.319,
+  "wavlm": 0.877
+ },
+ {
+  "label": "warm_woman | official18m LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_warm_woman.wav",
+  "cand": "/data/runs/longref_clones/official18m__long_warm_woman.wav",
+  "ecapa": 0.483,
+  "wavlm": 0.894
+ },
+ {
+  "label": "sg_auntie | long Breeze ref vs short target",
+  "ref": "/data/runs/longref_clones/shortref_sg_auntie.wav",
+  "cand": "/data/runs/longref_clones/longref_sg_auntie.wav",
+  "ecapa": 0.536,
+  "wavlm": 0.925
+ },
+ {
+  "label": "sg_auntie | ours7m_s250 LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_sg_auntie.wav",
+  "cand": "/data/runs/longref_clones/ours7m_s250__long_sg_auntie.wav",
+  "ecapa": 0.248,
+  "wavlm": 0.861
+ },
+ {
+  "label": "sg_auntie | ours7m_s250 LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_sg_auntie.wav",
+  "cand": "/data/runs/longref_clones/ours7m_s250__long_sg_auntie.wav",
+  "ecapa": 0.523,
+  "wavlm": 0.919
+ },
+ {
+  "label": "sg_auntie | targets_s250 LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_sg_auntie.wav",
+  "cand": "/data/runs/longref_clones/targets_s250__long_sg_auntie.wav",
+  "ecapa": 0.217,
+  "wavlm": 0.85
+ },
+ {
+  "label": "sg_auntie | targets_s250 LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_sg_auntie.wav",
+  "cand": "/data/runs/longref_clones/targets_s250__long_sg_auntie.wav",
+  "ecapa": 0.486,
+  "wavlm": 0.909
+ },
+ {
+  "label": "sg_auntie | official18m LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_sg_auntie.wav",
+  "cand": "/data/runs/longref_clones/official18m__long_sg_auntie.wav",
+  "ecapa": 0.148,
+  "wavlm": 0.866
+ },
+ {
+  "label": "sg_auntie | official18m LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_sg_auntie.wav",
+  "cand": "/data/runs/longref_clones/official18m__long_sg_auntie.wav",
+  "ecapa": 0.445,
+  "wavlm": 0.954
+ },
+ {
+  "label": "old_storyteller | long Breeze ref vs short target",
+  "ref": "/data/runs/longref_clones/shortref_old_storyteller.wav",
+  "cand": "/data/runs/longref_clones/longref_old_storyteller.wav",
+  "ecapa": 0.817,
+  "wavlm": 0.971
+ },
+ {
+  "label": "old_storyteller | ours7m_s250 LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_old_storyteller.wav",
+  "cand": "/data/runs/longref_clones/ours7m_s250__long_old_storyteller.wav",
+  "ecapa": 0.535,
+  "wavlm": 0.943
+ },
+ {
+  "label": "old_storyteller | ours7m_s250 LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_old_storyteller.wav",
+  "cand": "/data/runs/longref_clones/ours7m_s250__long_old_storyteller.wav",
+  "ecapa": 0.495,
+  "wavlm": 0.952
+ },
+ {
+  "label": "old_storyteller | targets_s250 LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_old_storyteller.wav",
+  "cand": "/data/runs/longref_clones/targets_s250__long_old_storyteller.wav",
+  "ecapa": 0.575,
+  "wavlm": 0.953
+ },
+ {
+  "label": "old_storyteller | targets_s250 LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_old_storyteller.wav",
+  "cand": "/data/runs/longref_clones/targets_s250__long_old_storyteller.wav",
+  "ecapa": 0.551,
+  "wavlm": 0.951
+ },
+ {
+  "label": "old_storyteller | official18m LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_old_storyteller.wav",
+  "cand": "/data/runs/longref_clones/official18m__long_old_storyteller.wav",
+  "ecapa": 0.529,
+  "wavlm": 0.947
+ },
+ {
+  "label": "old_storyteller | official18m LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_old_storyteller.wav",
+  "cand": "/data/runs/longref_clones/official18m__long_old_storyteller.wav",
+  "ecapa": 0.496,
+  "wavlm": 0.941
+ },
+ {
+  "label": "newsreader | long Breeze ref vs short target",
+  "ref": "/data/runs/longref_clones/shortref_newsreader.wav",
+  "cand": "/data/runs/longref_clones/longref_newsreader.wav",
+  "ecapa": 0.765,
+  "wavlm": 0.934
+ },
+ {
+  "label": "newsreader | ours7m_s250 LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_newsreader.wav",
+  "cand": "/data/runs/longref_clones/ours7m_s250__long_newsreader.wav",
+  "ecapa": 0.487,
+  "wavlm": 0.936
+ },
+ {
+  "label": "newsreader | ours7m_s250 LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_newsreader.wav",
+  "cand": "/data/runs/longref_clones/ours7m_s250__long_newsreader.wav",
+  "ecapa": 0.567,
+  "wavlm": 0.985
+ },
+ {
+  "label": "newsreader | targets_s250 LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_newsreader.wav",
+  "cand": "/data/runs/longref_clones/targets_s250__long_newsreader.wav",
+  "ecapa": 0.513,
+  "wavlm": 0.936
+ },
+ {
+  "label": "newsreader | targets_s250 LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_newsreader.wav",
+  "cand": "/data/runs/longref_clones/targets_s250__long_newsreader.wav",
+  "ecapa": 0.562,
+  "wavlm": 0.987
+ },
+ {
+  "label": "newsreader | official18m LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_newsreader.wav",
+  "cand": "/data/runs/longref_clones/official18m__long_newsreader.wav",
+  "ecapa": 0.541,
+  "wavlm": 0.942
+ },
+ {
+  "label": "newsreader | official18m LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_newsreader.wav",
+  "cand": "/data/runs/longref_clones/official18m__long_newsreader.wav",
+  "ecapa": 0.513,
+  "wavlm": 0.979
+ },
+ {
+  "label": "haughty | long Breeze ref vs short target",
+  "ref": "/data/runs/longref_clones/shortref_haughty.wav",
+  "cand": "/data/runs/longref_clones/longref_haughty.wav",
+  "ecapa": 0.49,
+  "wavlm": 0.964
+ },
+ {
+  "label": "haughty | ours7m_s250 LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_haughty.wav",
+  "cand": "/data/runs/longref_clones/ours7m_s250__long_haughty.wav",
+  "ecapa": 0.139,
+  "wavlm": 0.917
+ },
+ {
+  "label": "haughty | ours7m_s250 LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_haughty.wav",
+  "cand": "/data/runs/longref_clones/ours7m_s250__long_haughty.wav",
+  "ecapa": 0.461,
+  "wavlm": 0.888
+ },
+ {
+  "label": "haughty | targets_s250 LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_haughty.wav",
+  "cand": "/data/runs/longref_clones/targets_s250__long_haughty.wav",
+  "ecapa": 0.114,
+  "wavlm": 0.919
+ },
+ {
+  "label": "haughty | targets_s250 LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_haughty.wav",
+  "cand": "/data/runs/longref_clones/targets_s250__long_haughty.wav",
+  "ecapa": 0.453,
+  "wavlm": 0.893
+ },
+ {
+  "label": "haughty | official18m LONG-REF clone vs short target",
+  "ref": "/data/runs/longref_clones/shortref_haughty.wav",
+  "cand": "/data/runs/longref_clones/official18m__long_haughty.wav",
+  "ecapa": 0.18,
+  "wavlm": 0.944
+ },
+ {
+  "label": "haughty | official18m LONG-REF clone vs long ref",
+  "ref": "/data/runs/longref_clones/longref_haughty.wav",
+  "cand": "/data/runs/longref_clones/official18m__long_haughty.wav",
+  "ecapa": 0.592,
+  "wavlm": 0.934
+ }
+]

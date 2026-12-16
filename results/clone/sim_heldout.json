@@ -1,0 +1,128 @@
+[
+ {
+  "label": "h_warm | ours7m_s250 clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_warm.wav",
+  "cand": "/data/runs/heldout_target_clones/ours7m_s250__h_warm.wav",
+  "ecapa": 0.404,
+  "wavlm": 0.926
+ },
+ {
+  "label": "h_warm | official7m clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_warm.wav",
+  "cand": "/data/runs/heldout_target_clones/official7m__h_warm.wav",
+  "ecapa": 0.408,
+  "wavlm": 0.907
+ },
+ {
+  "label": "h_warm | official18m clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_warm.wav",
+  "cand": "/data/runs/heldout_target_clones/official18m__h_warm.wav",
+  "ecapa": 0.479,
+  "wavlm": 0.927
+ },
+ {
+  "label": "h_old | ours7m_s250 clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_old.wav",
+  "cand": "/data/runs/heldout_target_clones/ours7m_s250__h_old.wav",
+  "ecapa": 0.524,
+  "wavlm": 0.957
+ },
+ {
+  "label": "h_old | official7m clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_old.wav",
+  "cand": "/data/runs/heldout_target_clones/official7m__h_old.wav",
+  "ecapa": 0.556,
+  "wavlm": 0.952
+ },
+ {
+  "label": "h_old | official18m clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_old.wav",
+  "cand": "/data/runs/heldout_target_clones/official18m__h_old.wav",
+  "ecapa": 0.504,
+  "wavlm": 0.93
+ },
+ {
+  "label": "h_news | ours7m_s250 clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_news.wav",
+  "cand": "/data/runs/heldout_target_clones/ours7m_s250__h_news.wav",
+  "ecapa": 0.391,
+  "wavlm": 0.927
+ },
+ {
+  "label": "h_news | official7m clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_news.wav",
+  "cand": "/data/runs/heldout_target_clones/official7m__h_news.wav",
+  "ecapa": 0.446,
+  "wavlm": 0.932
+ },
+ {
+  "label": "h_news | official18m clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_news.wav",
+  "cand": "/data/runs/heldout_target_clones/official18m__h_news.wav",
+  "ecapa": 0.41,
+  "wavlm": 0.945
+ },
+ {
+  "label": "h_oldwoman | ours7m_s250 clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_oldwoman.wav",
+  "cand": "/data/runs/heldout_target_clones/ours7m_s250__h_oldwoman.wav",
+  "ecapa": 0.603,
+  "wavlm": 0.915
+ },
+ {
+  "label": "h_oldwoman | official7m clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_oldwoman.wav",
+  "cand": "/data/runs/heldout_target_clones/official7m__h_oldwoman.wav",
+  "ecapa": 0.641,
+  "wavlm": 0.937
+ },
+ {
+  "label": "h_oldwoman | official18m clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_oldwoman.wav",
+  "cand": "/data/runs/heldout_target_clones/official18m__h_oldwoman.wav",
+  "ecapa": 0.637,
+  "wavlm": 0.948
+ },
+ {
+  "label": "h_haughty | ours7m_s250 clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_haughty.wav",
+  "cand": "/data/runs/heldout_target_clones/ours7m_s250__h_haughty.wav",
+  "ecapa": 0.214,
+  "wavlm": 0.951
+ },
+ {
+  "label": "h_haughty | official7m clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_haughty.wav",
+  "cand": "/data/runs/heldout_target_clones/official7m__h_haughty.wav",
+  "ecapa": 0.209,
+  "wavlm": 0.964
+ },
+ {
+  "label": "h_haughty | official18m clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_haughty.wav",
+  "cand": "/data/runs/heldout_target_clones/official18m__h_haughty.wav",
+  "ecapa": 0.29,
+  "wavlm": 0.952
+ },
+ {
+  "label": "h_brit | ours7m_s250 clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_brit.wav",
+  "cand": "/data/runs/heldout_target_clones/ours7m_s250__h_brit.wav",
+  "ecapa": 0.516,
+  "wavlm": 0.928
+ },
+ {
+  "label": "h_brit | official7m clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_brit.wav",
+  "cand": "/data/runs/heldout_target_clones/official7m__h_brit.wav",
+  "ecapa": 0.451,
+  "wavlm": 0.845
+ },
+ {
+  "label": "h_brit | official18m clone vs ref",
+  "ref": "/data/runs/heldout_target_clones/ref_h_brit.wav",
+  "cand": "/data/runs/heldout_target_clones/official18m__h_brit.wav",
+  "ecapa": 0.542,
+  "wavlm": 0.92
+ }
+]
