@@ -470,7 +470,9 @@ Next gates:
 *Built as a research preview, 2026-12-16. Work in progress; negative results
 are part of the result.*
 
-## Multilingual IPA+tone teacher extension + pruned 7M (honest negative, 2026-12-17)
+## Multilingual IPA+tone teacher extension + pruned 7M — concluded / broken (2026-12-17)
+
+**Experiment concluded; Modal apps stopped.** After listening, Tamil and the other languages are broken in both teacher and student; artifacts are a negative record only. Do not use as a cloner.
 
 - Report: [docs/MULTILINGUAL_TEACHER_PRUNE.md](docs/MULTILINGUAL_TEACHER_PRUNE.md)
 - Listen (FLEURS ref vs 24L teacher vs pruned 7M): https://sivasub987-paradee-voice-demo.static.hf.space/samples/multi_ipa_final/index.html

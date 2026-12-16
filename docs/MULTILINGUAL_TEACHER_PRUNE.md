@@ -1,5 +1,8 @@
 # Multilingual IPA teacher extension + prune to 7M — run report (honest negative)
 
+> **Experiment concluded (2026-12-17 SGT).** After listening, the user's assessment is that **Tamil — and the other languages — are broken in both the 24L teacher and the pruned 7M student**. Neither model is usable as a multilingual cloner; training/evaluation was wound down and Modal apps were stopped. The artifacts remain published only as a negative record. **Do not use for cloning.**
+
+
 **Goal:** extend `gabrione/pocket-tts-phonemes-multilang` (24-layer, 336M, IPA tokenizer 4000) with Mandarin,
 Cantonese, Tamil and Malay, then prune/distill it to a compact ~7M zero-shot cloner following the Thai 7M recipe;
 evaluate per language; publish the compact model, samples, metrics and an honest report. No 18m baseline, no
