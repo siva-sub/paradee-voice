@@ -67,6 +67,18 @@ Paradee Voice will be developed and released on **two licence tracks**:
   published. Record consent in the project's provenance ledger; no third-party
   voice or real-reader clone is included.
 
+### 3f. Breeze TTS 2 / OmniVoice reference samples (not shipped)
+
+- `samples/breeze_tts/` and Breeze reference clips under `samples/compact_control/`
+  are Breeze TTS 2 outputs under the **BreezeBlue Research and Non-Commercial
+  License**: research only, no commercial rights, weights not redistributed.
+- `samples/multilingual/reference/` are OmniVoice outputs (weights CC-BY-NC;
+  code Apache-2.0; Higgs tokenizer terms): reference only, not shipped.
+- The compact controller (`models/voice_control/`) is a research prototype
+  trained from measurements of Breeze reference outputs (not Breeze weights);
+  do not represent Breeze/OmniVoice samples as our trained model or as
+  commercially usable. Tiny-TTS (Scicom) was not used (no licence/code/package).
+
 ## 4. Datasets
 
 - **RPGForgeAI/librivox-character-voices** (Phase-5): 3,713 clips / 18.8 h;

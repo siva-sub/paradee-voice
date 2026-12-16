@@ -1,0 +1,24 @@
+{
+ "design_eval": {
+  "voice_acc": 1.0,
+  "mae_pitch_semitones_rate_wps_energy_db": [
+   3.105015516281128,
+   0.47685518860816956,
+   3.035961866378784
+  ],
+  "whisper_acc": 1.0,
+  "n_eval": 11
+ },
+ "direction_eval": {
+  "mae_pitch_semitones_lograte_energy_db": [
+   8.124590873718262,
+   0.07343003898859024,
+   1.6517421007156372
+  ],
+  "whisper_acc": 1.0,
+  "n_eval": 2
+ },
+ "n_design_train": 17,
+ "n_direction_train": 15,
+ "controller_params": 541836
+}

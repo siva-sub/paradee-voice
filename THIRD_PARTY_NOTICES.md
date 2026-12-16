@@ -46,6 +46,25 @@ authors.
   official gated terms. Configs, scripts, logs/metrics and our CC0-reference
   demo output are published without weights.
 
+## Breeze TTS 2 reference samples (research/non-commercial; not shipped)
+
+- `samples/breeze_tts/` and Breeze reference clips in `samples/compact_control/`
+  are outputs of **Breeze TTS 2** (BreezeBlue / RESONIA, INC.), used here as a
+  research/non-commercial reference/teacher for the compact controller. They are
+  governed by the **BreezeBlue Research and Non-Commercial License**; no
+  commercial rights are granted; Breeze weights are not redistributed; no
+  impersonation or reuse of real voices. User-voice Breeze outputs are kept
+  private and are not in the public repo.
+- Our controller (`models/voice_control/`) was trained from measurements of
+  these research outputs, not from Breeze weights. Research prototype only.
+
+## OmniVoice reference samples (CC-BY-NC; not shipped)
+
+- `samples/multilingual/reference/` contains reference outputs of
+  `k2-fsa/OmniVoice` (code Apache-2.0; weights CC-BY-NC; Higgs tokenizer terms)
+  used only to check multilingual coverage. OmniVoice weights (0.6B) are not
+  redistributed or shipped. No OmniVoice LoRA was trained.
+
 ## Project owner's own voice (consented publication)
 
 - The 7.45 s and 15.15 s reference clips and reference-vs-clone comparison in

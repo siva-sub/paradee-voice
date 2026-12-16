@@ -1,0 +1,780 @@
+{
+ "design": [
+  {
+   "id": "c_en_warm_woman",
+   "instruction": "A warm, thoughtful young woman with a clear voice and a calm, reflective delivery.",
+   "text": "Good evening, and welcome to our little bookshop.",
+   "voice": "af_heart",
+   "target": {
+    "pitch_delta": -4.0,
+    "rate": 2.174,
+    "energy_offset": -0.34,
+    "whisper": 0.0
+   },
+   "chosen": {
+    "mode": "design",
+    "voice": "af_heart",
+    "target_rate": 2.47,
+    "speed": 0.99,
+    "pitch_semi": -0.12,
+    "gain_db": 2.23,
+    "whisper": 0.0,
+    "base": {
+     "duration": 3.08,
+     "f0_med": 205.34,
+     "rate": 2.6,
+     "rms_db": -26.16
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/design/ours_c_en_warm_woman.wav",
+    "duration": 3.08
+   },
+   "base_meas": {
+    "duration": 3.08,
+    "f0_med": 205.94,
+    "rate": 2.6,
+    "rms_db": -26.1
+   },
+   "ours_meas": {
+    "duration": 3.08,
+    "f0_med": 204.16,
+    "rate": 2.6,
+    "rms_db": -19.16
+   },
+   "breeze_meas": {
+    "f0_med": 198.35,
+    "rate": 2.174,
+    "rms_db": -23.77
+   }
+  },
+  {
+   "id": "c_en_bright_woman",
+   "instruction": "A bright, cheerful young woman with a lively, friendly delivery.",
+   "text": "Welcome aboard! Your journey begins right now.",
+   "voice": "af_heart",
+   "target": {
+    "pitch_delta": -1.5,
+    "rate": 2.652,
+    "energy_offset": 1.39,
+    "whisper": 0.0
+   },
+   "chosen": {
+    "mode": "design",
+    "voice": "af_heart",
+    "target_rate": 3.1,
+    "speed": 1.28,
+    "pitch_semi": 0.89,
+    "gain_db": 2.04,
+    "whisper": 0.0,
+    "base": {
+     "duration": 3.95,
+     "f0_med": 200.65,
+     "rate": 1.77,
+     "rms_db": -26.59
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/design/ours_c_en_bright_woman.wav",
+    "duration": 3.09
+   },
+   "base_meas": {
+    "duration": 3.95,
+    "f0_med": 200.65,
+    "rate": 1.77,
+    "rms_db": -26.59
+   },
+   "ours_meas": {
+    "duration": 3.09,
+    "f0_med": 222.64,
+    "rate": 2.27,
+    "rms_db": -20.34
+   },
+   "breeze_meas": {
+    "f0_med": 229.16,
+    "rate": 2.652,
+    "rms_db": -22.04
+   }
+  },
+  {
+   "id": "c_en_haughty_woman",
+   "instruction": "A theatrical middle-aged woman with a haughty, refined manner.",
+   "text": "Oh, darling, you simply mustn't wear that to the gala.",
+   "voice": "bf_isabella",
+   "target": {
+    "pitch_delta": -4.099,
+    "rate": 2.5,
+    "energy_offset": -2.13,
+    "whisper": 0.0
+   },
+   "chosen": {
+    "mode": "design",
+    "voice": "bf_isabella",
+    "target_rate": 2.79,
+    "speed": 1.032,
+    "pitch_semi": -0.16,
+    "gain_db": -0.31,
+    "whisper": 0.0,
+    "base": {
+     "duration": 3.77,
+     "f0_med": 218.81,
+     "rate": 2.65,
+     "rms_db": -21.55
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/design/ours_c_en_haughty_woman.wav",
+    "duration": 3.66
+   },
+   "base_meas": {
+    "duration": 3.77,
+    "f0_med": 216.3,
+    "rate": 2.65,
+    "rms_db": -21.56
+   },
+   "ours_meas": {
+    "duration": 3.66,
+    "f0_med": 215.05,
+    "rate": 2.73,
+    "rms_db": -19.03
+   },
+   "breeze_meas": {
+    "f0_med": 197.21,
+    "rate": 2.5,
+    "rms_db": -25.56
+   }
+  },
+  {
+   "id": "c_en_old_woman",
+   "instruction": "A slow, gentle elderly woman with a soft, tired voice.",
+   "text": "I still remember the day we left. It was raining.",
+   "voice": "af_heart",
+   "target": {
+    "pitch_delta": -3.1,
+    "rate": 2.193,
+    "energy_offset": -0.24,
+    "whisper": 0.0
+   },
+   "chosen": {
+    "mode": "design",
+    "voice": "af_heart",
+    "target_rate": 2.34,
+    "speed": 0.913,
+    "pitch_semi": -5.0,
+    "gain_db": 1.73,
+    "whisper": 0.0,
+    "base": {
+     "duration": 3.88,
+     "f0_med": 206.53,
+     "rate": 2.58,
+     "rms_db": -26.89
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/design/ours_c_en_old_woman.wav",
+    "duration": 4.25
+   },
+   "base_meas": {
+    "duration": 3.88,
+    "f0_med": 206.53,
+    "rate": 2.58,
+    "rms_db": -26.89
+   },
+   "ours_meas": {
+    "duration": 4.25,
+    "f0_med": 152.95,
+    "rate": 2.36,
+    "rms_db": -18.8
+   },
+   "breeze_meas": {
+    "f0_med": 208.93,
+    "rate": 2.193,
+    "rms_db": -23.67
+   }
+  },
+  {
+   "id": "c_en_brit_man",
+   "instruction": "A crisp, authoritative British male newsreader with a measured, formal delivery.",
+   "text": "Good evening. The results are in, and the outcome is closer than anyone expected.",
+   "voice": "bm_fable",
+   "target": {
+    "pitch_delta": -1.303,
+    "rate": 2.917,
+    "energy_offset": 2.23,
+    "whisper": 0.0
+   },
+   "chosen": {
+    "mode": "design",
+    "voice": "bm_fable",
+    "target_rate": 2.89,
+    "speed": 1.18,
+    "pitch_semi": 0.27,
+    "gain_db": 3.23,
+    "whisper": 0.0,
+    "base": {
+     "duration": 6.45,
+     "f0_med": 103.27,
+     "rate": 2.17,
+     "rms_db": -27.93
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/design/ours_c_en_brit_man.wav",
+    "duration": 5.47
+   },
+   "base_meas": {
+    "duration": 6.45,
+    "f0_med": 103.27,
+    "rate": 2.17,
+    "rms_db": -27.93
+   },
+   "ours_meas": {
+    "duration": 5.47,
+    "f0_med": 110.36,
+    "rate": 2.56,
+    "rms_db": -21.04
+   },
+   "breeze_meas": {
+    "f0_med": 149.45,
+    "rate": 2.917,
+    "rms_db": -21.2
+   }
+  },
+  {
+   "id": "c_en_deep_old_man",
+   "instruction": "A deep, gravelly old man with a slow, storybook narrator's cadence.",
+   "text": "Long ago, before the city lights, the river remembered every name.",
+   "voice": "am_puck",
+   "target": {
+    "pitch_delta": -5.703,
+    "rate": 1.937,
+    "energy_offset": -1.21,
+    "whisper": 0.0
+   },
+   "chosen": {
+    "mode": "design",
+    "voice": "am_puck",
+    "target_rate": 1.6,
+    "speed": 0.78,
+    "pitch_semi": -4.34,
+    "gain_db": -0.56,
+    "whisper": 0.0,
+    "base": {
+     "duration": 4.2,
+     "f0_med": 111.96,
+     "rate": 2.62,
+     "rms_db": -21.9
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/design/ours_c_en_deep_old_man.wav",
+    "duration": 5.38
+   },
+   "base_meas": {
+    "duration": 4.2,
+    "f0_med": 111.96,
+    "rate": 2.62,
+    "rms_db": -21.91
+   },
+   "ours_meas": {
+    "duration": 5.38,
+    "f0_med": 89.38,
+    "rate": 2.04,
+    "rms_db": -20.07
+   },
+   "breeze_meas": {
+    "f0_med": 115.91,
+    "rate": 1.937,
+    "rms_db": -24.64
+   }
+  },
+  {
+   "id": "c_en_young_man",
+   "instruction": "A playful young man with a quick, energetic delivery.",
+   "text": "Wait, really? You actually built it yourself?",
+   "voice": "am_puck",
+   "target": {
+    "pitch_delta": 3.598,
+    "rate": 3.977,
+    "energy_offset": -0.08,
+    "whisper": 0.0
+   },
+   "chosen": {
+    "mode": "design",
+    "voice": "am_puck",
+    "target_rate": 4.01,
+    "speed": 1.28,
+    "pitch_semi": 0.78,
+    "gain_db": 0.59,
+    "whisper": 0.0,
+    "base": {
+     "duration": 3.58,
+     "f0_med": 118.62,
+     "rate": 1.96,
+     "rms_db": -23.22
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/design/ours_c_en_young_man.wav",
+    "duration": 2.79
+   },
+   "base_meas": {
+    "duration": 3.58,
+    "f0_med": 114.58,
+    "rate": 1.96,
+    "rms_db": -23.21
+   },
+   "ours_meas": {
+    "duration": 2.79,
+    "f0_med": 133.15,
+    "rate": 2.51,
+    "rms_db": -17.74
+   },
+   "breeze_meas": {
+    "f0_med": 198.35,
+    "rate": 3.977,
+    "rms_db": -23.51
+   }
+  },
+  {
+   "id": "c_en_whisper_man",
+   "instruction": "A soft-spoken man speaking in a calm, intimate whisper.",
+   "text": "It's late... but I'm glad you're here.",
+   "voice": "am_puck",
+   "target": {
+    "pitch_delta": -2.502,
+    "rate": 1.651,
+    "energy_offset": -11.65,
+    "whisper": 1.0
+   },
+   "chosen": {
+    "mode": "design",
+    "voice": "am_puck",
+    "target_rate": 3.37,
+    "speed": 1.229,
+    "pitch_semi": 0.88,
+    "gain_db": -2.53,
+    "whisper": 0.99,
+    "base": {
+     "duration": 2.98,
+     "f0_med": 124.23,
+     "rate": 2.35,
+     "rms_db": -23.55
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/design/ours_c_en_whisper_man.wav",
+    "duration": 2.42
+   },
+   "base_meas": {
+    "duration": 2.98,
+    "f0_med": 124.23,
+    "rate": 2.35,
+    "rms_db": -23.54
+   },
+   "ours_meas": {
+    "duration": 2.42,
+    "f0_med": 150.32,
+    "rate": 2.89,
+    "rms_db": -20.46
+   },
+   "breeze_meas": {
+    "f0_med": 139.45,
+    "rate": 1.651,
+    "rms_db": -35.08
+   }
+  },
+  {
+   "id": "c_en_sad_woman",
+   "instruction": "A sad, reflective woman speaking slowly and quietly.",
+   "text": "I still remember the day we left.",
+   "voice": "af_heart",
+   "target": {
+    "pitch_delta": -5.4,
+    "rate": 1.944,
+    "energy_offset": -6.96,
+    "whisper": 0.0
+   },
+   "chosen": {
+    "mode": "design",
+    "voice": "af_heart",
+    "target_rate": 2.55,
+    "speed": 0.884,
+    "pitch_semi": -1.67,
+    "gain_db": 1.26,
+    "whisper": 0.0,
+    "base": {
+     "duration": 2.4,
+     "f0_med": 199.5,
+     "rate": 2.92,
+     "rms_db": -26.55
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/design/ours_c_en_sad_woman.wav",
+    "duration": 2.71
+   },
+   "base_meas": {
+    "duration": 2.4,
+    "f0_med": 199.5,
+    "rate": 2.92,
+    "rms_db": -26.57
+   },
+   "ours_meas": {
+    "duration": 2.71,
+    "f0_med": 179.28,
+    "rate": 2.58,
+    "rms_db": -17.27
+   },
+   "breeze_meas": {
+    "f0_med": 182.94,
+    "rate": 1.944,
+    "rms_db": -30.39
+   }
+  },
+  {
+   "id": "c_en_angry_man",
+   "instruction": "An angry, forceful man speaking intensely.",
+   "text": "We need to discuss what happened last night, right now.",
+   "voice": "am_puck",
+   "target": {
+    "pitch_delta": 4.498,
+    "rate": 3.125,
+    "energy_offset": 4.03,
+    "whisper": 0.0
+   },
+   "chosen": {
+    "mode": "design",
+    "voice": "am_puck",
+    "target_rate": 2.78,
+    "speed": 0.967,
+    "pitch_semi": -0.3,
+    "gain_db": -0.8,
+    "whisper": 0.03,
+    "base": {
+     "duration": 3.27,
+     "f0_med": 107.53,
+     "rate": 3.05,
+     "rms_db": -22.58
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/design/ours_c_en_angry_man.wav",
+    "duration": 3.39
+   },
+   "base_meas": {
+    "duration": 3.27,
+    "f0_med": 110.36,
+    "rate": 3.05,
+    "rms_db": -22.57
+   },
+   "ours_meas": {
+    "duration": 3.39,
+    "f0_med": 104.47,
+    "rate": 2.95,
+    "rms_db": -18.55
+   },
+   "breeze_meas": {
+    "f0_med": 208.93,
+    "rate": 3.125,
+    "rms_db": -19.4
+   }
+  },
+  {
+   "id": "c_en_sg_auntie",
+   "instruction": "A cheerful, playful woman in her late twenties with a light Singaporean accent, speaking quickly and warmly.",
+   "text": "Eh, come lah, sit down first! I already ordered kopi for everyone.",
+   "voice": "af_heart",
+   "target": {
+    "pitch_delta": 1.5,
+    "rate": 3.125,
+    "energy_offset": 2.0,
+    "whisper": 0.0
+   },
+   "chosen": {
+    "mode": "design",
+    "voice": "af_heart",
+    "target_rate": 4.05,
+    "speed": 1.28,
+    "pitch_semi": 3.18,
+    "gain_db": 2.74,
+    "whisper": 0.0,
+    "base": {
+     "duration": 4.9,
+     "f0_med": 199.5,
+     "rate": 2.45,
+     "rms_db": -26.42
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/design/ours_c_en_sg_auntie.wav",
+    "duration": 3.83
+   },
+   "base_meas": {
+    "duration": 4.9,
+    "f0_med": 198.35,
+    "rate": 2.45,
+    "rms_db": -26.4
+   },
+   "ours_meas": {
+    "duration": 3.83,
+    "f0_med": 264.76,
+    "rate": 3.13,
+    "rms_db": -18.69
+   },
+   "breeze_meas": {
+    "f0_med": 272.52,
+    "rate": 3.125,
+    "rms_db": -21.43
+   }
+  }
+ ],
+ "direction": [
+  {
+   "id": "direction_en_sad",
+   "instruction": "Speak with a sad, reflective, slower tone.",
+   "text": "I still remember the day we left.",
+   "voice": "af_heart",
+   "target": {
+    "d_pitch": -0.6,
+    "rate_ratio": 0.658,
+    "d_energy": -0.01,
+    "whisper": 0.0
+   },
+   "chosen": {
+    "mode": "direction",
+    "voice": "af_heart",
+    "speed": 0.78,
+    "pitch_semi": -0.16,
+    "gain_db": -1.36,
+    "whisper": 0.0,
+    "base": {
+     "duration": 2.4,
+     "f0_med": 204.16,
+     "rate": 2.92,
+     "rms_db": -26.5
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/direction/ours_direction_en_sad.wav",
+    "duration": 3.08
+   },
+   "base_meas": {
+    "duration": 2.4,
+    "f0_med": 199.5,
+    "rate": 2.92,
+    "rms_db": -26.52
+   },
+   "ours_meas": {
+    "duration": 3.08,
+    "f0_med": 196.07,
+    "rate": 2.28,
+    "rms_db": -17.58
+   }
+  },
+  {
+   "id": "direction_en_sg_auntie",
+   "instruction": "Speak like a cheerful Singaporean auntie \u2014 warm, playful, a little dramatic.",
+   "text": "Eh, come lah, sit down first. I make you kopi, then we talk.",
+   "voice": "af_heart",
+   "target": {
+    "d_pitch": 11.9,
+    "rate_ratio": 0.983,
+    "d_energy": 0.37,
+    "whisper": 0.0
+   },
+   "chosen": {
+    "mode": "direction",
+    "voice": "af_heart",
+    "speed": 1.118,
+    "pitch_semi": -0.1,
+    "gain_db": -0.08,
+    "whisper": 0.0,
+    "base": {
+     "duration": 4.67,
+     "f0_med": 218.81,
+     "rate": 2.78,
+     "rms_db": -26.52
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/direction/ours_direction_en_sg_auntie.wav",
+    "duration": 4.18
+   },
+   "base_meas": {
+    "duration": 4.67,
+    "f0_med": 220.08,
+    "rate": 2.78,
+    "rms_db": -26.55
+   },
+   "ours_meas": {
+    "duration": 4.18,
+    "f0_med": 218.81,
+    "rate": 3.11,
+    "rms_db": -18.59
+   }
+  },
+  {
+   "id": "demo_direction_en_serious",
+   "instruction": "Speak slowly with a restrained, serious tone.",
+   "text": "(clears throat) We need to discuss what happened last night.",
+   "voice": "af_heart",
+   "chosen": {
+    "mode": "direction",
+    "voice": "af_heart",
+    "speed": 0.78,
+    "pitch_semi": -1.66,
+    "gain_db": -3.16,
+    "whisper": 0.0,
+    "base": {
+     "duration": 3.62,
+     "f0_med": 196.07,
+     "rate": 2.76,
+     "rms_db": -26.01
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/direction/demo_direction_en_serious.wav",
+    "duration": 4.65
+   },
+   "base_meas": {
+    "duration": 3.62,
+    "f0_med": 194.94,
+    "rate": 2.76,
+    "rms_db": -26.03
+   },
+   "ours_meas": {
+    "duration": 4.65,
+    "f0_med": 177.73,
+    "rate": 2.15,
+    "rms_db": -18.65
+   }
+  },
+  {
+   "id": "demo_direction_en_excited",
+   "instruction": "Speak with warm, excited energy, a little faster.",
+   "text": "(laugh) Oh, I can't believe it worked! We actually built this!",
+   "voice": "af_heart",
+   "chosen": {
+    "mode": "direction",
+    "voice": "af_heart",
+    "speed": 1.223,
+    "pitch_semi": -0.06,
+    "gain_db": -0.66,
+    "whisper": 0.0,
+    "base": {
+     "duration": 4.5,
+     "f0_med": 202.98,
+     "rate": 2.44,
+     "rms_db": -26.68
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/direction/demo_direction_en_excited.wav",
+    "duration": 3.68
+   },
+   "base_meas": {
+    "duration": 4.5,
+    "f0_med": 205.35,
+    "rate": 2.44,
+    "rms_db": -26.67
+   },
+   "ours_meas": {
+    "duration": 3.68,
+    "f0_med": 204.16,
+    "rate": 2.99,
+    "rms_db": -18.69
+   }
+  },
+  {
+   "id": "demo_direction_en_whisper",
+   "instruction": "Speak in a calm, intimate whisper.",
+   "text": "(sigh) It's late... but I'm glad you're here.",
+   "voice": "af_heart",
+   "chosen": {
+    "mode": "direction",
+    "voice": "af_heart",
+    "speed": 0.78,
+    "pitch_semi": -3.42,
+    "gain_db": -6.46,
+    "whisper": 1.0,
+    "base": {
+     "duration": 3.38,
+     "f0_med": 210.14,
+     "rate": 2.37,
+     "rms_db": -26.64
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/direction/demo_direction_en_whisper.wav",
+    "duration": 4.33
+   },
+   "base_meas": {
+    "duration": 3.38,
+    "f0_med": 211.36,
+    "rate": 2.37,
+    "rms_db": -26.66
+   },
+   "ours_meas": {
+    "duration": 4.33,
+    "f0_med": 176.71,
+    "rate": 1.85,
+    "rms_db": -20.69
+   }
+  },
+  {
+   "id": "demo_direction_en_sg_auntie",
+   "instruction": "Speak like a cheerful Singaporean auntie \u2014 warm, playful, a little dramatic.",
+   "text": "Eh, come lah, sit down first. I make you kopi, then we talk.",
+   "voice": "af_heart",
+   "chosen": {
+    "mode": "direction",
+    "voice": "af_heart",
+    "speed": 1.118,
+    "pitch_semi": -0.1,
+    "gain_db": -0.08,
+    "whisper": 0.0,
+    "base": {
+     "duration": 4.67,
+     "f0_med": 220.08,
+     "rate": 2.78,
+     "rms_db": -26.56
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/direction/demo_direction_en_sg_auntie.wav",
+    "duration": 4.18
+   },
+   "base_meas": {
+    "duration": 4.67,
+    "f0_med": 218.81,
+    "rate": 2.78,
+    "rms_db": -26.55
+   },
+   "ours_meas": {
+    "duration": 4.18,
+    "f0_med": 220.08,
+    "rate": 3.11,
+    "rms_db": -17.06
+   }
+  },
+  {
+   "id": "demo_direction_en_sad",
+   "instruction": "Speak with a sad, reflective, slower tone.",
+   "text": "I still remember the day we left.",
+   "voice": "af_heart",
+   "chosen": {
+    "mode": "direction",
+    "voice": "af_heart",
+    "speed": 0.78,
+    "pitch_semi": -0.16,
+    "gain_db": -1.36,
+    "whisper": 0.0,
+    "base": {
+     "duration": 2.4,
+     "f0_med": 199.5,
+     "rate": 2.92,
+     "rms_db": -26.54
+    },
+    "calibrated": true,
+    "out": "/home/siva/tamil tts/paradee_voice/samples/compact_control/direction/demo_direction_en_sad.wav",
+    "duration": 3.08
+   },
+   "base_meas": {
+    "duration": 2.4,
+    "f0_med": 198.92,
+    "rate": 2.92,
+    "rms_db": -26.55
+   },
+   "ours_meas": {
+    "duration": 3.08,
+    "f0_med": 198.35,
+    "rate": 2.28,
+    "rms_db": -16.47
+   }
+  }
+ ]
+}

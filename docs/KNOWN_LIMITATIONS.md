@@ -4,6 +4,29 @@ Status: Phase-1 (research pilot). This list is deliberately conservative; it
 will be updated as experiments complete. Do not claim a capability that appears
 under "Not yet demonstrated".
 
+## 0. Latest (16 Dec 2026) — compact control and multilingual status
+
+- **Compact direction/design prototype** (`docs/COMPACT_VOICE_CONTROL.md`):
+  our 8M English ONNX base + a 0.54M controller trained from scratch (8.43M
+  params, 10.56 MB). It only controls **prosody** (pitch/pace/energy/whisper)
+  and **4-voice catalogue selection**; it does **not** generate new timbres,
+  does not match Breeze TTS 2 free-form design, and has no human MOS. Raw
+  controller MAE: pitch 3.1 st, rate 0.48 w/s, energy 3.0 dB (design, n=11);
+  direction pitch 8.1 st (n=2). Whisper large-v3 found 11/11 design and 7/7
+  direction/demo outputs intelligible; the light Singaporean-auntie design
+  degraded. Calibrated demo renders blend learned controls with keyword priors.
+- **Breeze TTS 2 / OmniVoice** are reference-only (3.5B / 0.6B; too big for
+  8–12M/≤12 MB). No Breeze/OmniVoice weights are shipped; no OmniVoice LoRA was
+  trained. Breeze samples are research/non-commercial; OmniVoice samples are
+  CC-BY-NC.
+- **New-language from-scratch TTS is not done yet:** Mandarin (Kokoro-82M-v1.1-zh
+  teacher, clean), Cantonese (teacher chain), Singlish/Manglish (consent/teacher)
+  remain planned; see `docs/MULTILINGUAL_TRAINING_PLAN.md`.
+- **Voice direction/design training at the TTS level** (typed emotion/event rows,
+  caption→48-d style encoder, acoustic event gating) is not trained; literature
+  and a staged plan are in `docs/LITERATURE_VOICE_DIRECTION_EXPRESSION.md` and
+  `docs/LITERATURE_VOICE_DESIGN.md`.
+
 ## 1. Current status (what is genuinely supported)
 
 - Upstream Paradee-8M v1.3 is preserved unmodified and runs offline from the

@@ -10,6 +10,17 @@
 > private recording is not published, while the consented reference and clone
 > comparison is public in [`samples/user_voice/`](samples/user_voice/). Details,
 > metrics and negative results below and in [`docs/`](docs/).
+>
+> **Latest (16 Dec 2026):** a compact **voice direction/design controller**
+> (0.54M, trained from scratch) is paired with our 8M base = **8.43M params /
+> 10.56 MB**; Breeze TTS 2 (3.5B) and OmniVoice (0.6B) are **reference-only** and
+> not shipped. **Breeze TTS 2 voice design/direction reference samples** and a
+> **multilingual status gallery** (our 8M models for en/ta/nan/ms; references for
+> zh/yue/Singlish) are published. From-scratch Mandarin/Cantonese/Singlish TTS
+> is planned, not done. See [`docs/COMPACT_VOICE_CONTROL.md`](docs/COMPACT_VOICE_CONTROL.md),
+> [`docs/MULTILINGUAL_TRAINING_PLAN.md`](docs/MULTILINGUAL_TRAINING_PLAN.md),
+> [`samples/compact_control/`](samples/compact_control/),
+> [`samples/breeze_tts/`](samples/breeze_tts/), [`samples/multilingual/`](samples/multilingual/).
 
 Paradee Voice explores how far an **8M-parameter, fully-offline** extension of
 [Paradee-8M](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3) can go
@@ -23,9 +34,40 @@ real speakers, and a documented list of what failed.
 - 💻 Code & docs: **https://github.com/siva-sub/paradee-voice**
 - 🎧 Static sample gallery: **https://huggingface.co/spaces/sivasub987/paradee-voice-demo**
 - 🎙️ Working real-voice cloning demo (external Pocket TTS): [`samples/pocket_tts/`](samples/pocket_tts/)
-- 🎧 Working samples: [`samples/`](samples/) (synthetic voices only; see below)
+- 🎧 Working samples: [`samples/`](samples/) (synthetic, CC0, and consented own-voice comparisons; see below)
+- 🎛️ Compact direction/design prototype: [`samples/compact_control/`](samples/compact_control/)
+- 🎨 Breeze TTS 2 design/direction reference: [`samples/breeze_tts/`](samples/breeze_tts/)
+- 🌏 Multilingual status: [`samples/multilingual/`](samples/multilingual/)
 - 📊 Evidence: [`results/evidence/`](results/evidence/) and [`docs/`](docs/)
 - 📄 Model card: [`MODEL_CARD.md`](MODEL_CARD.md)
+
+## Compact voice direction & design (16 Dec 2026)
+
+- **Package:** our 8M English ONNX base (8.46 MB, 4 English voices) + a
+  **0.54M controller trained from scratch** (2.1 MB ONNX) = **8.43M params /
+  10.56 MB**; within the 8–12M / ≤12 MB target.
+- **What it does:** natural-language description → one of 4 base voices +
+  pitch/pace/energy/whisper controls; natural-language direction on a chosen
+  base voice. Demo renders blend learned controls with keyword priors.
+- **Raw eval (small-n pilot):** design voice acc 1.00, whisper acc 1.00, pitch
+  MAE 3.11 st, rate MAE 0.48 w/s, energy MAE 3.04 dB (n=11); direction pitch MAE
+  8.13 st (n=2). Whisper large-v3: 11/11 design and 7/7 direction/demo clips
+  intelligible; light Singaporean-auntie design degraded. No human MOS.
+- **Not achieved:** new timbres / Breeze-level free-form design, learned
+  emotion/event TTS, Chinese/Cantonese/Singlish base. Breeze TTS 2 is the quality
+  reference (research/non-commercial; not shipped); OmniVoice is reference only.
+- **Samples:** [`samples/compact_control/`](samples/compact_control/) (Breeze
+  reference vs base vs ours); Breeze reference gallery:
+  [`samples/breeze_tts/`](samples/breeze_tts/).
+- **Reports:** [`docs/COMPACT_VOICE_CONTROL.md`](docs/COMPACT_VOICE_CONTROL.md),
+  [`docs/LITERATURE_VOICE_DIRECTION_EXPRESSION.md`](docs/LITERATURE_VOICE_DIRECTION_EXPRESSION.md),
+  [`docs/LITERATURE_VOICE_DESIGN.md`](docs/LITERATURE_VOICE_DESIGN.md).
+- **Multilingual:** our compact models exist for English/Tamil/Hokkien/Malay;
+  Mandarin (Kokoro-82M-v1.1-zh teacher), Cantonese and Singlish/Manglish are
+  **not trained yet** — plan and reference samples in
+  [`docs/MULTILINGUAL_TRAINING_PLAN.md`](docs/MULTILINGUAL_TRAINING_PLAN.md)
+  and [`samples/multilingual/`](samples/multilingual/). OmniVoice (0.6B) and
+  Breeze (3.5B) are too big to ship; no OmniVoice LoRA was trained.
 
 ## What actually works
 
