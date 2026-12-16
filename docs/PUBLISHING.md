@@ -1,0 +1,117 @@
+# Published research preview (WIP) — links and contents
+
+**Published:** 2026-12-16. **Track:** research-only preview / work in progress.
+**Not a product and not a real-speaker cloner.** Weights and synthetic samples
+are **CC-BY-NC-4.0**; code is **Apache-2.0**. See
+[LICENSING.md](LICENSING.md) and [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md).
+
+## Links
+
+| Where | URL |
+|---|---|
+| GitHub repository | https://github.com/siva-sub/paradee-voice |
+| GitHub WIP release | https://github.com/siva-sub/paradee-voice/releases/tag/v0.1.0-wip |
+| Hugging Face model (checkpoint + model card) | https://huggingface.co/sivasub987/paradee-voice |
+| Hugging Face static sample gallery | https://huggingface.co/spaces/sivasub987/paradee-voice-demo |
+| Upstream Paradee-8M v1.3 | https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3 |
+
+## What was published
+
+### GitHub (`siva-sub/paradee-voice`)
+- `README.md` (WIP overview, quickstart, samples, metrics, limits),
+  `MODEL_CARD.md`, `CITATION.cff`.
+- `src/paradee_voice/` (API, ONNX runtime, tag parser, voice files, models,
+  evaluation helpers), `scripts/` (corpus prep, training, export, oracle,
+  mapping, real eval), `tests/` (21 tests).
+- `docs/` — full research report, architecture, roadmap, training strategy,
+  experiment log, ablations, benchmarks, baseline audit, real-speaker probe,
+  Phase-2/3/4 experiments, voice-design prototype, private-voice test,
+  licensing, limitations, deliverables, publishing notes.
+- `models/continuous_spk/synthesis_int8.onnx` (8.80 MB), `models/encoder/encoder_int8.onnx`
+  (0.59 MB), metadata; `assets/paradee_v13/config.json`.
+- `samples/phase1/`, `samples/phase2/` (synthetic Kokoro voices only; refs +
+  generated clips + demo output), `samples/SAMPLES.md`.
+- `results/evidence/` — selected measured reports.
+- `requirements.txt`, `run_demo.py`, `.gitignore`.
+- Release tag `v0.1.0-wip` with notes and links.
+
+### Hugging Face model (`sivasub987/paradee-voice`)
+- `models/continuous_spk/`: `synthesis_int8.onnx` (8.80 MB), `synthesis.onnx`
+  (fp32, 36 MB), `meta.json`.
+- `models/encoder/`: `encoder_int8.onnx` (0.59 MB), `encoder.onnx` (fp32),
+  `meta.json`.
+- `models/continuous_pilot/synthesis_int8.onnx` (Phase-1 comparison).
+- `assets/paradee_v13/config.json`, `src/`, `run_demo.py`, `requirements.txt`.
+- `samples/phase1/`, `samples/phase2/`, `samples/SAMPLES.md`.
+- `docs/` and `results/evidence/`.
+- Model card (`README.md`) with `license: cc-by-nc-4.0`, `work-in-progress`,
+  `research-only`, base models `sahilmahendrakar/Paradee-8M-v1.3` and
+  `hexgrad/Kokoro-82M`, metrics and limitations.
+- `LICENSE` (CC-BY-NC-4.0), `LICENSE_CODE_Apache-2.0.txt`,
+  `LICENSE_WEIGHTS.md`, `THIRD_PARTY_NOTICES.md`, `CITATION.cff`.
+
+### Hugging Face static Space (`sivasub987/paradee-voice-demo`)
+- Static gallery (`index.html`) of working synthetic-voice samples: baseline
+  `af_heart`, Phase-2 clones for `af_bella`, `am_fenrir`, `bf_emma`,
+  `bm_george` with references, speed/pause control sample, published-package
+  smoke test, metrics table and honest limitations.
+- **No fixed/automatic Gradio inference**: HF currently requires a PRO
+  subscription to host Gradio/Docker Spaces on free CPU; the static gallery is
+  free and shows the working samples. Local interactive inference is
+  `run_demo.py` (validated from a fresh clone and from an HF download).
+
+## What is **not** published
+
+- The user's private voice recording, its derived clips, or any clone of it.
+- LibriTTS-R raw audio, speaker identities/transcripts beyond metadata, or any
+  real-speaker clones.
+- Real-audio-trained checkpoints from Phase 4 (they failed intelligibility;
+  WER 46–153%). Not shipped and not uploaded.
+- ECAPA/VoxCeleb, WavLM, Whisper, UTMOS models, or Kokoro voicepacks.
+- Full training corpora, teacher audio, large baseline/probe audio sets, or
+  cloned upstream research repositories (`vendor/`). Selected evidence reports
+  are included; the full local results remain in the working project/volume.
+- Any commercial-clean release: this is the **research-only** track.
+
+## Verification performed
+
+- Fresh `git clone` of the GitHub repo → `run_demo.py` generates audio with the
+  bundled int8 models (3.17 s sample, peak 0.355).
+- `hf download sivasub987/paradee-voice --local-dir ...` → `run_demo.py` generates
+  audio (3.08 s sample, peak 0.344).
+- HF model page and Space page return HTTP 200; sample audio URLs resolve.
+- Static Space gallery audio players point to uploaded synthetic samples.
+- Tests: 21/21 on Modal, 15 local parser/voice/API tests.
+
+## Updating the preview
+
+```bash
+# rebuild curated release dirs (see scripts/curate_release.py if present or the dist/ layout)
+# GitHub
+cd dist/github && git add -A && git commit -m "..." && git push origin main
+gh release edit v0.1.0-wip -R siva-sub/paradee-voice --notes "..."
+
+# Hugging Face model
+hf upload sivasub987/paradee-voice dist/hf . --type model --commit-message "..."
+
+# Static Space gallery
+hf upload sivasub987/paradee-voice-demo dist/static_space . --type space --commit-message "..."
+```
+
+## Privacy / takedown
+
+The private voice test was performed with the user's explicit consent for
+testing only. Raw audio and clones remain in the private working project and
+Modal volume (`/data/runs/private_voice`), not in any public repo. Remove them
+on request. No LibriTTS-R speaker is identified or attributed; no real-speaker
+clones are published.
+
+## Known issues / WIP caveats
+
+- Model weights are research-only and not commercial-clean (ECAPA-derived
+  training; synthetic Kokoro teacher; research prompts).
+- No interactive hosted demo (free HF CPU Spaces do not host Gradio/Docker).
+- The model does not clone real speakers; the user's own voice was not cloned;
+  real-audio fine-tuning failed at the current data scale.
+- No human MOS/listening; UTMOS/WER are proxies.
+- E5 voice design is feature-level only; direction/emotion/events are not trained.
