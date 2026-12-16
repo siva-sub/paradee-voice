@@ -89,9 +89,12 @@ reference measurements (same words, no markup).
 - Final contours change in the intended direction for most design/direction
   cases (e.g. haughty -0.08→-3.34 st; sad -2.00→-6.42 st; serious -1.31→+0.09
   st with a question/emphasis; excited +0.50→+0.86 st).
-- Whisper large-v3 content check: see `results/asr_probe_v2.json` (summary in
-  the gallery). No human MOS; emphasis placement is approximate; target pitch
-  and direction in the raw model remain weak.
+- Whisper large-v3 content check (`results/asr_probe_v2.json`): all 12 v2
+  outputs were intelligible and on-text; the SG-auntie direction degraded to
+  “I owe why you never tell me earlier … I make you copy” / “ordered all this
+  for myself, Matt” (meh→Matt), while warm/old/news/haughty/excited/serious/
+  whisper/sad were clean. 8M base ASR was comparable (it also misheard meh).
+  This is a content check, not MOS or style accuracy; no human MOS.
 
 ## 4. Honest limits
 
