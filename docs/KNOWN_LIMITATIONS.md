@@ -6,14 +6,16 @@ under "Not yet demonstrated".
 
 ## 0. Latest (16 Dec 2026) — compact control and multilingual status
 
-- **Compact v2 intonation/emphasis** (`docs/COMPACT_INTONATION_V2.md`): the
-  controller now predicts F0 range/final contour and text features; WORLD
-  contour editing + `*word*` emphasis, question rises, exclamation boosts and
-  comma continuations. Held-out expressive eval: F0 range increased in 8/12
-  cases; final contours changed in intended directions in most; raw expressive
-  design pitch MAE 2.86 st, direction expressive 3.05 st; calibrated demos;
-  **base TTS still not retrained**, 4 English voices, approximate word timing,
-  no human MOS, no learned emotion/events.
+- **v2 intonation/emphasis is WITHDRAWN** (`docs/COMPACT_INTONATION_V2.md`):
+  echoey/breaking down from phase-vocoder time-stretch + WORLD F0 resynthesis
+  (UTMOS22 1.2–1.8 vs base 4.0–4.45). **v3 clean fix**
+  (`docs/COMPACT_INTONATION_V3.md`): no time-stretch, no F0 resynthesis; base
+  speed + voice/rate/energy/whisper + energy-only emphasis; UTMOS22 within
+  ±0.18 of base and ASR clean on 12 held-out cases. No F0 contour changes;
+  voice design is 4-voice catalogue; base TTS still not retrained; no human
+  MOS; no learned emotion/events. Literature:
+  `LITERATURE_PROSODY_EDITING_ARTIFACTS.md`; durable fix is in-model per-frame
+  F0/N/emphasis training.
 - **Compact direction/design prototype** (`docs/COMPACT_VOICE_CONTROL.md`):
   our 8M English ONNX base + a 0.54M controller trained from scratch (8.43M
   params, 10.56 MB). It only controls **prosody** (pitch/pace/energy/whisper)

@@ -11,14 +11,17 @@
 > comparison is public in [`samples/user_voice/`](samples/user_voice/). Details,
 > metrics and negative results below and in [`docs/`](docs/).
 >
-> **Latest (16 Dec 2026):** a v2 **intonation / voice-modulation / text-emphasis**
-> controller: F0 range and final-contour targets, WORLD F0-contour editing,
-> `*word*` emphasis, question rises, exclamation boosts and comma continuations;
-> 12 held-out expressive cases vs Breeze reference and neutral base. Raw
-> expressive design pitch MAE 2.86 st, direction 3.05 st; calibrated demos; base
-> TTS not retrained; no human MOS. See [`samples/compact_control_v2/`](samples/compact_control_v2/)
-> and [`docs/COMPACT_INTONATION_V2.md`](docs/COMPACT_INTONATION_V2.md). Still
-> reference-only: Breeze (3.5B) / OmniVoice (0.6B); **no new-language compact TTS
+> **Latest (16 Dec 2026): v2 intonation was WITHDRAWN (echo/breakdown) and replaced by the clean v3 fix.**
+> Root cause: phase-vocoder time-stretch + WORLD F0 resynthesis (UTMOS22 collapsed to
+> 1.2–1.8 vs base 4.0–4.45; even safer WORLD/Praat PSOLA degraded UTMOSv2 to 1.9–2.6).
+> **v3** removes time-stretch and all F0 resynthesis: base TTS speed + voice choice +
+> rate/energy/whisper + energy-only text emphasis; base intonation preserved.
+> UTMOS22 within ±0.18 of base and ASR clean on 12 held-out cases; no F0-contour changes.
+> Samples: [`samples/compact_control_v3/`](samples/compact_control_v3/); report:
+> [`docs/COMPACT_INTONATION_V3.md`](docs/COMPACT_INTONATION_V3.md); literature:
+> [`docs/LITERATURE_PROSODY_EDITING_ARTIFACTS.md`](docs/LITERATURE_PROSODY_EDITING_ARTIFACTS.md);
+> withdrawn v2 archived in [`samples/compact_control_v2/`](samples/compact_control_v2/).
+> Still reference-only: Breeze (3.5B) / OmniVoice (0.6B); **no new-language compact TTS
 > yet** (Mandarin/Cantonese/Singlish planned).<br><br>
 > A compact **voice direction/design controller**
 > (0.54M, trained from scratch) is paired with our 8M base = **8.43M params /
@@ -50,7 +53,32 @@ real speakers, and a documented list of what failed.
 - 📊 Evidence: [`results/evidence/`](results/evidence/) and [`docs/`](docs/)
 - 📄 Model card: [`MODEL_CARD.md`](MODEL_CARD.md)
 
-## Compact intonation, voice modulation & text emphasis — v2 (16 Dec 2026)
+## v3 clean fix — echo/breakdown removed (16 Dec 2026)
+
+- **What was wrong:** v2 used `librosa` phase-vocoder time-stretch + WORLD/pyworld
+  F0-contour resynthesis with aggressive range/emphasis/question edits. UTMOS22
+  fell to **1.2–1.8** (base 4.0–4.45); v2 SG-auntie misheard “meh”→“Matt”.
+  Even safer WORLD or Praat PSOLA resynthesis scored UTMOSv2 1.9–2.6; no-WORLD
+  base-speed + energy/whisper stayed near base (UTMOS22 4.08–4.49, UTMOSv2
+  3.1–3.5). Literature: phase-vocoder phasiness, WORLD over-voicing/non-transparency
+  (Morrison et al. 2020; Morise & Watanabe 2018), natural stress ≈ +1–2 st / +50%
+  duration / +2.2 dB (Eriksson & Heldner 2015).
+- **v3:** no phase-vocoder stretch; native base `speed`; no F0 resynthesis;
+  controller voice choice + rate + energy + soft whisper; `*word*`/`**word**`/
+  `[em]`/ALL-CAPS energy emphasis (~+40%); question/exclamation energy; base
+  punctuation intonation preserved. **UTMOS22 within ±0.18 of base on all 12
+  held-out cases**; UTMOSv2 similar; ASR clean (SG “meh”→“ma”). No echo.
+- **Trade-off:** no F0 contour/range/final changes and no new timbres; v3 is
+  cleaner but less individually expressive than Breeze. Durable fix: train
+  in-model per-frame F0/N/emphasis conditioning + caption→48-d style encoder;
+  from-scratch Mandarin/Cantonese/Singlish next.
+- **Samples:** [`samples/compact_control_v3/`](samples/compact_control_v3/);
+  report: [`docs/COMPACT_INTONATION_V3.md`](docs/COMPACT_INTONATION_V3.md);
+  literature: [`docs/LITERATURE_PROSODY_EDITING_ARTIFACTS.md`](docs/LITERATURE_PROSODY_EDITING_ARTIFACTS.md);
+  ablation: `results/variant_probe/utmos.json`, `results/v3_probe/utmos.json`.
+  v2 is archived/withdrawn.
+
+## Compact intonation, voice modulation & text emphasis — v2 (WITHDRAWN, 16 Dec 2026)
 
 - **Package:** same 8M English base + **0.54M controller v2** (trained from
   scratch; 17 design + 15 direction Breeze reference clips + 12 new expressive

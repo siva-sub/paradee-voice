@@ -1,5 +1,12 @@
 # Compact intonation, voice design and text emphasis — controller v2 (2026-12-16)
 
+> **WITHDRAWN (2026-12-16):** the v2 renders sounded echoey and broke down. Root
+> cause: phase-vocoder time-stretch + WORLD/pyworld F0 resynthesis (UTMOS22 fell
+> to 1.2–1.8 vs base 4.0–4.45). Do **not** use v2 F0 editing; see the clean
+> fixed **v3**: [`COMPACT_INTONATION_V3.md`](COMPACT_INTONATION_V3.md) and
+> `samples/compact_control_v3/`. The v2 controller weights are still used for
+> voice/rate/energy/whisper only.
+
 **Request.** The user preferred Breeze TTS 2's text-driven voice variation and
 intonation; our compact prototype v1 was too flat (global pitch/rate/energy only).
 This v2 retrains the controller with **utterance-level intonation targets** and

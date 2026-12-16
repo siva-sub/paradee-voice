@@ -1,0 +1,507 @@
+[
+ {
+  "id": "e_design_warm",
+  "mode": "design",
+  "instruction": "A warm, thoughtful young woman with a clear voice and a calm, reflective delivery.",
+  "text": "Did you really think I would forget? Of course I came back, and I brought *everyone* with me!",
+  "clean": "Did you really think I would forget? Of course I came back, and I brought everyone with me!",
+  "emphasis_words": [
+   "everyone"
+  ],
+  "voice": "af_heart",
+  "chosen": {
+   "speed": 0.928,
+   "pitch_semi": -0.1,
+   "range_factor": 1.07,
+   "target_final": -2.46,
+   "gain_db": 2.66,
+   "whisper": 0.0,
+   "calibrated": true,
+   "safe": true,
+   "world": false,
+   "engine": "praat"
+  },
+  "base": {
+   "f0_med": 12.8,
+   "range_st": 4.24,
+   "final_slope": -2.31,
+   "duration": 5.65
+  },
+  "ours": {
+   "f0_med": 12.2,
+   "range_st": 5.61,
+   "final_slope": -3.42,
+   "duration": 5.92
+  },
+  "breeze_meas": {
+   "f0_med": 15.0,
+   "range_st": 6.19,
+   "final_slope": 1.09,
+   "duration": 5.44
+  },
+  "has_breeze": true
+ },
+ {
+  "id": "e_design_old",
+  "mode": "design",
+  "instruction": "A deep, gravelly old man with a slow, storybook narrator's cadence.",
+  "text": "Long ago, before the city lights, the river remembered every name. But tonight, the river is *silent*. Do you hear it?",
+  "clean": "Long ago, before the city lights, the river remembered every name. But tonight, the river is silent. Do you hear it?",
+  "emphasis_words": [
+   "silent"
+  ],
+  "voice": "am_puck",
+  "chosen": {
+   "speed": 0.86,
+   "pitch_semi": -3.0,
+   "range_factor": 1.12,
+   "target_final": -2.92,
+   "gain_db": -0.4,
+   "whisper": 0.0,
+   "calibrated": true,
+   "safe": true,
+   "world": false,
+   "engine": "praat"
+  },
+  "base": {
+   "f0_med": 2.4,
+   "range_st": 4.88,
+   "final_slope": -2.21,
+   "duration": 7.67
+  },
+  "ours": {
+   "f0_med": 3.1,
+   "range_st": 4.56,
+   "final_slope": -1.8,
+   "duration": 8.65
+  },
+  "breeze_meas": {
+   "f0_med": -1.1,
+   "range_st": 4.93,
+   "final_slope": -0.7,
+   "duration": 11.2
+  },
+  "has_breeze": true
+ },
+ {
+  "id": "e_design_news",
+  "mode": "design",
+  "instruction": "A crisp, authoritative British male newsreader with a measured, formal delivery.",
+  "text": "Good evening. The results are in, and the outcome is closer than anyone expected. What happens *next*, however, is anyone's guess.",
+  "clean": "Good evening. The results are in, and the outcome is closer than anyone expected. What happens next, however, is anyone's guess.",
+  "emphasis_words": [
+   "next"
+  ],
+  "voice": "bm_fable",
+  "chosen": {
+   "speed": 1.18,
+   "pitch_semi": 0.21,
+   "range_factor": 0.99,
+   "target_final": -1.39,
+   "gain_db": 3.55,
+   "whisper": 0.0,
+   "calibrated": true,
+   "safe": true,
+   "world": false,
+   "engine": "praat"
+  },
+  "base": {
+   "f0_med": 3.8,
+   "range_st": 4.75,
+   "final_slope": -1.83,
+   "duration": 9.97
+  },
+  "ours": {
+   "f0_med": 3.6,
+   "range_st": 4.13,
+   "final_slope": -2.87,
+   "duration": 8.75
+  },
+  "breeze_meas": {
+   "f0_med": 9.6,
+   "range_st": 4.48,
+   "final_slope": -1.6,
+   "duration": 7.28
+  },
+  "has_breeze": true
+ },
+ {
+  "id": "e_design_sg",
+  "mode": "design",
+  "instruction": "A cheerful, playful woman in her late twenties with a light Singaporean accent, speaking quickly and warmly.",
+  "text": "Eh, come lah, sit down first! You think I ordered all this for myself meh? Come, come, *eat first*, talk later.",
+  "clean": "Eh, come lah, sit down first! You think I ordered all this for myself meh? Come, come, eat first, talk later.",
+  "emphasis_words": [
+   "eat",
+   "first"
+  ],
+  "voice": "af_heart",
+  "chosen": {
+   "speed": 1.18,
+   "pitch_semi": 2.75,
+   "range_factor": 1.12,
+   "target_final": -2.05,
+   "gain_db": 3.03,
+   "whisper": 0.0,
+   "calibrated": true,
+   "safe": true,
+   "world": false,
+   "engine": "praat"
+  },
+  "base": {
+   "f0_med": 11.3,
+   "range_st": 6.24,
+   "final_slope": -0.96,
+   "duration": 7.58
+  },
+  "ours": {
+   "f0_med": 11.3,
+   "range_st": 5.84,
+   "final_slope": -0.81,
+   "duration": 6.9
+  },
+  "breeze_meas": {
+   "f0_med": 19.0,
+   "range_st": 6.87,
+   "final_slope": 0.78,
+   "duration": 6.16
+  },
+  "has_breeze": true
+ },
+ {
+  "id": "e_design_oldwoman",
+  "mode": "design",
+  "instruction": "A slow, gentle elderly woman with a soft, tired voice.",
+  "text": "I still remember the day we left. It was raining, and *nobody* said a word. Do you remember?",
+  "clean": "I still remember the day we left. It was raining, and nobody said a word. Do you remember?",
+  "emphasis_words": [
+   "nobody"
+  ],
+  "voice": "af_heart",
+  "chosen": {
+   "speed": 0.86,
+   "pitch_semi": -3.0,
+   "range_factor": 1.12,
+   "target_final": -2.56,
+   "gain_db": 1.94,
+   "whisper": 0.0,
+   "calibrated": true,
+   "safe": true,
+   "world": false,
+   "engine": "praat"
+  },
+  "base": {
+   "f0_med": 11.9,
+   "range_st": 5.79,
+   "final_slope": -0.59,
+   "duration": 6.8
+  },
+  "ours": {
+   "f0_med": 11.8,
+   "range_st": 6.58,
+   "final_slope": -1.09,
+   "duration": 7.47
+  },
+  "breeze_meas": {
+   "f0_med": 12.0,
+   "range_st": 3.37,
+   "final_slope": -0.28,
+   "duration": 8.88
+  },
+  "has_breeze": true
+ },
+ {
+  "id": "e_design_haughty",
+  "mode": "design",
+  "instruction": "A bright, theatrical middle-aged woman with a haughty, refined manner.",
+  "text": "Oh, darling, you simply mustn't wear that to the gala. *Everyone* will be looking, and not in a good way!",
+  "clean": "Oh, darling, you simply mustn't wear that to the gala. Everyone will be looking, and not in a good way!",
+  "emphasis_words": [
+   "Everyone"
+  ],
+  "voice": "bf_isabella",
+  "chosen": {
+   "speed": 0.995,
+   "pitch_semi": 0.46,
+   "range_factor": 1.12,
+   "target_final": -1.73,
+   "gain_db": 0.53,
+   "whisper": 0.0,
+   "calibrated": true,
+   "safe": true,
+   "world": false,
+   "engine": "praat"
+  },
+  "base": {
+   "f0_med": 12.8,
+   "range_st": 3.21,
+   "final_slope": 0.19,
+   "duration": 7.2
+  },
+  "ours": {
+   "f0_med": 12.7,
+   "range_st": 3.03,
+   "final_slope": -0.95,
+   "duration": 7.2
+  },
+  "breeze_meas": {
+   "f0_med": 9.4,
+   "range_st": 5.89,
+   "final_slope": -3.67,
+   "duration": 6.4
+  },
+  "has_breeze": true
+ },
+ {
+  "id": "e_dir_excited",
+  "mode": "direction",
+  "instruction": "Speak with warm, excited energy, a little faster.",
+  "text": "You did it! After all this time, you actually did it, and I could not be *prouder*.",
+  "clean": "You did it! After all this time, you actually did it, and I could not be prouder.",
+  "emphasis_words": [
+   "prouder"
+  ],
+  "voice": "af_heart",
+  "chosen": {
+   "speed": 1.14,
+   "pitch_semi": -0.48,
+   "range_factor": 1.12,
+   "target_final": -1.14,
+   "gain_db": -1.32,
+   "whisper": 0.0,
+   "calibrated": true,
+   "safe": true,
+   "world": false,
+   "engine": "praat"
+  },
+  "base": {
+   "f0_med": 12.2,
+   "range_st": 4.92,
+   "final_slope": 0.51,
+   "duration": 5.72
+  },
+  "ours": {
+   "f0_med": 12.2,
+   "range_st": 4.92,
+   "final_slope": 0.41,
+   "duration": 5.22
+  },
+  "breeze_meas": {
+   "f0_med": 7.5,
+   "range_st": 5.34,
+   "final_slope": -0.81,
+   "duration": 3.52
+  },
+  "has_breeze": true
+ },
+ {
+  "id": "e_dir_serious",
+  "mode": "direction",
+  "instruction": "Speak slowly with a restrained, serious tone.",
+  "text": "We need to talk. Not tomorrow, not next week, *tonight*.",
+  "clean": "We need to talk. Not tomorrow, not next week, tonight.",
+  "emphasis_words": [
+   "tonight"
+  ],
+  "voice": "af_heart",
+  "chosen": {
+   "speed": 0.86,
+   "pitch_semi": -1.66,
+   "range_factor": 0.99,
+   "target_final": -2.7,
+   "gain_db": -3.18,
+   "whisper": 0.01,
+   "calibrated": true,
+   "safe": true,
+   "world": false,
+   "engine": "praat"
+  },
+  "base": {
+   "f0_med": 10.9,
+   "range_st": 7.25,
+   "final_slope": -3.39,
+   "duration": 4.33
+  },
+  "ours": {
+   "f0_med": 11.2,
+   "range_st": 5.53,
+   "final_slope": -2.92,
+   "duration": 4.8
+  },
+  "breeze_meas": {
+   "f0_med": 9.1,
+   "range_st": 4.79,
+   "final_slope": -2.47,
+   "duration": 4.88
+  },
+  "has_breeze": true
+ },
+ {
+  "id": "e_dir_auntie",
+  "mode": "direction",
+  "instruction": "Speak with a warm, playful, slightly dramatic Singaporean auntie vibe.",
+  "text": "Aiyo, why you never tell me earlier? Come, come, sit down, I make you kopi, then we talk *properly*, okay?",
+  "clean": "Aiyo, why you never tell me earlier? Come, come, sit down, I make you kopi, then we talk properly, okay?",
+  "emphasis_words": [
+   "properly"
+  ],
+  "voice": "af_heart",
+  "chosen": {
+   "speed": 1.026,
+   "pitch_semi": -1.08,
+   "range_factor": 1.12,
+   "target_final": -2.51,
+   "gain_db": -1.28,
+   "whisper": 0.0,
+   "calibrated": true,
+   "safe": true,
+   "world": false,
+   "engine": "praat"
+  },
+  "base": {
+   "f0_med": 12.2,
+   "range_st": 4.68,
+   "final_slope": -0.03,
+   "duration": 7.22
+  },
+  "ours": {
+   "f0_med": 12.3,
+   "range_st": 4.51,
+   "final_slope": -1.78,
+   "duration": 7.22
+  },
+  "breeze_meas": {
+   "f0_med": 17.1,
+   "range_st": 4.58,
+   "final_slope": -2.17,
+   "duration": 6.72
+  },
+  "has_breeze": true
+ },
+ {
+  "id": "e_dir_whisper",
+  "mode": "direction",
+  "instruction": "Speak in a calm, intimate whisper.",
+  "text": "Don't worry. I'm here. Take your time... I'm not going *anywhere*.",
+  "clean": "Don't worry. I'm here. Take your time... I'm not going anywhere.",
+  "emphasis_words": [
+   "anywhere"
+  ],
+  "voice": "af_heart",
+  "chosen": {
+   "speed": 0.86,
+   "pitch_semi": -2.99,
+   "range_factor": 0.99,
+   "target_final": 2.16,
+   "gain_db": -5.46,
+   "whisper": 0.97,
+   "calibrated": true,
+   "safe": true,
+   "world": false,
+   "engine": "praat"
+  },
+  "base": {
+   "f0_med": 11.2,
+   "range_st": 7.44,
+   "final_slope": 1.84,
+   "duration": 6.2
+  },
+  "ours": {
+   "f0_med": 10.0,
+   "range_st": 7.36,
+   "final_slope": 2.14,
+   "duration": 7.08
+  },
+  "breeze_meas": {
+   "f0_med": 12.4,
+   "range_st": 7.78,
+   "final_slope": 0.48,
+   "duration": 5.28
+  },
+  "has_breeze": true
+ },
+ {
+  "id": "e_dir_sad",
+  "mode": "direction",
+  "instruction": "Speak with a sad, reflective, slower tone.",
+  "text": "I still remember the day we left. It was raining, and *nobody* said a word.",
+  "clean": "I still remember the day we left. It was raining, and nobody said a word.",
+  "emphasis_words": [
+   "nobody"
+  ],
+  "voice": "af_heart",
+  "chosen": {
+   "speed": 0.86,
+   "pitch_semi": -0.38,
+   "range_factor": 0.99,
+   "target_final": -2.06,
+   "gain_db": -1.69,
+   "whisper": 0.0,
+   "calibrated": true,
+   "safe": true,
+   "world": false,
+   "engine": "praat"
+  },
+  "base": {
+   "f0_med": 11.9,
+   "range_st": 5.21,
+   "final_slope": -3.32,
+   "duration": 5.12
+  },
+  "ours": {
+   "f0_med": 12.0,
+   "range_st": 5.52,
+   "final_slope": -1.42,
+   "duration": 5.72
+  },
+  "breeze_meas": {
+   "f0_med": 4.3,
+   "range_st": 5.05,
+   "final_slope": -2.77,
+   "duration": 5.68
+  },
+  "has_breeze": true
+ },
+ {
+  "id": "e_design_brit",
+  "mode": "design",
+  "instruction": "A crisp, authoritative British male newsreader with a measured, formal delivery.",
+  "text": "Good evening. The results are in, and the outcome is closer than anyone *expected*.",
+  "clean": "Good evening. The results are in, and the outcome is closer than anyone expected.",
+  "emphasis_words": [
+   "expected"
+  ],
+  "voice": "bm_fable",
+  "chosen": {
+   "speed": 1.18,
+   "pitch_semi": 0.26,
+   "range_factor": 0.99,
+   "target_final": -1.36,
+   "gain_db": 3.55,
+   "whisper": 0.0,
+   "calibrated": true,
+   "safe": true,
+   "world": false,
+   "engine": "praat"
+  },
+  "base": {
+   "f0_med": 4.0,
+   "range_st": 4.29,
+   "final_slope": -2.92,
+   "duration": 6.45
+  },
+  "ours": {
+   "f0_med": 4.2,
+   "range_st": 4.53,
+   "final_slope": -3.05,
+   "duration": 5.6
+  },
+  "breeze_meas": {
+   "f0_med": 8.2,
+   "range_st": 4.8,
+   "final_slope": 0.48,
+   "duration": 4.48
+  },
+  "has_breeze": true
+ }
+]

@@ -1,0 +1,122 @@
+{
+ "design__base_e_design_brit.wav": {
+  "utmos22": 4.012,
+  "utmosv2": 3.016,
+  "hnr_2_4k": 2.0
+ },
+ "design__base_e_design_haughty.wav": {
+  "utmos22": 4.244,
+  "utmosv2": 3.084,
+  "hnr_2_4k": 3.35
+ },
+ "design__base_e_design_news.wav": {
+  "utmos22": 3.875,
+  "utmosv2": 3.053,
+  "hnr_2_4k": 1.53
+ },
+ "design__base_e_design_old.wav": {
+  "utmos22": 4.408,
+  "utmosv2": 3.262,
+  "hnr_2_4k": 2.25
+ },
+ "design__base_e_design_oldwoman.wav": {
+  "utmos22": 4.383,
+  "utmosv2": 3.268,
+  "hnr_2_4k": 2.76
+ },
+ "design__base_e_design_sg.wav": {
+  "utmos22": 4.08,
+  "utmosv2": 3.352,
+  "hnr_2_4k": 2.95
+ },
+ "design__base_e_design_warm.wav": {
+  "utmos22": 4.448,
+  "utmosv2": 3.047,
+  "hnr_2_4k": 3.6
+ },
+ "design__ours_e_design_brit.wav": {
+  "utmos22": 3.924,
+  "utmosv2": 3.389,
+  "hnr_2_4k": 1.6
+ },
+ "design__ours_e_design_haughty.wav": {
+  "utmos22": 4.253,
+  "utmosv2": 2.949,
+  "hnr_2_4k": 3.56
+ },
+ "design__ours_e_design_news.wav": {
+  "utmos22": 3.93,
+  "utmosv2": 2.965,
+  "hnr_2_4k": 1.5
+ },
+ "design__ours_e_design_old.wav": {
+  "utmos22": 4.454,
+  "utmosv2": 3.535,
+  "hnr_2_4k": 2.11
+ },
+ "design__ours_e_design_oldwoman.wav": {
+  "utmos22": 4.368,
+  "utmosv2": 3.467,
+  "hnr_2_4k": 2.95
+ },
+ "design__ours_e_design_sg.wav": {
+  "utmos22": 4.069,
+  "utmosv2": 3.238,
+  "hnr_2_4k": 2.91
+ },
+ "design__ours_e_design_warm.wav": {
+  "utmos22": 4.272,
+  "utmosv2": 3.051,
+  "hnr_2_4k": 3.42
+ },
+ "direction__base_e_dir_auntie.wav": {
+  "utmos22": 4.445,
+  "utmosv2": 3.188,
+  "hnr_2_4k": 3.4
+ },
+ "direction__base_e_dir_excited.wav": {
+  "utmos22": 3.854,
+  "utmosv2": 3.047,
+  "hnr_2_4k": 1.79
+ },
+ "direction__base_e_dir_sad.wav": {
+  "utmos22": 4.447,
+  "utmosv2": 3.109,
+  "hnr_2_4k": 3.15
+ },
+ "direction__base_e_dir_serious.wav": {
+  "utmos22": 4.307,
+  "utmosv2": 2.955,
+  "hnr_2_4k": 3.88
+ },
+ "direction__base_e_dir_whisper.wav": {
+  "utmos22": 4.123,
+  "utmosv2": 3.484,
+  "hnr_2_4k": 2.44
+ },
+ "direction__ours_e_dir_auntie.wav": {
+  "utmos22": 4.411,
+  "utmosv2": 3.285,
+  "hnr_2_4k": 3.65
+ },
+ "direction__ours_e_dir_excited.wav": {
+  "utmos22": 3.8,
+  "utmosv2": 3.34,
+  "hnr_2_4k": 1.7
+ },
+ "direction__ours_e_dir_sad.wav": {
+  "utmos22": 4.429,
+  "utmosv2": 3.133,
+  "hnr_2_4k": 3.63
+ },
+ "direction__ours_e_dir_serious.wav": {
+  "utmos22": 4.475,
+  "utmosv2": 3.133,
+  "hnr_2_4k": 3.1
+ },
+ "direction__ours_e_dir_whisper.wav": {
+  "utmos22": 4.181,
+  "utmosv2": 3.109,
+  "hnr_2_4k": 2.79
+ }
+}
