@@ -86,6 +86,19 @@ under "Not yet demonstrated".
   cloning requires hours/hundreds of speakers, phoneme-level forced alignment,
   consistent/joint training, and WER/UTMOS gates; possibly a larger decoder or
   a permitted real-cloning teacher.
+- **A working cloning path exists, but not in our 8M package.** External Kyutai
+  Pocket TTS small models (`english_18m/7m/2m_2026-10`, MIT code, CC-BY-4.0
+  gated weights) clone real speakers on our harness: LCV ECAPA normalized
+  .570/.531/.377 (base .015), real-speaker macro .852/.821/.665 (base .002),
+  and the user's voice .510/.415/.154 (base −.038; ≈.563/.493 with 15.15 s ref).
+  Quality is lower than base (LCV WER 5.75–7.36% vs 1.38%; UTMOS22 3.60–4.20 vs
+  4.34; real WER 4.3–8.0%; UTMOS22 3.7–4.3), reference/output quality matters,
+  and the user's clone is partial. Pocket TTS is **not** our 8M ONNX model:
+  weights are 45–107 MB fp32 (total params 11.7–27.9M incl. Mimi codec),
+  PyTorch CPU runtime, official weights gated and **not redistributed**; only
+  the 2m total size (11.7M) is near our parameter budget and it is the weakest
+  cloner. A compressed/ONNX 2m–7m build or in-house port remains future work.
+  See [PHASE6_POCKET_TTS.md](PHASE6_POCKET_TTS.md).
 - **Phase-5 LCV scale test (449 readers / 2.32 h) is also negative.** On 60
   unseen LibriVox Character Voices readers the Phase-2 baseline is intelligible
   and natural (UTMOS22 4.335, WER 1.38%) but identity is near chance (ECAPA

@@ -125,6 +125,33 @@ The base Phase-2 model remains the best usable system for this voice and still
 does **not** clone it. LCV-trained checkpoints are experimental and not shipped;
 LCV raw audio and real-reader clones are not published.
 
+## Phase-6: first working partial clone (external Pocket TTS)
+
+The user's own voice is now **partially cloned** by the external Kyutai Pocket
+TTS small models (in-context reference prompt, no fine-tuning; private test only;
+[PHASE6_POCKET_TTS.md](PHASE6_POCKET_TTS.md)):
+
+| Model | Reference | ECAPA gen-vs-ref | normalized | WavLM gen / norm | WER | UTMOS22 |
+|---|---|---:|---:|---:|---:|---:|
+| Phase-2 base (private before) | 7.45 s | −.038 | −.152 | .579 / .309 | 0.86% | 4.361 |
+| Pocket TTS 2m | 7.45 s | .135 | .154 | .757 / .647 | 8.00% | 3.708 |
+| Pocket TTS 7m | 7.45 s | .282 | .415 | .812 / .752 | 5.43% | 4.215 |
+| Pocket TTS 18m | 7.45 s | .336 | **.510** | .899 / .918 | 5.14% | 4.042 |
+| Pocket TTS 7m | 15.15 s concat | .326 | ≈**.493** | .896 / — | — | — |
+| Pocket TTS 18m | 15.15 s concat | .366 | ≈**.563** | .945 / — | — | — |
+
+Anchor same = .612 (ECAPA); user real-diff floor .048. A 10–20 s clean reference
+helps; 18m + 15.15 s (`ref_main + ref_alt`) is the best private clone so far.
+It is still **partial** (anchor .612; normalized ≈.563), not identity-grade,
+and quality is lower (WER 5.1%, UTMOS22 4.04 vs base 0.86%/4.36). No per-speaker
+fine-tuning or inference-time optimisation was used.
+
+Private listening clips (NOT published; keep local/private, delete on request):
+`samples/private_voice/pocket_18m/`, `pocket_7m/`, `pocket_2m/` (7.45 s ref)
+and `pocket_18m_15sref/`, `pocket_7m_15sref/` (15.15 s concat ref); generated
+with `scripts/gen_pocket_eval.py` and the concat test. Public demo uses a **CC0
+LibriVox reference** (`samples/pocket_tts/`), not the user's voice.
+
 ## Listening samples (private)
 
 `samples/private_voice/`: `reference_7p45s.wav`,

@@ -17,10 +17,10 @@ real speakers, and a documented list of what failed.
 - 🤗 Model checkpoint: **https://huggingface.co/sivasub987/paradee-voice**
 - 💻 Code & docs: **https://github.com/siva-sub/paradee-voice**
 - 🎧 Static sample gallery: **https://huggingface.co/spaces/sivasub987/paradee-voice-demo**
+- 🎙️ Working real-voice cloning demo (external Pocket TTS): [`samples/pocket_tts/`](samples/pocket_tts/)
 - 🎧 Working samples: [`samples/`](samples/) (synthetic voices only; see below)
 - 📊 Evidence: [`results/evidence/`](results/evidence/) and [`docs/`](docs/)
 - 📄 Model card: [`MODEL_CARD.md`](MODEL_CARD.md)
-- 📤 Publishing notes, exclusions and verification: [`docs/PUBLISHING.md`](docs/PUBLISHING.md)
 
 ## What actually works
 
@@ -47,6 +47,33 @@ real speakers, and a documented list of what failed.
      rejected, never read aloud.
 3. **A working `[speed]`/`[pause]`-capable offline clone API** (`ParadeeVoice`)
    and ONNX runtime are in this repo; see [Quickstart](#quickstart).
+
+## Working real-speaker cloning path (Phase 6, external model)
+
+Our 8M ONNX package does **not** clone real speakers. A literature review
+([`docs/LITERATURE_REVIEW_REAL_CLONING.md`](docs/LITERATURE_REVIEW_REAL_CLONING.md))
+identified Kyutai **Pocket TTS** small models as the only sub-20M cloning
+evidence; benchmarked on our exact harness, they clone real speakers:
+
+| Model | Params / fp32 | LCV ECAPA / norm | Real ECAPA / norm | User ECAPA / norm | LCV WER / UTMOS22 |
+|---|---:|---:|---:|---:|---:|
+| Our Phase-2 base (8M ONNX) | 8.46M / 9.39 MB int8 | .095 / .015 | .133 / .002 | −.038 / −.152 | 1.38% / 4.335 |
+| Pocket TTS 2m (external) | 11.7M total / 45 MB | .349 / .377 | .468 / .665 | .135 / .154 | 7.36% / 3.601 |
+| Pocket TTS 7m (external) | 16.6M total / 64 MB | .459 / .531 | .548 / .821 | .282 / .415 | 5.75% / 4.181 |
+| Pocket TTS 18m (external) | 27.9M total / 107 MB | .487 / **.570** | .561 / **.852** | .336 / **.510** | 6.32% / 4.197 |
+
+- **Working demo:** [`samples/pocket_tts/`](samples/pocket_tts/) — a **CC0
+  LibriVox character voice** reference ("Mrs Jones", *Silver Box*, reader Beth
+  Thomas; research character demo, not an impersonation) + 2m/7m/18m clones;
+  `python run_pocket_demo.py --reference ... --text ...`.
+- The user's own voice is **partially cloned** for the first time: 18m + 15.15 s
+  reference ECAPA .366 (≈.563 normalized; anchor .612), WER 5.14%, UTMOS22
+  4.042. Private clips are **not published**.
+- Quality trade-off: 7m/18m give WER 4.3–6.3% and UTMOS22 4.0–4.3 (base:
+  1.4%/4.34). 7m is the best quality/size balance; 18m the best identity.
+- Pocket TTS is **external**: MIT code, CC-BY-4.0 gated weights, official
+  weights **not redistributed**, PyTorch CPU, 45–107 MB fp32; not our 8M ONNX
+  package. Full report: [`docs/PHASE6_POCKET_TTS.md`](docs/PHASE6_POCKET_TTS.md).
 
 ## Phase-5 LCV benchmark (2026-12-16, negative)
 

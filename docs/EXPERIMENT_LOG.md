@@ -486,3 +486,34 @@ latency misses the 100 ms target.
   bottleneck), not only data scale. User voice remains uncloned; Phase-2 remains
   the only usable model; LCV-trained checkpoints not shipped. Full report:
   [PHASE5_LCV.md](PHASE5_LCV.md).
+
+## 13. Phase-6 literature review + Pocket TTS benchmark (2026-12-16)
+
+- **Literature/dataset review** (`docs/LITERATURE_REVIEW_REAL_CLONING.md`):
+  no 8–12M peer-reviewed system clones real speakers with our 32+16-d style
+  interface/source-filter decoder; only sub-20M cloning evidence is Kyutai
+  Pocket TTS small models (18.2M/6.9M/1.9M LM+decoder; 11.7–27.9M total incl.
+  Mimi; 2,000 h HiFiTTS-2). Methods that work use 128–512-d conditioning across
+  layers or an in-context reference audio prompt, end-to-end flow/VITS/GAN/codec
+  decoders, speaker-consistency/similarity objectives, multi-utterance data.
+  Best next dataset: LibriTTS-R (585 h, 2,456 speakers; train-clean-100+360 =
+  245 h/1,151 speakers); VCTK cross-domain; LCV acted eval only.
+- **Pocket TTS benchmark** (official `pocket-tts` 4.0.1, CPU, no reference
+  transcript, one reference clip, no per-speaker tuning): see
+  [PHASE6_POCKET_TTS.md](PHASE6_POCKET_TTS.md). LCV 60 test readers:
+  ECAPA gen/norm base **.095/.015**; 2m **.349/.377**; 7m **.459/.531**;
+  18m **.487/.570**. Real 9 speakers: base .133/.002; 2m .468/.665;
+  7m .548/.821; 18m .561/.852. Private user siva: base −.038; 2m .135/.154;
+  7m .282/.415; 18m .336/.510; with 15.15 s concatenated reference: 7m .326
+  (≈.493), 18m .366 (≈.563). LCV quality: base WER 1.38%/UTMOS22 4.335; 2m
+  7.36%/3.601; 7m 5.75%/4.181; 18m 6.32%/4.197. Real 2086/siva WER/UTMOS22:
+  2m 7.43/3.778, 8.00/3.708; 7m 4.29/4.312, 5.43/4.215; 18m 5.43/4.315,
+  5.14/4.042.
+- **Outcome:** positive for real-speaker cloning via an external model; the
+  user's voice is partially cloned for the first time (best private 18m + 15 s
+  ref ≈.563 normalized). 7m = best quality/size balance; 18m = best identity.
+  Our 8M ONNX package remains the better generic TTS (WER 1–2%, UTMOS 4.3–4.4)
+  but does not clone. Pocket TTS is MIT code / CC-BY-4.0 gated weights,
+  45–107 MB fp32, PyTorch CPU, not our ONNX package, not redistributed;
+  public demo uses a CC0 LibriVox reference (`samples/pocket_tts/`); user
+  voice/clones remain private.

@@ -76,6 +76,25 @@ impersonation of readers). LCV-trained checkpoints remain experimental and are
 **not** uploaded or shipped. No LCV clips, real-reader clones or user audio are
 published.
 
+## Phase-6 Pocket TTS update (2026-12-16)
+
+Added [PHASE6_POCKET_TTS.md](PHASE6_POCKET_TTS.md) and
+[LITERATURE_REVIEW_REAL_CLONING.md](LITERATURE_REVIEW_REAL_CLONING.md), the
+Pocket TTS benchmark results (`results/eval_pocket_{2m,7m,18m}_report.json`,
+`eval_pocket_usercon*` logs) and a working external cloning demo:
+
+- `samples/pocket_tts/` — CC0 LibriVox reference (`yJXnC3u3DhUBQYykKyy6g`,
+  "Mrs Jones" from *Silver Box*, reader Beth Thomas) + 2m/7m/18m Pocket TTS
+  clones; research character-voice demo, **not an impersonation**.
+- `run_pocket_demo.py`, `requirements-pocket.txt`, `scripts/gen_pocket_eval.py`,
+  `scripts/eval_generated_identity.py`.
+- Result: Pocket TTS 7m/18m clone real speakers (LCV ECAPA normalized
+  .531/.570 vs base .015; real .821/.852 vs .002; user .415/.510 with 7.45 s
+  reference, ≈.493/.563 with 15.15 s) at WER ~4–6%, UTMOS22 ~4.0–4.3.
+  **Pocket TTS weights are official CC-BY-4.0 gated weights and are NOT
+  redistributed**; code is MIT; not our 8M ONNX package. The user's private
+  voice clones remain unpublished. See Phase-6 report.
+
 ## What is **not** published
 
 - The user's private voice recording, its derived clips, or any clone of it.
@@ -88,6 +107,9 @@ published.
   cloned upstream research repositories (`vendor/`). Selected evidence reports
   are included; the full local results remain in the working project/volume.
 - Any commercial-clean release: this is the **research-only** track.
+- Any Pocket TTS weights or voice-cloning assets; only links, code and our CC0
+  reference demo outputs are published. The user's private Pocket TTS clones
+  (`samples/private_voice/pocket_*`) are not published.
 
 ## Verification performed
 

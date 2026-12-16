@@ -291,3 +291,21 @@ Executed since the plan was written; details in
   a real-speech-capable decoder/head or permitted real-cloning teacher, joint
   consistent training with synthetic replay, and WER/UTMOS/listening gates.
   Phase-2 remains the best usable model; no LCV checkpoint is shipped.
+
+---
+
+## Phase-6 outcome update (2026-12-16)
+
+- Literature review found no 8–12M system cloning real speakers with our style
+  interface; only sub-20M evidence is Kyutai Pocket TTS small models.
+- Benchmarked official Pocket TTS 18m/7m/2m on our harness: **real cloning
+  achieved** — LCV ECAPA normalized .570/.531/.377 (base .015), real macro
+  .852/.821/.665 (base .002), user .510/.415/.154 (base −.038; ≈.563/.493 with
+  15.15 s reference), WER ~4–6%, UTMOS22 ~4.0–4.3.
+- Our 8M ONNX package remains best for generic TTS (WER 1–2%, UTMOS 4.3–4.4)
+  but does not clone; Pocket TTS is external (MIT code, CC-BY-4.0 gated weights,
+  45–107 MB fp32, PyTorch CPU, not redistributed).
+- **Next:** adopt 7m/18m as research cloning backend; quantize/ONNX-compress 2m
+  or distill 18m into 8–12M; port in-context flow-matching recipe and train on
+  LibriTTS-R/HiFiTTS-2; improve user clone with 10–20 s clean reference/default
+  100M model; keep private voice private.

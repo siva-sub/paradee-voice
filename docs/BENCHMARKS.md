@@ -312,6 +312,28 @@ quality. The real-speaker gap is structural (alignment, F0/N, decoder/conditioni
 style bottleneck), not just data volume. No variant is usable; Phase-2 remains
 the best model.
 
+### 3.3f Phase-6 Pocket TTS small models — working real-speaker cloning (external)
+
+Full report: [PHASE6_POCKET_TTS.md](PHASE6_POCKET_TTS.md). External Kyutai
+Pocket TTS small English models (official `pocket-tts` 4.0.1; MIT code,
+CC-BY-4.0 gated weights; in-context reference audio prompt, continuous-latent
+flow matching + Mimi codec; CPU).
+
+| Model | Params (LM+dec) / fp32 file | LCV ECAPA / norm | Real ECAPA / norm | User ECAPA / norm | LCV WER / UTMOS22 | Real 2086 WER / UTMOS22 | User WER / UTMOS22 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Phase-2 base (our 8M ONNX) | 8.46M / 9.39 MB int8 | .095 / .015 | .133 / .002 | −.038 / −.152 | 1.38% / 4.335 | 1.14% / 4.418 | 0.86% / 4.361 |
+| Pocket TTS 2m | 1.9M / 11.7M total, 45 MB | .349 / .377 | .468 / .665 | .135 / .154 | 7.36% / 3.601 | 7.43% / 3.778 | 8.00% / 3.708 |
+| Pocket TTS 7m | 6.9M / 16.6M total, 64 MB | .459 / .531 | .548 / .821 | .282 / .415 | 5.75% / 4.181 | 4.29% / 4.312 | 5.43% / 4.215 |
+| Pocket TTS 18m | 18.2M / 27.9M total, 107 MB | .487 / .570 | .561 / .852 | .336 / .510 | 6.32% / 4.197 | 5.43% / 4.315 | 5.14% / 4.042 |
+
+User with 15.15 s concatenated reference: ECAPA .326 (norm ≈.493) for 7m and
+.366 (≈.563) for 18m. Real WavLM normalized: .925/.989/1.024 (2m/7m/18m).
+LCV anchors .791; real anchors .658; user anchor .612. **Pocket TTS clones real
+speakers; our 8M ONNX package does not.** Quality is lower than the base (WER
+4–6% vs 1–2%, UTMOS22 4.0–4.3 vs 4.3–4.4); 7m is the best quality/size balance,
+18m the best identity. Pocket TTS is external (weights not redistributed; not the
+8M ONNX package; 45–107 MB fp32). Public CC0-reference demo: `samples/pocket_tts/`.
+
 ### 3.4 Efficiency: measured export vs projections
 
 | Component | Params | Measured/quantised size | Status |

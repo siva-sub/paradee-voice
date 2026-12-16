@@ -609,3 +609,20 @@ The Phase-2 architecture remains the best usable model; the next credible
 architecture change is exact forced alignment + a real-speech-capable decoder
 or permitted real-cloning teacher, not further fine-tuning of the current
 source-filter decoder.
+
+---
+
+## 18. Phase-6 architecture verdict (2026-12-16)
+
+A working real-speaker cloning path was found outside our 8M ONNX architecture:
+Kyutai Pocket TTS small models (18m/7m/2m; in-context reference audio prompt +
+continuous-latent flow matching + Mimi codec) clone real speakers on our
+harness (LCV ECAPA normalized .570/.531/.377; real macro .852/.821/.665; user
+.510/.415/.154; 18m + 15 s ref ≈.563) at WER ~4–6% and UTMOS22 ~4.0–4.3.
+Our architecture's 32+16-d style interface + source-filter decoder + teacher-
+forced F0/N/asr is the binding constraint; further mapper/real fine-tuning of it
+is not the path. Next architectural options: (i) adopt/package Pocket TTS small
+(7m/18m, or quantized 2m) as the cloning backend; (ii) port the in-context
+flow-matching recipe to an 8–12M ONNX runtime and train on LibriTTS-R/HiFiTTS-2;
+(iii) distill Pocket 18m/7m into our runtime. See
+[PHASE6_POCKET_TTS.md](PHASE6_POCKET_TTS.md).

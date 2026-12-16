@@ -24,6 +24,21 @@ authors.
 - **Kokoro voicepacks** — Apache-2.0; not redistributed here; voice-likeness
   review is required before any commercial or named-voice release.
 
+## External working cloning path — Kyutai Pocket TTS (Phase-6, not shipped/redistributed)
+
+- **Pocket TTS** — Kyutai Labs, code MIT,
+  https://github.com/kyutai-labs/pocket-tts; official English small weights
+  **CC-BY-4.0**, gated at https://huggingface.co/kyutai/pocket-tts (request
+  access; do not re-upload). Paper: CALM, arXiv:2509.06926. Training data:
+  HiFiTTS-2 (NVIDIA; CC BY 4.0, LibriVox) plus voice prompts with their own
+  licences (https://huggingface.co/kyutai/tts-voices). We benchmark the official
+  weights and publish our own **CC0 LibriVox reference** demo outputs with
+  attribution (Beth Thomas / LibriVox; "Mrs Jones" from *Silver Box*); **no
+  Pocket TTS weights or voices are redistributed**, and the user's private
+  voice/clones are not published. Pocket TTS is an external research model and
+  not part of our Apache-2.0 code / CC-BY-NC-4.0 weights package. Do not use it
+  to impersonate readers or real people.
+
 ## Training / evaluation tools (not shipped as model weights)
 
 - **SpeechBrain ECAPA-TDNN** (`speechbrain/spkrec-ecapa-voxceleb`) — Apache-2.0

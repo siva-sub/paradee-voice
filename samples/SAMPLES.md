@@ -5,6 +5,14 @@ The private own-voice test is **not** included. These demonstrate what currently
 works: natural, intelligible English speech and **partial** timbre transfer on
 unseen synthetic speakers — not a real-person cloner.
 
+## Working real-voice cloning — external Pocket TTS
+
+See [`pocket_tts/`](pocket_tts/): a CC0 LibriVox reference + real-speaker
+clones from Kyutai Pocket TTS 2m/7m/18m (external model; MIT code, CC-BY-4.0
+gated weights; weights not redistributed; research character demo, not an
+impersonation; user's private voice not included). Full report:
+`docs/PHASE6_POCKET_TTS.md`.
+
 ## Baseline (upstream Paradee-8M v1.3 int8, fixed voice)
 
 | File | What it is |

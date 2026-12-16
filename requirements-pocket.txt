@@ -1,0 +1,5 @@
+# Optional: working real-speaker cloning path (external Kyutai Pocket TTS).
+# MIT code; CC-BY-4.0 weights, gated HF repo kyutai/pocket-tts (request access).
+pocket-tts>=4.0.1
+numpy>=1.26
+soundfile>=0.12
