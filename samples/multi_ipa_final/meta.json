@@ -1,0 +1,257 @@
+[
+ {
+  "lang": "ta_in",
+  "speaker": "1792",
+  "orig": "இது வேதியியல் ph என அழைக்கப்படுகிறது நீங்கள் சிவப்பு முட்டைக்கோஸ் சாற்றைப் பயன்படுத்தி ஒரு குறிகாட்டியை உருவாக்கலாம்",
+  "ipa": "it̪u ʋeːt̪ijijɐl ph enɐ ɐɻaikkɐppɐʈukirɐt̪u n̪iːŋkɐɭ tɕiʋɐppu muʈʈaikkoːs tɕaːrraip pɐjɐnpɐʈut̪t̪i oɾu kurikaːʈʈijai uɾuʋaːkkɐlaːm",
+  "ref": "ref_ta_in_1792.wav",
+  "teacher": "teacher_ta_in_1792.wav",
+  "student": "student7m_ta_in_1792.wav",
+  "teacher_asr": {
+   "text": "ಇದಿ ವೇದಿಯಾರ್ ಪೆನ ಅತೆಕ ಪಟ್ಟಿಕಿ ವೇಟು ನಿಂಗ ಜಿವಪ್ಪು ಮುತೆಕೋ ಸಾರೆ ಪೈಯಂಬರ್ತಿತಿ ಒರು ಕುರಿಕಾಟ್ಟಿಯೆ ಉರುವ ಕಲಮ್.",
+   "language": "kn"
+  },
+  "student_asr": {
+   "text": "Thank you.",
+   "language": "en"
+  }
+ },
+ {
+  "lang": "ta_in",
+  "speaker": "1891",
+  "orig": "லக்கா சிங் பஜனையை வழங்கினார் பாடகர் ராஜு கண்டெல்வலும் அவருடன் வந்திருந்தார்",
+  "ipa": "lɐkkaː tɕiŋ pɐdʑɐnaijai ʋɐɻɐŋkinaːɾ paːʈɐkɐɾ ɾaːdʑu kɐɳʈelʋɐlum ɐʋɐɾuʈɐn ʋɐn̪t̪iɾun̪t̪aːɾ",
+  "ref": "ref_ta_in_1891.wav",
+  "teacher": "teacher_ta_in_1891.wav",
+  "student": "student7m_ta_in_1891.wav",
+  "teacher_asr": {
+   "text": "నక్కాచిం పచనాయే వచ్చిం కినార్ పాటకార రాజు కంటేద్వాలు మరుటమ్ అంతేందారు",
+   "language": "te"
+  },
+  "student_asr": {
+   "text": "Thank you.",
+   "language": "en"
+  }
+ },
+ {
+  "lang": "ta_in",
+  "speaker": "1917",
+  "orig": "ரோம் நகரில் பல இடங்களில் ஏராளமான பெரிய தொலைக்காட்சித் திரைகள் அமைக்கப்பட்டு மக்கள் இந்த விழாவைக் காண முடிந்தது",
+  "ipa": "ɾoːm n̪ɐkɐɾil pɐlɐ iʈɐŋkɐɭil eːɾaːɭɐmaːnɐ peɾijɐ t̪olaikkaːʈtɕit̪ t̪iɾaikɐɭ ɐmaikkɐppɐʈʈu mɐkkɐɭ in̪t̪ɐ ʋiɻaːʋaik kaːɳɐ muʈin̪t̪ɐt̪u",
+  "ref": "ref_ta_in_1917.wav",
+  "teacher": "teacher_ta_in_1917.wav",
+  "student": "student7m_ta_in_1917.wav",
+  "teacher_asr": {
+   "text": "ನೋಂಗ್ ನಾಕರಿಲ್ ಪಲಾವಿರಂಕಾರಿಲ್ ಏರಾಲಾಮಾನ ಪೆಗಿಯಾ ತೊಳೆಕಾರ್ಚಿತ್ ಸಿರೆಕಾಳಾಮೆಕಪ್ಪಟ್ಟು ಮಕ್ಕರಿನ್ನಿತ್ತವಿತ್ತವೈ ಕಾಣಾ ಮುಡಿನಿತ್ತತುನ್ನು.",
+   "language": "kn"
+  },
+  "student_asr": {
+   "text": "Thank you.",
+   "language": "en"
+  }
+ },
+ {
+  "lang": "ms_my",
+  "speaker": "1697",
+  "orig": "beliau tidak dapat mengambil ubat yang diperlukan untuk menahan sakitnya kerana ia telah diharamkan dari perlawanan",
+  "ipa": "bəliaw tidaʔ dapat məŋambil ubat jaŋ dipərlukan untuʔ mənahan sakitɲa kərana ia təlah diharamkan dari pərlawanan",
+  "ref": "ref_ms_my_1697.wav",
+  "teacher": "teacher_ms_my_1697.wav",
+  "student": "student7m_ms_my_1697.wav",
+  "teacher_asr": {
+   "text": "Beliau tidak pernah harapkan mengambil angin anggil.",
+   "language": "ms"
+  },
+  "student_asr": {
+   "text": "",
+   "language": "ja"
+  }
+ },
+ {
+  "lang": "ms_my",
+  "speaker": "1920",
+  "orig": "mereka biasnya mempunyai makanan istemewa minuman dan tawaran hiburan untuk memastikan tetamu berada dalam mood yang baik dan mengekalkan mereka di premis",
+  "ipa": "mərəka biasɲa məmpuɲaj makanan istəməwa minuman dan tawaran hiburan untuʔ məmastikan tətamu bərada dalam moʔod jaŋ baiʔ dan məŋəkalkan mərəka di prəmis",
+  "ref": "ref_ms_my_1920.wav",
+  "teacher": "teacher_ms_my_1920.wav",
+  "student": "student7m_ms_my_1920.wav",
+  "teacher_asr": {
+   "text": "Mereka biasa mempunyai makanan istimewa, minuman dan tawaran hiburan untuk memastikan tetamu berada dalam moda dan baik golo dan menggalkan mereka dipermis.",
+   "language": "ms"
+  },
+  "student_asr": {
+   "text": "",
+   "language": "en"
+  }
+ },
+ {
+  "lang": "ms_my",
+  "speaker": "1677",
+  "orig": "kini satu-satunya serangga yang tidak boleh melipat sayapnya adalah pepatung dan lalat mayfly",
+  "ipa": "kini satusatuɲa səraŋɡa jaŋ tidaʔ boleh məlipat sajapɲa adalah pəpatuŋ dan lalat majflj",
+  "ref": "ref_ms_my_1677.wav",
+  "teacher": "teacher_ms_my_1677.wav",
+  "student": "student7m_ms_my_1677.wav",
+  "teacher_asr": {
+   "text": "Thank you.",
+   "language": "en"
+  },
+  "student_asr": {
+   "text": "Értem engem, hogy miért értek, hogy miért, miért, miért, miért.",
+   "language": "hu"
+  }
+ },
+ {
+  "lang": "cmn_hans_cn",
+  "speaker": "1906",
+  "orig": "这 并 不 是 告 别 这 是 一 个 篇 章 的 结 束 也 是 新 篇 章 的 开 始",
+  "ipa": "ʈʂɤ˥˩ piŋ˥˩ pu˥˩ ʂi˥˩ kɑʊ˥˩ pjɛ˧˥ ʈʂɤ˥˩ ʂi˥˩ yi˥ kɤ˥˩ pʰjɛn˥ ʈʂɑŋ˥ tɤ˧ tɕjɛ˧˥ ʂu˥˩ ye˨˩˦ ʂi˥˩ ɕin˥ pʰjɛn˥ ʈʂɑŋ˥ tɤ˧ kʰaɪ˥ ʂi˨˩˦",
+  "ref": "ref_cmn_hans_cn_1906.wav",
+  "teacher": "teacher_cmn_hans_cn_1906.wav",
+  "student": "student7m_cmn_hans_cn_1906.wav",
+  "teacher_asr": {
+   "text": "web.usico.es 666 1 2 3 4 5 6 5 2",
+   "language": "es"
+  },
+  "student_asr": {
+   "text": "Thank you. Thank you.",
+   "language": "en"
+  }
+ },
+ {
+  "lang": "cmn_hans_cn",
+  "speaker": "2006",
+  "orig": "钙 钾 等 元 素 属 于 金 属 银 和 金 等 元 素 当 然 也 是 金 属",
+  "ipa": "kaɪ˥˩ tɕja˨˩˦ təŋ˨˩˦ yuan˧˥ su˥˩ ʂu˨˩˦ yu˧˥ tɕin˥ ʂu˨˩˦ yin˧˥ xɤ˧˥ tɕin˥ təŋ˨˩˦ yuan˧˥ su˥˩ tɑŋ˥ ʐan˧˥ ye˨˩˦ ʂi˥˩ tɕin˥ ʂu˨˩˦",
+  "ref": "ref_cmn_hans_cn_2006.wav",
+  "teacher": "teacher_cmn_hans_cn_2006.wav",
+  "student": "student7m_cmn_hans_cn_2006.wav",
+  "teacher_asr": {
+   "text": "These are scholars, socials, and teachers in our students, students, and students.",
+   "language": "en"
+  },
+  "student_asr": {
+   "text": "Thank you. Thank you.",
+   "language": "en"
+  }
+ },
+ {
+  "lang": "cmn_hans_cn",
+  "speaker": "1883",
+  "orig": "桥 下 垂 直 净 空 15 米 该 项 目 于 2011 年 8 月 完 工 但 直 到 2017 年 3 月 才 开 始 通 车",
+  "ipa": "tɕʰjɑʊ˧˥ ɕja˥˩ ʈʂʰweɪ˧˥ ʈʂi˧˥ tɕiŋ˥˩ kʰʊŋ˥ mi˨˩˦ kaɪ˥ ɕjɑŋ˥˩ mu˥˩ yu˧˥ njɛn˧˥ yue˥˩ wan˧˥ kʊŋ˥ tan˥˩ ʈʂi˧˥ tɑʊ˥˩ njɛn˧˥ yue˥˩ tsʰaɪ˧˥ kʰaɪ˥ ʂi˨˩˦ tʰʊŋ˥ ʈʂʰɤ˥",
+  "ref": "ref_cmn_hans_cn_1883.wav",
+  "teacher": "teacher_cmn_hans_cn_1883.wav",
+  "student": "student7m_cmn_hans_cn_1883.wav",
+  "teacher_asr": {
+   "text": "Thank you.",
+   "language": "en"
+  },
+  "student_asr": {
+   "text": "Give him. One, give him. Thank you.",
+   "language": "en"
+  }
+ },
+ {
+  "lang": "yue_hant_hk",
+  "speaker": "1702",
+  "orig": "在 短 短 兩 週 內 美 軍 和 自 由 法 國 軍 就 解 放 了 南 法 並 轉 向 德 國",
+  "ipa": "tsɔːi˨ tyːn˧˥ tyːn˧˥ lœːŋ˩˧ tsɐu˥ nɔːi˨ mei˩˧ kʷɐn˥ wɔː˨˩ tsiː˨ jɐu˨˩ faːt˧ kʷɔːk˧ kʷɐn˥ tsɐu˨ kaːi˧˥ fɔːŋ˧ liːu˩˧ naːm˨˩ faːt˧ pɪŋ˨ tsyːn˧ hœːŋ˧ tɐk˥ kʷɔːk˧",
+  "ref": "ref_yue_hant_hk_1702.wav",
+  "teacher": "teacher_yue_hant_hk_1702.wav",
+  "student": "student7m_yue_hant_hk_1702.wav",
+  "teacher_asr": {
+   "text": "เชิญให้เรียน เจ้าช่วยหน่อยมีอัน",
+   "language": "th"
+  },
+  "student_asr": {
+   "text": "Amen. Thank you.",
+   "language": "en"
+  }
+ },
+ {
+  "lang": "yue_hant_hk",
+  "speaker": "1678",
+  "orig": "奧 利 佛 ‧薩 克 斯 在 他 的 文 章 〈總 統 的 演 講 〉中 指 出 因 為 腦 部 受 損 而 無 法 理 解 演 講 內 容 的 人 仍 然 可 以 準 確 感 受 到 演 講 者 的 誠 意",
+  "ipa": "mɐn˨˩ tsœːŋ˥ tsʊŋ˧˥ tʰʊŋ˧˥ tɪk˥ jiːn˧˥ kɔːŋ˧˥ tsʊŋ˥ tsiː˧˥ tsʰɵt˥ jɐn˥ wɐi˨ nou˩˧ pou˨ sɐu˨ syːn˧˥ jiː˨˩ mou˨˩ faːt˧ lei˩˧ kaːi˧˥ jiːn˧˥ kɔːŋ˧˥ nɔːi˨ jʊŋ˨˩ tɪk˥ jɐn˨˩ jɪŋ˨˩ jiːn˨˩ hɔː˧˥ jiː˩˧ tsɵn˧˥ kʰɔːk˧ kɐm˧˥ sɐu˨ tou˧ jiːn˧˥ kɔːŋ˧˥ tsɛː˧˥ tɪk˥ sɪŋ˨˩ jiː˧",
+  "ref": "ref_yue_hant_hk_1678.wav",
+  "teacher": "teacher_yue_hant_hk_1678.wav",
+  "student": "student7m_yue_hant_hk_1678.wav",
+  "teacher_asr": {
+   "text": "麥路頌指出人懷,No 保守旋律,無法理解電。",
+   "language": "zh"
+  },
+  "student_asr": {
+   "text": "Det er givet en passavar kjartan, en asja om ett tredje, kjartan, kjartan, kjartan. Undertexter av Nicolai Winther",
+   "language": "nn"
+  }
+ },
+ {
+  "lang": "yue_hant_hk",
+  "speaker": "1761",
+  "orig": "兩 名 攝 影 師 後 來 與 一 名 需 要 如 廁 的 老 婦 人 交 換 最 後 曼 多 薩 被 擊 斃",
+  "ipa": "lœːŋ˩˧ mɪŋ˨˩ siːp˧ jɪŋ˧˥ siː˥ hɐu˨ lɔːi˨˩ jyː˩˧ jɐt˥ mɪŋ˨˩ sɵy˥ jiːu˧ jyː˨˩ tsʰiː˧ tɪk˥ lou˩˧ fuː˩˧ jɐn˨˩ kaːu˥ wuːn˨ tsɵy˧ hɐu˨ maːn˨ tɔː˥ saːt˧ pei˨ kɪk˥ pɐi˨",
+  "ref": "ref_yue_hant_hk_1761.wav",
+  "teacher": "teacher_yue_hant_hk_1761.wav",
+  "student": "student7m_yue_hant_hk_1761.wav",
+  "teacher_asr": {
+   "text": "日明須必應使後來願日明須要如次的路復戰。",
+   "language": "zh"
+  },
+  "student_asr": {
+   "text": "Thank you. Thank you.",
+   "language": "en"
+  }
+ },
+ {
+  "lang": "en_us",
+  "speaker": "1904",
+  "orig": "however due to the slow communication channels styles in the west could lag behind by 25 to 30 year",
+  "ipa": "however due to the slow communication channels styles in the west could lag behind by 25 to 30 year",
+  "ref": "ref_en_us_1904.wav",
+  "teacher": "teacher_en_us_1904.wav",
+  "student": "student7m_en_us_1904.wav",
+  "teacher_asr": {
+   "text": "",
+   "language": "en"
+  },
+  "student_asr": {
+   "text": "Thank you.",
+   "language": "en"
+  }
+ },
+ {
+  "lang": "en_us",
+  "speaker": "1675",
+  "orig": "all nouns alongside the word sie for you always begin with a capital letter even in the middle of a sentence",
+  "ipa": "all nouns alongside the word sie for you always begin with a capital letter even in the middle of a sentence",
+  "ref": "ref_en_us_1675.wav",
+  "teacher": "teacher_en_us_1675.wav",
+  "student": "student7m_en_us_1675.wav",
+  "teacher_asr": {
+   "text": "Thank you.",
+   "language": "en"
+  },
+  "student_asr": {
+   "text": "I don't know, that's it.",
+   "language": "en"
+  }
+ },
+ {
+  "lang": "en_us",
+  "speaker": "1950",
+  "orig": "to the north and within easy reach is the romantic and fascinating town of sintra and which was made famous to foreigners after a glowing account of its splendours recorded by lord byron",
+  "ipa": "to the north and within easy reach is the romantic and fascinating town of sintra and which was made famous to foreigners after a glowing account of its splendours recorded by lord byron",
+  "ref": "ref_en_us_1950.wav",
+  "teacher": "teacher_en_us_1950.wav",
+  "student": "student7m_en_us_1950.wav",
+  "teacher_asr": {
+   "text": "Thank you.",
+   "language": "en"
+  },
+  "student_asr": {
+   "text": "Thank you. Thank you.",
+   "language": "en"
+  }
+ }
+]
