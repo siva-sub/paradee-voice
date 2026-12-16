@@ -1,0 +1,14 @@
+{
+  "text_ckpt": "/data/runs/continuous_rich_corrected/last.pt",
+  "vhead_ckpt": "/data/runs/continuous_spk_vhead/last.pt",
+  "feature_dim": 290,
+  "fp32_bytes": 35990747,
+  "int8_bytes": 8797801,
+  "inputs": [
+    "input_ids",
+    "speed",
+    "features"
+  ],
+  "output": "waveform",
+  "sample_rate": 24000
+}

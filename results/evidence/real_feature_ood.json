@@ -1,0 +1,331 @@
+{
+  "synthetic": {
+    "n_refs": 100,
+    "feature_norm_mean": 5253.2998046875,
+    "descriptor_std_mean": 19.469865798950195
+  },
+  "real": {
+    "3752": {
+      "nearest_synth_voice": "af_heart",
+      "nearest_synth_cos": 0.1993,
+      "ecapa_z_norm": 16.91,
+      "descriptor_z_abs_mean": 1.41,
+      "descriptor_z_abs_max": 4.77,
+      "descriptor_z_range": [
+        -2.87,
+        4.77
+      ],
+      "top_ood_dims": [
+        {
+          "name": "rms",
+          "z": 4.77
+        },
+        {
+          "name": "logmel_mean_0",
+          "z": 3.62
+        },
+        {
+          "name": "logmel_mean_2",
+          "z": 3.38
+        },
+        {
+          "name": "peak",
+          "z": 3.22
+        },
+        {
+          "name": "logmel_mean_1",
+          "z": 3.03
+        },
+        {
+          "name": "logmel_mean_5",
+          "z": 2.98
+        },
+        {
+          "name": "logmel_std_14",
+          "z": -2.87
+        },
+        {
+          "name": "logmel_std_15",
+          "z": -2.86
+        }
+      ],
+      "f0_mean": 111.2
+    },
+    "2803": {
+      "nearest_synth_voice": "af_nova",
+      "nearest_synth_cos": 0.1475,
+      "ecapa_z_norm": 16.97,
+      "descriptor_z_abs_mean": 0.96,
+      "descriptor_z_abs_max": 3.22,
+      "descriptor_z_range": [
+        -2.95,
+        3.22
+      ],
+      "top_ood_dims": [
+        {
+          "name": "peak",
+          "z": 3.22
+        },
+        {
+          "name": "logmel_std_2",
+          "z": -2.95
+        },
+        {
+          "name": "logmel_std_1",
+          "z": -2.64
+        },
+        {
+          "name": "tilt_mean",
+          "z": -2.57
+        },
+        {
+          "name": "logmel_mean_0",
+          "z": 2.36
+        },
+        {
+          "name": "logmel_std_0",
+          "z": -2.27
+        },
+        {
+          "name": "logmel_std_11",
+          "z": -2.22
+        },
+        {
+          "name": "logmel_std_10",
+          "z": -2.09
+        }
+      ],
+      "f0_mean": 101.8
+    },
+    "2086": {
+      "nearest_synth_voice": "am_puck",
+      "nearest_synth_cos": 0.2725,
+      "ecapa_z_norm": 15.95,
+      "descriptor_z_abs_mean": 0.89,
+      "descriptor_z_abs_max": 3.22,
+      "descriptor_z_range": [
+        -2.82,
+        3.22
+      ],
+      "top_ood_dims": [
+        {
+          "name": "peak",
+          "z": 3.22
+        },
+        {
+          "name": "logmel_std_1",
+          "z": -2.82
+        },
+        {
+          "name": "logmel_std_0",
+          "z": -2.71
+        },
+        {
+          "name": "flatness_mean",
+          "z": -2.33
+        },
+        {
+          "name": "logmel_std_2",
+          "z": -2.27
+        },
+        {
+          "name": "tilt_mean",
+          "z": -2.15
+        },
+        {
+          "name": "logmel_mean_2",
+          "z": 2.13
+        },
+        {
+          "name": "logmel_std_36",
+          "z": -1.99
+        }
+      ],
+      "f0_mean": 144.8
+    },
+    "2035": {
+      "nearest_synth_voice": "af_sky",
+      "nearest_synth_cos": 0.2758,
+      "ecapa_z_norm": 15.64,
+      "descriptor_z_abs_mean": 1.42,
+      "descriptor_z_abs_max": 5.46,
+      "descriptor_z_range": [
+        -5.46,
+        4.76
+      ],
+      "top_ood_dims": [
+        {
+          "name": "logmel_std_0",
+          "z": -5.46
+        },
+        {
+          "name": "logmel_mean_2",
+          "z": 4.76
+        },
+        {
+          "name": "logmel_mean_1",
+          "z": 4.69
+        },
+        {
+          "name": "logmel_std_3",
+          "z": -4.56
+        },
+        {
+          "name": "logmel_mean_7",
+          "z": 4.54
+        },
+        {
+          "name": "logmel_mean_4",
+          "z": 4.14
+        },
+        {
+          "name": "rms",
+          "z": 4.03
+        },
+        {
+          "name": "logmel_mean_6",
+          "z": 3.91
+        }
+      ],
+      "f0_mean": 229.9
+    },
+    "5895": {
+      "nearest_synth_voice": "af_nova",
+      "nearest_synth_cos": 0.2902,
+      "ecapa_z_norm": 16.08,
+      "descriptor_z_abs_mean": 1.66,
+      "descriptor_z_abs_max": 5.06,
+      "descriptor_z_range": [
+        -3.07,
+        5.06
+      ],
+      "top_ood_dims": [
+        {
+          "name": "rms",
+          "z": 5.06
+        },
+        {
+          "name": "f0_std",
+          "z": 4.11
+        },
+        {
+          "name": "logmel_mean_2",
+          "z": 3.97
+        },
+        {
+          "name": "logmel_mean_11",
+          "z": 3.86
+        },
+        {
+          "name": "logmel_mean_3",
+          "z": 3.61
+        },
+        {
+          "name": "logmel_mean_10",
+          "z": 3.58
+        },
+        {
+          "name": "logmel_mean_7",
+          "z": 3.55
+        },
+        {
+          "name": "logmel_mean_6",
+          "z": 3.52
+        }
+      ],
+      "f0_mean": 243.8
+    },
+    "1988": {
+      "nearest_synth_voice": "af_alloy",
+      "nearest_synth_cos": 0.284,
+      "ecapa_z_norm": 16.52,
+      "descriptor_z_abs_mean": 1.57,
+      "descriptor_z_abs_max": 5.58,
+      "descriptor_z_range": [
+        -5.58,
+        3.73
+      ],
+      "top_ood_dims": [
+        {
+          "name": "tilt_mean",
+          "z": -5.58
+        },
+        {
+          "name": "rms",
+          "z": 3.73
+        },
+        {
+          "name": "logmel_mean_5",
+          "z": 3.39
+        },
+        {
+          "name": "logmel_mean_7",
+          "z": 3.37
+        },
+        {
+          "name": "logmel_mean_11",
+          "z": 3.34
+        },
+        {
+          "name": "logmel_mean_6",
+          "z": 3.29
+        },
+        {
+          "name": "logmel_mean_1",
+          "z": 3.29
+        },
+        {
+          "name": "centroid_std",
+          "z": -3.24
+        }
+      ],
+      "f0_mean": 171.5
+    },
+    "siva": {
+      "nearest_synth_voice": "af_sky",
+      "nearest_synth_cos": 0.1086,
+      "ecapa_z_norm": 17.1,
+      "descriptor_z_abs_mean": 3.61,
+      "descriptor_z_abs_max": 8.55,
+      "descriptor_z_range": [
+        -8.55,
+        7.08
+      ],
+      "top_ood_dims": [
+        {
+          "name": "logmel_std_1",
+          "z": -8.55
+        },
+        {
+          "name": "logmel_std_11",
+          "z": -8.38
+        },
+        {
+          "name": "logmel_std_13",
+          "z": -8.27
+        },
+        {
+          "name": "logmel_std_12",
+          "z": -8.02
+        },
+        {
+          "name": "logmel_std_2",
+          "z": -7.82
+        },
+        {
+          "name": "logmel_std_10",
+          "z": -7.74
+        },
+        {
+          "name": "logmel_std_3",
+          "z": -7.69
+        },
+        {
+          "name": "logmel_std_14",
+          "z": -7.44
+        }
+      ],
+      "f0_mean": 132.6
+    }
+  }
+}

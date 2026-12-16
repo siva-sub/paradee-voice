@@ -1,0 +1,39 @@
+{
+  "protocol": "real speaker reference -> teacher ECAPA+98 descriptors (290-d) -> Phase-2 continuous PyTorch model; 20 heldout sentences; single ref",
+  "speakers": [
+    "3752",
+    "2803",
+    "2086",
+    "2035",
+    "5895",
+    "1988"
+  ],
+  "ecapa": {
+    "gen_same_per_clip": 0.1844,
+    "gen_diff_per_clip": 0.1399,
+    "per_speaker": {
+      "3752": 0.0413,
+      "2803": 0.1027,
+      "2086": 0.2797,
+      "2035": 0.1971,
+      "5895": 0.1453,
+      "1988": 0.3405
+    },
+    "auc": 0.6155,
+    "eer": 0.4217
+  },
+  "wavlm": {
+    "gen_same_per_clip": 0.7765,
+    "gen_diff_per_clip": 0.6754,
+    "per_speaker": {
+      "3752": 0.7643,
+      "2803": 0.8156,
+      "2086": 0.9255,
+      "2035": 0.5644,
+      "5895": 0.6821,
+      "1988": 0.9069
+    },
+    "auc": 0.6505,
+    "eer": 0.4217
+  }
+}

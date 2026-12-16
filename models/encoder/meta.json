@@ -1,0 +1,8 @@
+{
+  "ckpt": "/data/runs/encoder/encoder.pt",
+  "fp32_bytes": 2314854,
+  "int8_bytes": 591197,
+  "input": "log-mel [1,80,T] (16 kHz, n_fft 400, hop 160, n_mels 80, log, per-utterance mean/var norm)",
+  "output": "L2-normalised [1,192] embedding",
+  "step": 3000
+}

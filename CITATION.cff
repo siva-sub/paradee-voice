@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Paradee Voice: WIP research preview of reference-conditioned 8M-parameter TTS"
+message: "Research preview; non-commercial; work in progress."
+type: software
+version: 0.1.0-wip
+date-released: 2026-12-16
+license: Apache-2.0
+repository-code: "https://github.com/siva-sub/paradee-voice"
+url: "https://huggingface.co/sivasub987/paradee-voice"
+authors:
+  - family-names: Ramanathan
+    given-names: Sivasubramanian
+    alias: siva-sub
+references:
+  - type: software
+    title: "Paradee: Distilling Kokoro-82M into an 8M-Parameter Single-Voice Text-to-Speech Model"
+    authors:
+      - family-names: Mahendrakar
+        given-names: Sahil
+    license: Apache-2.0
+    url: "https://github.com/sahilmahendrakar/paradee"
+  - type: software
+    title: "Kokoro-82M"
+    authors:
+      - name: hexgrad
+    license: Apache-2.0
+    url: "https://huggingface.co/hexgrad/Kokoro-82M"

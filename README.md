@@ -1,0 +1,242 @@
+# Paradee Voice — work-in-progress research preview
+
+> **Status: WIP / research preview (non-commercial).** This is not a product and
+> **not a real-speaker zero-shot voice cloner**. The current best model partially
+> transfers synthetic Kokoro voice identity; it does **not** clone real human
+> speakers or the private test voice used during development. Details and
+> negative results are below and in [`docs/`](docs/).
+
+Paradee Voice explores how far an **8M-parameter, fully-offline** extension of
+[Paradee-8M](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3) can go
+toward reference-conditioned voice cloning, natural-language voice design,
+voice direction, emotion and paralinguistic events. This repository is the
+Phase-1→4 research preview: a reproduced baseline, a working continuous
+conditioning prototype, an ONNX runtime, honest evaluations on synthetic and
+real speakers, and a documented list of what failed.
+
+- 🤗 Model checkpoint: **https://huggingface.co/sivasub987/paradee-voice**
+- 💻 Code & docs: **https://github.com/siva-sub/paradee-voice**
+- 🎧 Working samples: [`samples/`](samples/) (synthetic voices only; see below)
+- 📊 Evidence: [`results/evidence/`](results/evidence/) and [`docs/`](docs/)
+- 📄 Model card: [`MODEL_CARD.md`](MODEL_CARD.md)
+
+## What actually works
+
+1. **Upstream Paradee-8M v1.3 baseline reproduced** on 800 held-out clips
+   (4 English voices): UTMOS22-strong **4.254**, UTMOSv2 **3.353**,
+   faster-whisper large-v3 WER **2.66%** / CER 0.93%; int8 ONNX **8.463 MB**,
+   ~20× real time on one CPU thread (quiet host: RTF 0.050). Upstream card
+   quality matches; the upstream 3.9 dB HNR claim was **not** reproduced
+   (student 2.71 dB vs teacher 3.06 dB).
+2. **Offline continuous conditioning prototype (Phase-2 best checkpoint).**
+   A 578k compact log-mel speaker encoder + 98 explicit acoustic descriptors
+   condition the frozen-format text/decoder core through small adapters, with
+   ECAPA speaker-consistency training. On **synthetic Kokoro speakers** unseen
+   by the base model (corrected speaker-disjoint test split):
+   - ECAPA target-vs-reference **.495 per clip** (.483→.540 with speaker loss;
+     cross-voice floor .200; teacher anchor .918); dev .252;
+   - UTMOS22 **4.392**, UTMOSv2 **3.451**, large-v3 WER **1.04%** (20 sentences
+     per voice, not the baseline 200-sentence protocol);
+   - independent WavLM anchor improved .833 → .842; AUC/EER .795/25.8%;
+   - ONNX int8: synthesis **8.80 MB** + encoder **0.59 MB** = **9.39 MB**;
+     synthesis 26.5× RT on one thread in a quiet Modal container; encoder ONNX
+     cosine 1.0000 to PyTorch; compact ONNX test path ECAPA .446 per clip.
+   - Deterministic `[speed=...]` / `[pause=...]` tags work; unsupported tags are
+     rejected, never read aloud.
+3. **A working `[speed]`/`[pause]`-capable offline clone API** (`ParadeeVoice`)
+   and ONNX runtime are in this repo; see [Quickstart](#quickstart).
+
+## What does **not** work (honest limits)
+
+- **Real human speakers are not cloned.** On 6 unseen LibriTTS-R speakers the
+  base ONNX prototype scored ECAPA **.201 per clip** vs real anchor .676 and
+  cross-voice floor .141 (normalized identity **.076**); the Phase-2 bundle did
+  not improve it (.199 / .073). It is intelligible and natural (WER 0.95%,
+  UTMOS22 4.365) — which is exactly why ASR/UTMOS are not cloning gates.
+- **The private test voice was not cloned.** A consented own-voice recording
+  (kept private, not in this repo) scored ECAPA −.034…+.014 vs anchor .612.
+- **Naive real-audio fine-tuning failed.** A 15-speaker / 240-utterance
+  (~20 min) real corpus with approximate Whisper+G2P alignment was built; every
+  real-decoder variant destroyed intelligibility (WER 46–153%, UTMOS22 1.2–1.6)
+  even when ECAPA identity rose. Real-trained checkpoints are not published.
+- **Voice design** is a feature-level prototype only (template captions, 20
+  training speakers; seen-template attribute composite .65, held-out phrasing
+  .32; audio eval cut at timebox). No free-form design claim.
+- **Direction, emotion and paralinguistic events are not trained.** The parser
+  and API reject unsupported controls explicitly.
+- **No human listening/MOS study** has been done. No Tamil/Hokkien port yet.
+- **Licensing:** weights are a **research-only, non-commercial preview**
+  (CC-BY-NC-4.0), not the commercial-clean track. See [Licensing](#licensing).
+
+## Working samples (synthetic voices only)
+
+These are the samples that demonstrate working behaviour. All speech is
+**synthetic Kokoro voice identity**, not human voices, and the user's own voice
+is **not** included.
+
+- **Upstream baseline** — fixed `af_heart` voice:
+  [`samples/phase1/baseline_af_heart_held000.wav`](samples/phase1/baseline_af_heart_held000.wav)
+- **Phase-2 continuous clone of synthetic test voices** (single 3–10 s
+  reference; target sentence `held_000`, disjoint from the reference):
+  - `af_bella`: [reference](samples/phase2/ref_af_bella.wav) → [clone](samples/phase2/spk_onnx_clone_af_bella_held000.wav) (ECAPA .478)
+  - `am_fenrir`: [reference](samples/phase2/ref_am_fenrir.wav) → [clone](samples/phase2/spk_onnx_clone_am_fenrir_held000.wav) (ECAPA .687)
+  - `bf_emma`: [reference](samples/phase2/ref_bf_emma.wav) → [clone](samples/phase2/spk_onnx_clone_bf_emma_held000.wav) (ECAPA .257)
+  - `bm_george`: [reference](samples/phase2/ref_bm_george.wav) → [clone](samples/phase2/spk_onnx_clone_bm_george_held000.wav) (ECAPA .363)
+  - teacher anchor: ~.916; cross-voice floor .211; these are **partial**
+    timbre transfer, not successful cloning.
+- **Published-package smoke test**:
+  [`samples/phase2/demo_af_bella_hello.wav`](samples/phase2/demo_af_bella_hello.wav)
+  (generated by `run_demo.py` from `ref_af_bella.wav`).
+- **Phase-1 vs Phase-2 progress** and **speed/pause controls**:
+  `samples/phase1/`, and `samples/phase2/README.md`; `runtime_clone_af_bella_hello.wav`,
+  `runtime_clone_af_bella_speed_pause.wav`.
+
+See [`samples/SAMPLES.md`](samples/SAMPLES.md) for a table and what each clip
+demonstrates.
+
+## Quickstart
+
+### From this GitHub repo (CPU, offline after setup)
+
+```bash
+git clone https://github.com/siva-sub/paradee-voice
+cd paradee-voice
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+python run_demo.py \
+  --reference samples/phase2/ref_af_bella.wav \
+  --text "Hello. This is a research preview of Paradee Voice." \
+  --out demo.wav
+```
+
+`run_demo.py` uses the compact ONNX encoder + synthesis graph in `models/`
+and the G2P from the upstream `paradee` package. No network is needed at
+inference after the environment is installed.
+
+```python
+from paradee_voice import ParadeeVoice
+m = ParadeeVoice(backend="continuous", model_dir="models/continuous_spk",
+                 assets_dir="assets/paradee_v13")
+voice = m.clone_voice("samples/phase2/ref_af_bella.wav", name="synthetic_demo")
+audio = m.speak("Hello, how are you today?", voice=voice)
+# deterministic tags: "[speed=slow] Take your time. [pause=500ms] Done."
+```
+
+### From the Hugging Face model repo
+
+```bash
+hf download sivasub987/paradee-voice --local-dir paradee-voice-model
+cd paradee-voice-model
+pip install -r requirements.txt
+python run_demo.py --reference samples/phase2/ref_af_bella.wav \
+  --text "Hello from the research preview." --out demo.wav
+```
+
+The HF repo mirrors the model files (`continuous_spk/`, `encoder/`,
+`continuous_pilot/` int8), config, source and samples. Weights are
+CC-BY-NC-4.0; code is Apache-2.0 (see [Licensing](#licensing)).
+
+Reference requirements: a 3–10 s clean 24 kHz/mono WAV (the runtime resamples
+other rates); English only; no real-person cloning consent is granted by this
+preview. Do not upload other people's voices.
+
+## Model files
+
+| Path | Description |
+|---|---|
+| `models/continuous_spk/synthesis_int8.onnx` | **Best Phase-2** synthesizer, 8,797,801 B (inputs `input_ids`, `speed`, `features[290]` → waveform) |
+| `models/continuous_spk/synthesis.onnx` | fp32 synthesizer (35,990,747 B; HF only) |
+| `models/encoder/encoder_int8.onnx` | Compact log-mel encoder, 591,197 B (0.59 MB) |
+| `models/encoder/encoder.onnx` | fp32 encoder, 2,314,854 B (HF only) |
+| `models/continuous_pilot/synthesis_int8.onnx` | Phase-1 comparison checkpoint (HF) |
+| `assets/paradee_v13/config.json` | vocab/config needed by the runtime |
+| `samples/` | synthetic reference + generated clips |
+| `src/paradee_voice/` | API, ONNX runtime, tag parser, voice files, training/eval helpers |
+| `scripts/` | data prep, training, oracle, mapping, export, evaluation scripts |
+| `docs/` | full research report, architecture, roadmap, experiments, licensing, limitations |
+| `results/evidence/` | selected measured reports |
+
+Weights are **not** a clean commercial release. `models/continuous_spk` is
+derived from Paradee-8M v1.3 (Apache-2.0) and Kokoro-82M synthetic teacher
+outputs (Apache-2.0), with ECAPA/VoxCeleb-based speaker-consistency training and
+a compact encoder distilled from ECAPA; the ECAPA/VoxCeleb encoder is
+evaluation/training-only and **not shipped**, but the compact encoder and weights
+are treated as research-only. See [Licensing](#licensing).
+
+## Evaluation summary
+
+Full reports: [`docs/BENCHMARKS.md`](docs/BENCHMARKS.md),
+[`docs/BASELINE_EVALUATION.md`](docs/BASELINE_EVALUATION.md),
+[`docs/REAL_SPEAKER_PROBE.md`](docs/REAL_SPEAKER_PROBE.md),
+[`docs/PHASE2_EXPERIMENTS.md`](docs/PHASE2_EXPERIMENTS.md),
+[`docs/PHASE3_EXPERIMENTS.md`](docs/PHASE3_EXPERIMENTS.md),
+[`docs/PHASE4_EXPERIMENTS.md`](docs/PHASE4_EXPERIMENTS.md).
+
+| Model | Synthetic test ECAPA (per clip) | Real 6-speaker ECAPA | Real normalized | WER | UTMOS22 |
+|---|---:|---:|---:|---:|---:|
+| Teacher (Kokoro-82M) | .916 | — | — | 2.62% (40 refs) | 4.445 |
+| Upstream Paradee-1.3 baseline (fixed voices) | — | — | — | 2.66% (200/voice) | 4.254 |
+| Phase-1 continuous | .443 | .201 | .076 | 0.95% real / 1.07% synthetic | 4.365 |
+| **Phase-2 + speaker loss** | **.495** | **.199** | **.073** | **1.04%** synthetic | **4.392** |
+| Phase-4 real-audio fine-tune | — | .178* | — | **132.6%** | **1.27** |
+
+\* ECAPA rose while intelligibility collapsed — identity metrics alone are
+misleading; WER/UTMOS/listening gates are mandatory. Real speakers were not
+cloned by any version.
+
+## Documentation map
+
+- [`docs/RESEARCH.md`](docs/RESEARCH.md) — literature/source-code synthesis, architectures, teachers, data, licensing, risks
+- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — exact Paradee shapes/conditioning map, proposed architecture, revisions
+- [`docs/EXPERIMENTAL_ROADMAP.md`](docs/EXPERIMENTAL_ROADMAP.md), [`TRAINING_STRATEGY.md`](docs/TRAINING_STRATEGY.md)
+- [`docs/EXPERIMENT_LOG.md`](docs/EXPERIMENT_LOG.md), [`ABLATION_RESULTS.md`](docs/ABLATION_RESULTS.md), [`BENCHMARKS.md`](docs/BENCHMARKS.md)
+- [`docs/BASELINE_EVALUATION.md`](docs/BASELINE_EVALUATION.md), [`REAL_SPEAKER_PROBE.md`](docs/REAL_SPEAKER_PROBE.md), [`PRIVATE_VOICE_TEST.md`](docs/PRIVATE_VOICE_TEST.md)
+- [`docs/PHASE2_EXPERIMENTS.md`](docs/PHASE2_EXPERIMENTS.md), [`PHASE3_EXPERIMENTS.md`](docs/PHASE3_EXPERIMENTS.md), [`PHASE4_EXPERIMENTS.md`](docs/PHASE4_EXPERIMENTS.md)
+- [`docs/VOICE_DESIGN_PROTOTYPE.md`](docs/VOICE_DESIGN_PROTOTYPE.md), [`MULTILINGUAL_PORTING.md`](docs/MULTILINGUAL_PORTING.md)
+- [`docs/LICENSING.md`](docs/LICENSING.md), [`KNOWN_LIMITATIONS.md`](docs/KNOWN_LIMITATIONS.md), [`DELIVERABLES.md`](docs/DELIVERABLES.md)
+
+## Status / roadmap (WIP)
+
+Done: baseline reproduced; style-space and oracle analysis; corrected
+speaker-disjoint synthetic pilot; ONNX export + runtime; real-speaker probe;
+multi-vector, speaker-loss, F0-loss ablations; feature-level voice-design
+prototype; real-domain diagnostics; a first real-audio training pipeline.
+
+Next gates:
+1. Real-speaker training with **hours of speech and hundreds of speakers**,
+   phoneme-level forced alignment (MFA/CTC), better F0/energy targets, and
+   WER/UTMOS/listening gates.
+2. Joint/consistent text+decoder training and/or a permitted real-cloning
+   teacher or larger decoder; the native 32+16-d style space is also a ceiling
+   (oracle real .47 vs anchor .68).
+3. E5 design audio evaluation, direction/emotion/events, Tamil/Hokkien port.
+
+## Licensing
+
+- **Code** in this repository: Apache-2.0 (see [`LICENSE`](LICENSE)).
+- **Model weights and synthetic audio** (`models/`, `samples/`): **CC-BY-NC-4.0**,
+  research preview only, non-commercial (see [`LICENSE_WEIGHTS.md`](LICENSE_WEIGHTS.md)).
+  This is the research-only track because of ECAPA/VoxCeleb-derived training and
+  synthetic teacher provenance; it is **not** the commercial-clean track.
+- **Not included / not redistributed:** the user's private voice recording or
+  clones; LibriTTS-R audio or real-speaker clones; the ECAPA/WavLM/Whisper/
+  UTMOS evaluation models; any non-commercial teacher weights/outputs; upstream
+  Kokoro voicepacks. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and
+  [`docs/LICENSING.md`](docs/LICENSING.md).
+- Do not use this preview to clone a person without their explicit consent; do
+  not present synthetic Kokoro voices as real people or as Kokoro/hexgrad
+  endorsement. Commercial use requires the clean-track rebuild described in
+  `docs/LICENSING.md` and counsel review.
+
+## Citation / attribution
+
+- Paradee: Sahil Mahendrakar, *Paradee: Distilling Kokoro-82M into an
+  8M-Parameter Single-Voice Text-to-Speech Model* (2026), Apache-2.0,
+  https://github.com/sahilmahendrakar/paradee.
+- Kokoro-82M: hexgrad, Apache-2.0, https://huggingface.co/hexgrad/Kokoro-82M.
+- Evidence & evaluation: SpeechBrain ECAPA, WavLM, Whisper, UTMOS22/UTMOSv2,
+  faster-whisper, misaki/spaCy/num2words, ONNX Runtime, NumPy, librosa,
+  soundfile — see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
+*Built as a research preview, 2026-12-16. Work in progress; negative results
+are part of the result.*

@@ -1,0 +1,75 @@
+{
+  "per_voice": [
+    {
+      "voice": "af_bella",
+      "n": 20,
+      "gen_ref_centroid": 0.5279,
+      "teacher_ref_centroid": 0.9799,
+      "gen_ref_per_clip": 0.4779,
+      "teacher_ref_per_clip": 0.9176,
+      "gen_vs_other_refs": 0.2651,
+      "gen_teacher_target": 0.5139,
+      "f0_gen": 198.8,
+      "f0_teacher": 204.3,
+      "hnr_gen": 2.78,
+      "hnr_teacher": 2.99,
+      "duration_ratio": 0.945
+    },
+    {
+      "voice": "am_fenrir",
+      "n": 20,
+      "gen_ref_centroid": 0.7388,
+      "teacher_ref_centroid": 0.9872,
+      "gen_ref_per_clip": 0.6866,
+      "teacher_ref_per_clip": 0.9155,
+      "gen_vs_other_refs": 0.1774,
+      "gen_teacher_target": 0.7511,
+      "f0_gen": 134.9,
+      "f0_teacher": 141.7,
+      "hnr_gen": 1.58,
+      "hnr_teacher": 2.59,
+      "duration_ratio": 0.984
+    },
+    {
+      "voice": "bf_emma",
+      "n": 20,
+      "gen_ref_centroid": 0.2745,
+      "teacher_ref_centroid": 0.9797,
+      "gen_ref_per_clip": 0.2568,
+      "teacher_ref_per_clip": 0.9103,
+      "gen_vs_other_refs": 0.2156,
+      "gen_teacher_target": 0.2465,
+      "f0_gen": 201.4,
+      "f0_teacher": 182.7,
+      "hnr_gen": 3.2,
+      "hnr_teacher": 4.47,
+      "duration_ratio": 1.036
+    },
+    {
+      "voice": "bm_george",
+      "n": 20,
+      "gen_ref_centroid": 0.391,
+      "teacher_ref_centroid": 0.9855,
+      "gen_ref_per_clip": 0.3627,
+      "teacher_ref_per_clip": 0.9192,
+      "gen_vs_other_refs": 0.1853,
+      "gen_teacher_target": 0.3987,
+      "f0_gen": 154.3,
+      "f0_teacher": 140.6,
+      "hnr_gen": 1.62,
+      "hnr_teacher": 2.18,
+      "duration_ratio": 0.819
+    }
+  ],
+  "summary": {
+    "gen_ref_centroid": 0.4831,
+    "teacher_ref_centroid": 0.9831,
+    "gen_ref_per_clip": 0.446,
+    "teacher_ref_per_clip": 0.9156,
+    "gen_vs_other_refs": 0.2109,
+    "gen_teacher_target": 0.4776,
+    "hnr_gen": 2.295,
+    "hnr_teacher": 3.0575,
+    "duration_ratio": 0.946
+  }
+}

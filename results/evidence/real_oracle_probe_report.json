@@ -1,0 +1,660 @@
+{
+  "3752": {
+    "nearest": "af_heart",
+    "f0_ref": 111.2,
+    "f0_std_ref": 27.9,
+    "inits": {
+      "nearest": {
+        "best": {
+          "same": 0.2629142217338085,
+          "step": 180
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.8441,
+            "ecapa": 0.1994
+          },
+          {
+            "step": 60,
+            "loss": 0.823,
+            "ecapa": 0.2236
+          },
+          {
+            "step": 90,
+            "loss": 0.8245,
+            "ecapa": 0.2463
+          },
+          {
+            "step": 120,
+            "loss": 0.7511,
+            "ecapa": 0.2568
+          },
+          {
+            "step": 150,
+            "loss": 0.767,
+            "ecapa": 0.2449
+          },
+          {
+            "step": 180,
+            "loss": 0.7681,
+            "ecapa": 0.2629
+          },
+          {
+            "step": 200,
+            "loss": 0.7479,
+            "ecapa": 0.2532
+          }
+        ]
+      },
+      "mean": {
+        "best": {
+          "same": 0.45241615921258926,
+          "step": 200
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.8361,
+            "ecapa": 0.2282
+          },
+          {
+            "step": 60,
+            "loss": 0.6696,
+            "ecapa": 0.2995
+          },
+          {
+            "step": 90,
+            "loss": 0.6539,
+            "ecapa": 0.3619
+          },
+          {
+            "step": 120,
+            "loss": 0.6337,
+            "ecapa": 0.3699
+          },
+          {
+            "step": 150,
+            "loss": 0.6081,
+            "ecapa": 0.4006
+          },
+          {
+            "step": 180,
+            "loss": 0.5837,
+            "ecapa": 0.4291
+          },
+          {
+            "step": 200,
+            "loss": 0.567,
+            "ecapa": 0.4524
+          }
+        ]
+      }
+    },
+    "retrieval_nearest": 0.1214
+  },
+  "2803": {
+    "nearest": "af_nova",
+    "f0_ref": 101.8,
+    "f0_std_ref": 11.5,
+    "inits": {
+      "nearest": {
+        "best": {
+          "same": 0.3093804121017456,
+          "step": 180
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.9077,
+            "ecapa": 0.241
+          },
+          {
+            "step": 60,
+            "loss": 0.8068,
+            "ecapa": 0.2548
+          },
+          {
+            "step": 90,
+            "loss": 0.8007,
+            "ecapa": 0.2534
+          },
+          {
+            "step": 120,
+            "loss": 0.7612,
+            "ecapa": 0.2819
+          },
+          {
+            "step": 150,
+            "loss": 0.7584,
+            "ecapa": 0.2925
+          },
+          {
+            "step": 180,
+            "loss": 0.7663,
+            "ecapa": 0.3094
+          },
+          {
+            "step": 200,
+            "loss": 0.7908,
+            "ecapa": 0.3092
+          }
+        ]
+      },
+      "mean": {
+        "best": {
+          "same": 0.3095451816916466,
+          "step": 180
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.8926,
+            "ecapa": 0.2543
+          },
+          {
+            "step": 60,
+            "loss": 0.8614,
+            "ecapa": 0.2841
+          },
+          {
+            "step": 90,
+            "loss": 0.8794,
+            "ecapa": 0.3003
+          },
+          {
+            "step": 120,
+            "loss": 0.7802,
+            "ecapa": 0.3072
+          },
+          {
+            "step": 150,
+            "loss": 0.8016,
+            "ecapa": 0.2971
+          },
+          {
+            "step": 180,
+            "loss": 0.8018,
+            "ecapa": 0.3095
+          },
+          {
+            "step": 200,
+            "loss": 0.8113,
+            "ecapa": 0.3077
+          }
+        ]
+      }
+    },
+    "retrieval_nearest": 0.1499
+  },
+  "2086": {
+    "nearest": "am_puck",
+    "f0_ref": 144.8,
+    "f0_std_ref": 25.3,
+    "inits": {
+      "nearest": {
+        "best": {
+          "same": 0.4680638089776039,
+          "step": 200
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.7134,
+            "ecapa": 0.4386
+          },
+          {
+            "step": 60,
+            "loss": 0.6289,
+            "ecapa": 0.3987
+          },
+          {
+            "step": 90,
+            "loss": 0.5834,
+            "ecapa": 0.4163
+          },
+          {
+            "step": 120,
+            "loss": 0.5695,
+            "ecapa": 0.4373
+          },
+          {
+            "step": 150,
+            "loss": 0.5433,
+            "ecapa": 0.4577
+          },
+          {
+            "step": 180,
+            "loss": 0.5481,
+            "ecapa": 0.4574
+          },
+          {
+            "step": 200,
+            "loss": 0.4964,
+            "ecapa": 0.4681
+          }
+        ]
+      },
+      "mean": {
+        "best": {
+          "same": 0.4957926273345947,
+          "step": 200
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.6028,
+            "ecapa": 0.471
+          },
+          {
+            "step": 60,
+            "loss": 0.5472,
+            "ecapa": 0.4665
+          },
+          {
+            "step": 90,
+            "loss": 0.5107,
+            "ecapa": 0.4956
+          },
+          {
+            "step": 120,
+            "loss": 0.5126,
+            "ecapa": 0.4952
+          },
+          {
+            "step": 150,
+            "loss": 0.5223,
+            "ecapa": 0.485
+          },
+          {
+            "step": 180,
+            "loss": 0.5014,
+            "ecapa": 0.491
+          },
+          {
+            "step": 200,
+            "loss": 0.4946,
+            "ecapa": 0.4958
+          }
+        ]
+      }
+    },
+    "retrieval_nearest": 0.3162
+  },
+  "2035": {
+    "nearest": "af_sky",
+    "f0_ref": 229.9,
+    "f0_std_ref": 19.6,
+    "inits": {
+      "nearest": {
+        "best": {
+          "same": 0.5972497165203094,
+          "step": 200
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.8326,
+            "ecapa": 0.5092
+          },
+          {
+            "step": 60,
+            "loss": 0.6345,
+            "ecapa": 0.5338
+          },
+          {
+            "step": 90,
+            "loss": 0.5769,
+            "ecapa": 0.5516
+          },
+          {
+            "step": 120,
+            "loss": 0.532,
+            "ecapa": 0.5614
+          },
+          {
+            "step": 150,
+            "loss": 0.4514,
+            "ecapa": 0.5932
+          },
+          {
+            "step": 180,
+            "loss": 0.4256,
+            "ecapa": 0.5966
+          },
+          {
+            "step": 200,
+            "loss": 0.4167,
+            "ecapa": 0.5972
+          }
+        ]
+      },
+      "mean": {
+        "best": {
+          "same": 0.6173477917909622,
+          "step": 200
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.8783,
+            "ecapa": 0.48
+          },
+          {
+            "step": 60,
+            "loss": 0.559,
+            "ecapa": 0.545
+          },
+          {
+            "step": 90,
+            "loss": 0.4527,
+            "ecapa": 0.553
+          },
+          {
+            "step": 120,
+            "loss": 0.4176,
+            "ecapa": 0.5929
+          },
+          {
+            "step": 150,
+            "loss": 0.4721,
+            "ecapa": 0.5798
+          },
+          {
+            "step": 180,
+            "loss": 0.411,
+            "ecapa": 0.5878
+          },
+          {
+            "step": 200,
+            "loss": 0.3998,
+            "ecapa": 0.6173
+          }
+        ]
+      }
+    },
+    "retrieval_nearest": 0.2708
+  },
+  "5895": {
+    "nearest": "af_nova",
+    "f0_ref": 243.8,
+    "f0_std_ref": 84.1,
+    "inits": {
+      "nearest": {
+        "best": {
+          "same": 0.36033694446086884,
+          "step": 200
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.8696,
+            "ecapa": 0.257
+          },
+          {
+            "step": 60,
+            "loss": 0.7988,
+            "ecapa": 0.3024
+          },
+          {
+            "step": 90,
+            "loss": 0.8086,
+            "ecapa": 0.315
+          },
+          {
+            "step": 120,
+            "loss": 0.7259,
+            "ecapa": 0.3442
+          },
+          {
+            "step": 150,
+            "loss": 0.7221,
+            "ecapa": 0.3395
+          },
+          {
+            "step": 180,
+            "loss": 0.7483,
+            "ecapa": 0.3323
+          },
+          {
+            "step": 200,
+            "loss": 0.703,
+            "ecapa": 0.3603
+          }
+        ]
+      },
+      "mean": {
+        "best": {
+          "same": 0.40823234617710114,
+          "step": 150
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.9313,
+            "ecapa": 0.332
+          },
+          {
+            "step": 60,
+            "loss": 0.7332,
+            "ecapa": 0.3251
+          },
+          {
+            "step": 90,
+            "loss": 0.6782,
+            "ecapa": 0.3504
+          },
+          {
+            "step": 120,
+            "loss": 0.694,
+            "ecapa": 0.3848
+          },
+          {
+            "step": 150,
+            "loss": 0.6371,
+            "ecapa": 0.4082
+          },
+          {
+            "step": 180,
+            "loss": 0.6376,
+            "ecapa": 0.3953
+          },
+          {
+            "step": 200,
+            "loss": 0.6619,
+            "ecapa": 0.3863
+          }
+        ]
+      }
+    },
+    "retrieval_nearest": 0.3354
+  },
+  "1988": {
+    "nearest": "af_alloy",
+    "f0_ref": 171.5,
+    "f0_std_ref": 24.0,
+    "inits": {
+      "nearest": {
+        "best": {
+          "same": 0.5245182663202286,
+          "step": 200
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.7165,
+            "ecapa": 0.4668
+          },
+          {
+            "step": 60,
+            "loss": 0.567,
+            "ecapa": 0.5026
+          },
+          {
+            "step": 90,
+            "loss": 0.5293,
+            "ecapa": 0.4961
+          },
+          {
+            "step": 120,
+            "loss": 0.5852,
+            "ecapa": 0.4884
+          },
+          {
+            "step": 150,
+            "loss": 0.5237,
+            "ecapa": 0.4912
+          },
+          {
+            "step": 180,
+            "loss": 0.4866,
+            "ecapa": 0.5149
+          },
+          {
+            "step": 200,
+            "loss": 0.4744,
+            "ecapa": 0.5245
+          }
+        ]
+      },
+      "mean": {
+        "best": {
+          "same": 0.5292118489742279,
+          "step": 180
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.6309,
+            "ecapa": 0.4032
+          },
+          {
+            "step": 60,
+            "loss": 0.5956,
+            "ecapa": 0.4411
+          },
+          {
+            "step": 90,
+            "loss": 0.5435,
+            "ecapa": 0.464
+          },
+          {
+            "step": 120,
+            "loss": 0.5269,
+            "ecapa": 0.4786
+          },
+          {
+            "step": 150,
+            "loss": 0.4804,
+            "ecapa": 0.5194
+          },
+          {
+            "step": 180,
+            "loss": 0.5493,
+            "ecapa": 0.5292
+          },
+          {
+            "step": 200,
+            "loss": 0.6415,
+            "ecapa": 0.5002
+          }
+        ]
+      }
+    },
+    "retrieval_nearest": 0.3414
+  },
+  "siva": {
+    "nearest": "af_sky",
+    "f0_ref": 132.6,
+    "f0_std_ref": 26.1,
+    "inits": {
+      "nearest": {
+        "best": {
+          "same": 0.27014967054128647,
+          "step": 180
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.9892,
+            "ecapa": 0.1031
+          },
+          {
+            "step": 60,
+            "loss": 0.892,
+            "ecapa": 0.1761
+          },
+          {
+            "step": 90,
+            "loss": 0.7732,
+            "ecapa": 0.227
+          },
+          {
+            "step": 120,
+            "loss": 0.771,
+            "ecapa": 0.2365
+          },
+          {
+            "step": 150,
+            "loss": 0.7564,
+            "ecapa": 0.2575
+          },
+          {
+            "step": 180,
+            "loss": 0.7109,
+            "ecapa": 0.2701
+          },
+          {
+            "step": 200,
+            "loss": 0.7323,
+            "ecapa": 0.2656
+          }
+        ]
+      },
+      "mean": {
+        "best": {
+          "same": 0.24445033818483353,
+          "step": 200
+        },
+        "history": [
+          {
+            "step": 30,
+            "loss": 0.9315,
+            "ecapa": 0.0849
+          },
+          {
+            "step": 60,
+            "loss": 0.8454,
+            "ecapa": 0.1528
+          },
+          {
+            "step": 90,
+            "loss": 0.8219,
+            "ecapa": 0.179
+          },
+          {
+            "step": 120,
+            "loss": 0.7726,
+            "ecapa": 0.2189
+          },
+          {
+            "step": 150,
+            "loss": 0.747,
+            "ecapa": 0.2356
+          },
+          {
+            "step": 180,
+            "loss": 0.7687,
+            "ecapa": 0.2396
+          },
+          {
+            "step": 200,
+            "loss": 0.7585,
+            "ecapa": 0.2445
+          }
+        ]
+      }
+    },
+    "retrieval_nearest": 0.0565
+  }
+}

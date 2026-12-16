@@ -1,0 +1,60 @@
+# Third-party notices and provenance
+
+Paradee Voice is a research preview. It builds on, evaluates with, or derives
+from the following projects. Nothing here implies endorsement by the upstream
+authors.
+
+## Model / teacher / base
+
+- **Paradee-8M v1.3** — Sahil Mahendrakar, Apache-2.0, code and released weights,
+  https://github.com/sahilmahendrakar/paradee and
+  https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3. Our core is derived
+  from and initialised from this checkpoint; the upstream baseline int8 ONNX is
+  also evaluated in our reports (not shipped in `models/`).
+- **Kokoro-82M** — hexgrad, Apache-2.0, https://huggingface.co/hexgrad/Kokoro-82M.
+  The 28 English Kokoro voices were used as synthetic teachers; voice identities
+  are synthetic personas, and named-voice cloning is R&D only, not an
+  endorsement or a claim about real people.
+- **misaki** — hexgrad, Apache-2.0 (G2P, English); **spaCy** (MIT), **num2words**
+  (LGPL-2.1; used by the upstream `paradee` package; keep as a separate
+  dependency, do not statically bundle). Upstream `paradee` G2P fallback is
+  Apache-2.0.
+- **WikiText-103 / upstream heldout prompts** — CC BY-SA 3.0 / GFDL; research
+  prompts used in training/evaluation; **not redistributed** in this repo.
+- **Kokoro voicepacks** — Apache-2.0; not redistributed here; voice-likeness
+  review is required before any commercial or named-voice release.
+
+## Training / evaluation tools (not shipped as model weights)
+
+- **SpeechBrain ECAPA-TDNN** (`speechbrain/spkrec-ecapa-voxceleb`) — Apache-2.0
+  code; trained on VoxCeleb1+2 (research-only). Used for training-time speaker
+  consistency, the compact-encoder distillation target, and evaluation; not
+  shipped. Our compact encoder and speaker-loss weights are therefore treated
+  as research-only.
+- **WavLM X-Vector** — Microsoft; code MIT; weights CC BY-SA 3.0; VoxCeleb
+  fine-tune; evaluation-only, not shipped.
+- **Whisper large-v3 / faster-whisper** — MIT; used for WER/CER and approximate
+  word alignment in the Phase-4 experiments; not shipped.
+- **UTMOS22-strong (SpeechMOS v1.2.0)** and **UTMOSv2** — MIT; evaluation-only.
+- **LibriTTS-R dev.clean** — CC BY 4.0, Koizumi et al. (2023), derived from
+  LibriTTS/LibriSpeech/LibriVox. Used in the real-speaker probe and Phase-4
+  experiments; **raw audio and real-speaker clones are not redistributed**.
+  Readers did not explicitly consent to voice cloning; those outputs are
+  research-only and must not be attributed to the readers.
+- **Demo/reference voices:** only synthetic Kokoro voices are bundled in
+  `samples/`. The private own-voice test used an explicitly provided recording
+  that is kept private and is not included.
+- **ONNX Runtime** (MIT), **NumPy** (BSD-3), **librosa** (ISC), **soundfile**
+  (BSD-3, libsndfile LGPL-2.1), **PyTorch** (BSD-3), **torchaudio** (BSD-2),
+  **huggingface_hub** (Apache-2.0), **pytest** (MIT), **Modal** (commercial
+  compute service used for training/evaluation, not a runtime dependency).
+- **Upstream training dependencies** of Paradee/Kokoro (e.g. `openai-whisper`,
+  `jiwer`, `datasets`, `phonemizer`/eSpeak optional GPL-3.0) are not bundled in
+  the runtime; the runtime uses only the dependencies in `requirements.txt`.
+
+## Licence summary
+
+- Code in this repository: Apache-2.0 (`LICENSE`).
+- Model weights and synthetic audio: CC-BY-NC-4.0 (`LICENSE_WEIGHTS.md`).
+- This is a research preview; commercial use is not granted. See
+  `docs/LICENSING.md` for the full two-track licensing analysis.

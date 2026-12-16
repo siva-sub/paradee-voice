@@ -1,0 +1,10 @@
+# Python >= 3.10. CPU inference only; no GPU required.
+numpy>=1.26
+onnxruntime>=1.18
+soundfile>=0.12
+librosa>=0.10
+misaki[en]>=0.9.4
+spacy>=3.7
+num2words
+# Upstream G2P fallback/lexicon; Apache-2.0.
+paradee @ git+https://github.com/sahilmahendrakar/paradee
