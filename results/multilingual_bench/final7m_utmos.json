@@ -1,0 +1,502 @@
+{
+ "cmn_hans_cn_1698.wav": {
+  "utmos22": 1.397,
+  "utmosv2": 2.193,
+  "hnr_2_4k": NaN
+ },
+ "cmn_hans_cn_1734.wav": {
+  "utmos22": 1.542,
+  "utmosv2": 2.787,
+  "hnr_2_4k": 0.63
+ },
+ "cmn_hans_cn_1772.wav": {
+  "utmos22": 1.444,
+  "utmosv2": 2.715,
+  "hnr_2_4k": 0.16
+ },
+ "cmn_hans_cn_1805.wav": {
+  "utmos22": 1.38,
+  "utmosv2": 2.617,
+  "hnr_2_4k": 0.71
+ },
+ "cmn_hans_cn_1830.wav": {
+  "utmos22": 1.444,
+  "utmosv2": 2.656,
+  "hnr_2_4k": -0.21
+ },
+ "cmn_hans_cn_1837.wav": {
+  "utmos22": 1.479,
+  "utmosv2": 2.721,
+  "hnr_2_4k": 0.29
+ },
+ "cmn_hans_cn_1871.wav": {
+  "utmos22": 1.824,
+  "utmosv2": 1.384,
+  "hnr_2_4k": NaN
+ },
+ "cmn_hans_cn_1883.wav": {
+  "utmos22": 1.467,
+  "utmosv2": 2.6,
+  "hnr_2_4k": 0.55
+ },
+ "cmn_hans_cn_1884.wav": {
+  "utmos22": 1.446,
+  "utmosv2": 2.699,
+  "hnr_2_4k": 0.1
+ },
+ "cmn_hans_cn_1890.wav": {
+  "utmos22": 1.477,
+  "utmosv2": 2.611,
+  "hnr_2_4k": -0.04
+ },
+ "cmn_hans_cn_1903.wav": {
+  "utmos22": 1.467,
+  "utmosv2": 2.646,
+  "hnr_2_4k": 1.11
+ },
+ "cmn_hans_cn_1905.wav": {
+  "utmos22": 1.8,
+  "utmosv2": 2.484,
+  "hnr_2_4k": 0.36
+ },
+ "cmn_hans_cn_1906.wav": {
+  "utmos22": 1.945,
+  "utmosv2": 2.307,
+  "hnr_2_4k": NaN
+ },
+ "cmn_hans_cn_1910.wav": {
+  "utmos22": 1.98,
+  "utmosv2": 2.807,
+  "hnr_2_4k": NaN
+ },
+ "cmn_hans_cn_1953.wav": {
+  "utmos22": 1.486,
+  "utmosv2": 2.521,
+  "hnr_2_4k": -0.36
+ },
+ "cmn_hans_cn_1958.wav": {
+  "utmos22": 1.413,
+  "utmosv2": 2.393,
+  "hnr_2_4k": NaN
+ },
+ "cmn_hans_cn_1962.wav": {
+  "utmos22": 2.001,
+  "utmosv2": 2.736,
+  "hnr_2_4k": NaN
+ },
+ "cmn_hans_cn_1965.wav": {
+  "utmos22": 1.837,
+  "utmosv2": 2.652,
+  "hnr_2_4k": -1.11
+ },
+ "cmn_hans_cn_1989.wav": {
+  "utmos22": 1.441,
+  "utmosv2": 2.645,
+  "hnr_2_4k": NaN
+ },
+ "cmn_hans_cn_2006.wav": {
+  "utmos22": 2.085,
+  "utmosv2": 1.942,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1674.wav": {
+  "utmos22": 1.819,
+  "utmosv2": 1.609,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1675.wav": {
+  "utmos22": 1.547,
+  "utmosv2": 2.529,
+  "hnr_2_4k": -0.27
+ },
+ "en_us_1685.wav": {
+  "utmos22": 2.491,
+  "utmosv2": 2.809,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1728.wav": {
+  "utmos22": 3.041,
+  "utmosv2": 1.867,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1729.wav": {
+  "utmos22": 1.745,
+  "utmosv2": 1.532,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1776.wav": {
+  "utmos22": 2.991,
+  "utmosv2": 1.984,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1802.wav": {
+  "utmos22": 1.435,
+  "utmosv2": 2.754,
+  "hnr_2_4k": 0.04
+ },
+ "en_us_1806.wav": {
+  "utmos22": 2.452,
+  "utmosv2": 2.035,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1846.wav": {
+  "utmos22": 1.423,
+  "utmosv2": 2.43,
+  "hnr_2_4k": 0.46
+ },
+ "en_us_1855.wav": {
+  "utmos22": 2.023,
+  "utmosv2": 1.998,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1876.wav": {
+  "utmos22": 2.305,
+  "utmosv2": 2.162,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1904.wav": {
+  "utmos22": 2.089,
+  "utmosv2": 2.969,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1914.wav": {
+  "utmos22": 1.776,
+  "utmosv2": 1.518,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1919.wav": {
+  "utmos22": 2.122,
+  "utmosv2": 1.467,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1938.wav": {
+  "utmos22": 1.454,
+  "utmosv2": 2.631,
+  "hnr_2_4k": 0.84
+ },
+ "en_us_1950.wav": {
+  "utmos22": 1.917,
+  "utmosv2": 1.496,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1972.wav": {
+  "utmos22": 2.813,
+  "utmosv2": 2.252,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1982.wav": {
+  "utmos22": 2.278,
+  "utmosv2": 2.824,
+  "hnr_2_4k": NaN
+ },
+ "en_us_1992.wav": {
+  "utmos22": 1.858,
+  "utmosv2": 1.617,
+  "hnr_2_4k": NaN
+ },
+ "en_us_2005.wav": {
+  "utmos22": 1.569,
+  "utmosv2": 2.66,
+  "hnr_2_4k": -0.82
+ },
+ "ms_my_1677.wav": {
+  "utmos22": 1.284,
+  "utmosv2": 2.719,
+  "hnr_2_4k": 0.7
+ },
+ "ms_my_1697.wav": {
+  "utmos22": 1.676,
+  "utmosv2": 2.629,
+  "hnr_2_4k": -0.01
+ },
+ "ms_my_1717.wav": {
+  "utmos22": 1.346,
+  "utmosv2": 2.139,
+  "hnr_2_4k": -0.88
+ },
+ "ms_my_1747.wav": {
+  "utmos22": 1.835,
+  "utmosv2": 2.883,
+  "hnr_2_4k": NaN
+ },
+ "ms_my_1754.wav": {
+  "utmos22": 1.707,
+  "utmosv2": 2.66,
+  "hnr_2_4k": NaN
+ },
+ "ms_my_1761.wav": {
+  "utmos22": 1.726,
+  "utmosv2": 2.701,
+  "hnr_2_4k": 0.06
+ },
+ "ms_my_1771.wav": {
+  "utmos22": 1.821,
+  "utmosv2": 2.549,
+  "hnr_2_4k": -0.34
+ },
+ "ms_my_1773.wav": {
+  "utmos22": 1.847,
+  "utmosv2": 2.555,
+  "hnr_2_4k": NaN
+ },
+ "ms_my_1776.wav": {
+  "utmos22": 1.907,
+  "utmosv2": 2.689,
+  "hnr_2_4k": NaN
+ },
+ "ms_my_1791.wav": {
+  "utmos22": 1.588,
+  "utmosv2": 2.705,
+  "hnr_2_4k": NaN
+ },
+ "ms_my_1800.wav": {
+  "utmos22": 1.621,
+  "utmosv2": 2.555,
+  "hnr_2_4k": -1.28
+ },
+ "ms_my_1826.wav": {
+  "utmos22": 1.586,
+  "utmosv2": 2.613,
+  "hnr_2_4k": NaN
+ },
+ "ms_my_1828.wav": {
+  "utmos22": 1.335,
+  "utmosv2": 2.633,
+  "hnr_2_4k": 0.37
+ },
+ "ms_my_1830.wav": {
+  "utmos22": 1.639,
+  "utmosv2": 2.48,
+  "hnr_2_4k": NaN
+ },
+ "ms_my_1908.wav": {
+  "utmos22": 1.548,
+  "utmosv2": 2.344,
+  "hnr_2_4k": NaN
+ },
+ "ms_my_1918.wav": {
+  "utmos22": 1.836,
+  "utmosv2": 2.793,
+  "hnr_2_4k": 0.43
+ },
+ "ms_my_1920.wav": {
+  "utmos22": 1.664,
+  "utmosv2": 2.607,
+  "hnr_2_4k": -0.6
+ },
+ "ms_my_1960.wav": {
+  "utmos22": 1.528,
+  "utmosv2": 2.521,
+  "hnr_2_4k": 0.08
+ },
+ "ms_my_1977.wav": {
+  "utmos22": 1.68,
+  "utmosv2": 2.535,
+  "hnr_2_4k": -0.75
+ },
+ "ms_my_1994.wav": {
+  "utmos22": 1.494,
+  "utmosv2": 2.559,
+  "hnr_2_4k": 1.52
+ },
+ "ta_in_1702.wav": {
+  "utmos22": 1.779,
+  "utmosv2": 2.537,
+  "hnr_2_4k": 0.17
+ },
+ "ta_in_1705.wav": {
+  "utmos22": 1.789,
+  "utmosv2": 2.576,
+  "hnr_2_4k": 0.74
+ },
+ "ta_in_1744.wav": {
+  "utmos22": 1.664,
+  "utmosv2": 2.68,
+  "hnr_2_4k": NaN
+ },
+ "ta_in_1755.wav": {
+  "utmos22": 1.549,
+  "utmosv2": 1.472,
+  "hnr_2_4k": NaN
+ },
+ "ta_in_1781.wav": {
+  "utmos22": 1.529,
+  "utmosv2": 2.752,
+  "hnr_2_4k": 0.01
+ },
+ "ta_in_1785.wav": {
+  "utmos22": 1.391,
+  "utmosv2": 2.441,
+  "hnr_2_4k": -0.38
+ },
+ "ta_in_1792.wav": {
+  "utmos22": 1.637,
+  "utmosv2": 2.568,
+  "hnr_2_4k": -0.98
+ },
+ "ta_in_1805.wav": {
+  "utmos22": 1.372,
+  "utmosv2": 2.492,
+  "hnr_2_4k": 0.04
+ },
+ "ta_in_1810.wav": {
+  "utmos22": 1.717,
+  "utmosv2": 2.734,
+  "hnr_2_4k": 0.56
+ },
+ "ta_in_1851.wav": {
+  "utmos22": 1.475,
+  "utmosv2": 2.34,
+  "hnr_2_4k": 0.48
+ },
+ "ta_in_1858.wav": {
+  "utmos22": 1.561,
+  "utmosv2": 2.738,
+  "hnr_2_4k": 0.26
+ },
+ "ta_in_1876.wav": {
+  "utmos22": 2.276,
+  "utmosv2": 2.658,
+  "hnr_2_4k": NaN
+ },
+ "ta_in_1891.wav": {
+  "utmos22": 1.986,
+  "utmosv2": 1.738,
+  "hnr_2_4k": 0.25
+ },
+ "ta_in_1910.wav": {
+  "utmos22": 2.126,
+  "utmosv2": 2.775,
+  "hnr_2_4k": -0.36
+ },
+ "ta_in_1917.wav": {
+  "utmos22": 1.471,
+  "utmosv2": 2.193,
+  "hnr_2_4k": 0.45
+ },
+ "ta_in_1928.wav": {
+  "utmos22": 1.514,
+  "utmosv2": 2.5,
+  "hnr_2_4k": 0.19
+ },
+ "ta_in_1976.wav": {
+  "utmos22": 2.014,
+  "utmosv2": 2.312,
+  "hnr_2_4k": 0.3
+ },
+ "ta_in_1988.wav": {
+  "utmos22": 2.22,
+  "utmosv2": 1.604,
+  "hnr_2_4k": NaN
+ },
+ "ta_in_2005.wav": {
+  "utmos22": 1.608,
+  "utmosv2": 2.357,
+  "hnr_2_4k": -0.43
+ },
+ "ta_in_2006.wav": {
+  "utmos22": 1.836,
+  "utmosv2": 2.578,
+  "hnr_2_4k": NaN
+ },
+ "yue_hant_hk_1662.wav": {
+  "utmos22": 1.69,
+  "utmosv2": 2.709,
+  "hnr_2_4k": -0.3
+ },
+ "yue_hant_hk_1674.wav": {
+  "utmos22": 1.463,
+  "utmosv2": 2.658,
+  "hnr_2_4k": 0.19
+ },
+ "yue_hant_hk_1675.wav": {
+  "utmos22": 1.947,
+  "utmosv2": 2.68,
+  "hnr_2_4k": NaN
+ },
+ "yue_hant_hk_1678.wav": {
+  "utmos22": 1.568,
+  "utmosv2": 2.936,
+  "hnr_2_4k": -0.41
+ },
+ "yue_hant_hk_1679.wav": {
+  "utmos22": 1.885,
+  "utmosv2": 2.762,
+  "hnr_2_4k": -0.09
+ },
+ "yue_hant_hk_1702.wav": {
+  "utmos22": 1.592,
+  "utmosv2": 2.748,
+  "hnr_2_4k": 0.52
+ },
+ "yue_hant_hk_1738.wav": {
+  "utmos22": 1.997,
+  "utmosv2": 2.703,
+  "hnr_2_4k": NaN
+ },
+ "yue_hant_hk_1761.wav": {
+  "utmos22": 1.706,
+  "utmosv2": 2.691,
+  "hnr_2_4k": 1.07
+ },
+ "yue_hant_hk_1856.wav": {
+  "utmos22": 1.672,
+  "utmosv2": 2.207,
+  "hnr_2_4k": 0.18
+ },
+ "yue_hant_hk_1857.wav": {
+  "utmos22": 1.5,
+  "utmosv2": 2.742,
+  "hnr_2_4k": 0.59
+ },
+ "yue_hant_hk_1865.wav": {
+  "utmos22": 1.899,
+  "utmosv2": 2.652,
+  "hnr_2_4k": 0.52
+ },
+ "yue_hant_hk_1879.wav": {
+  "utmos22": 2.347,
+  "utmosv2": 2.855,
+  "hnr_2_4k": NaN
+ },
+ "yue_hant_hk_1883.wav": {
+  "utmos22": 1.77,
+  "utmosv2": 2.67,
+  "hnr_2_4k": NaN
+ },
+ "yue_hant_hk_1890.wav": {
+  "utmos22": 1.689,
+  "utmosv2": 2.396,
+  "hnr_2_4k": 0.36
+ },
+ "yue_hant_hk_1896.wav": {
+  "utmos22": 1.54,
+  "utmosv2": 3.07,
+  "hnr_2_4k": 0.75
+ },
+ "yue_hant_hk_1908.wav": {
+  "utmos22": 1.924,
+  "utmosv2": 2.812,
+  "hnr_2_4k": 0.24
+ },
+ "yue_hant_hk_1958.wav": {
+  "utmos22": 1.7,
+  "utmosv2": 2.686,
+  "hnr_2_4k": 0.43
+ },
+ "yue_hant_hk_1959.wav": {
+  "utmos22": 2.094,
+  "utmosv2": 2.707,
+  "hnr_2_4k": NaN
+ },
+ "yue_hant_hk_1965.wav": {
+  "utmos22": 1.73,
+  "utmosv2": 2.682,
+  "hnr_2_4k": NaN
+ },
+ "yue_hant_hk_1966.wav": {
+  "utmos22": 1.504,
+  "utmosv2": 2.414,
+  "hnr_2_4k": 0.92
+ }
+}

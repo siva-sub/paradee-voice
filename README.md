@@ -469,3 +469,11 @@ Next gates:
 
 *Built as a research preview, 2026-12-16. Work in progress; negative results
 are part of the result.*
+
+## Multilingual IPA+tone teacher extension + pruned 7M (honest negative, 2026-12-17)
+
+- Report: [docs/MULTILINGUAL_TEACHER_PRUNE.md](docs/MULTILINGUAL_TEACHER_PRUNE.md)
+- Listen (FLEURS ref vs 24L teacher vs pruned 7M): https://sivasub987-paradee-voice-demo.static.hf.space/samples/multi_ipa_final/index.html
+- 24-layer teacher (336M, research): https://huggingface.co/sivasub987/paradee-voice-multi-ipa-teacher-24l
+- Pruned 7M student (16.6M, research; fails): https://huggingface.co/sivasub987/paradee-voice-multi-ipa-7m
+- Result: Tamil phonetically close with the teacher (Kannada→Tamil CER .456), Malay partial (.746 WER); Mandarin/Cantonese not learned at 2000 steps; pruned 7M fails (CER 1.0, WER 1.00–1.01, ECAPA .01–.03). No 18m baseline; no Breeze; 100M-class teacher not shipped as compact. See report for the Thai-scale distillation needed next.

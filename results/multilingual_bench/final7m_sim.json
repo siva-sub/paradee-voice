@@ -1,0 +1,702 @@
+[
+ {
+  "label": "ta_in | ta_in_1792",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1792/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1792.wav",
+  "ecapa": -0.044,
+  "wavlm": 0.361
+ },
+ {
+  "label": "ta_in | ta_in_1891",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1891/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1891.wav",
+  "ecapa": -0.047,
+  "wavlm": 0.214
+ },
+ {
+  "label": "ta_in | ta_in_1917",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1917/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1917.wav",
+  "ecapa": 0.17,
+  "wavlm": 0.595
+ },
+ {
+  "label": "ta_in | ta_in_1755",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1755/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1755.wav",
+  "ecapa": 0.15,
+  "wavlm": 0.538
+ },
+ {
+  "label": "ta_in | ta_in_2006",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/2006/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_2006.wav",
+  "ecapa": -0.094,
+  "wavlm": 0.227
+ },
+ {
+  "label": "ta_in | ta_in_1805",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1805/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1805.wav",
+  "ecapa": 0.17,
+  "wavlm": 0.665
+ },
+ {
+  "label": "ta_in | ta_in_1876",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1876/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1876.wav",
+  "ecapa": -0.003,
+  "wavlm": 0.257
+ },
+ {
+  "label": "ta_in | ta_in_1705",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1705/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1705.wav",
+  "ecapa": 0.02,
+  "wavlm": 0.246
+ },
+ {
+  "label": "ta_in | ta_in_1851",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1851/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1851.wav",
+  "ecapa": 0.151,
+  "wavlm": 0.453
+ },
+ {
+  "label": "ta_in | ta_in_1910",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1910/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1910.wav",
+  "ecapa": 0.026,
+  "wavlm": 0.331
+ },
+ {
+  "label": "ta_in | ta_in_1810",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1810/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1810.wav",
+  "ecapa": -0.059,
+  "wavlm": 0.382
+ },
+ {
+  "label": "ta_in | ta_in_1781",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1781/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1781.wav",
+  "ecapa": 0.031,
+  "wavlm": 0.338
+ },
+ {
+  "label": "ta_in | ta_in_1702",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1702/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1702.wav",
+  "ecapa": -0.007,
+  "wavlm": 0.369
+ },
+ {
+  "label": "ta_in | ta_in_1928",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1928/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1928.wav",
+  "ecapa": 0.015,
+  "wavlm": 0.209
+ },
+ {
+  "label": "ta_in | ta_in_1988",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1988/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1988.wav",
+  "ecapa": 0.0,
+  "wavlm": 0.231
+ },
+ {
+  "label": "ta_in | ta_in_1858",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1858/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1858.wav",
+  "ecapa": 0.054,
+  "wavlm": 0.402
+ },
+ {
+  "label": "ta_in | ta_in_1744",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1744/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1744.wav",
+  "ecapa": -0.014,
+  "wavlm": 0.265
+ },
+ {
+  "label": "ta_in | ta_in_1976",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1976/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1976.wav",
+  "ecapa": 0.043,
+  "wavlm": 0.467
+ },
+ {
+  "label": "ta_in | ta_in_1785",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/1785/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_1785.wav",
+  "ecapa": 0.009,
+  "wavlm": 0.33
+ },
+ {
+  "label": "ta_in | ta_in_2005",
+  "ref": "/data/runs/multi_ipa/eval/ta_in/2005/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ta_in_2005.wav",
+  "ecapa": 0.067,
+  "wavlm": 0.373
+ },
+ {
+  "label": "ms_my | ms_my_1697",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1697/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1697.wav",
+  "ecapa": 0.087,
+  "wavlm": 0.4
+ },
+ {
+  "label": "ms_my | ms_my_1920",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1920/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1920.wav",
+  "ecapa": 0.003,
+  "wavlm": 0.454
+ },
+ {
+  "label": "ms_my | ms_my_1677",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1677/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1677.wav",
+  "ecapa": 0.1,
+  "wavlm": 0.769
+ },
+ {
+  "label": "ms_my | ms_my_1977",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1977/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1977.wav",
+  "ecapa": -0.014,
+  "wavlm": 0.188
+ },
+ {
+  "label": "ms_my | ms_my_1918",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1918/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1918.wav",
+  "ecapa": 0.043,
+  "wavlm": 0.313
+ },
+ {
+  "label": "ms_my | ms_my_1830",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1830/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1830.wav",
+  "ecapa": -0.005,
+  "wavlm": 0.288
+ },
+ {
+  "label": "ms_my | ms_my_1960",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1960/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1960.wav",
+  "ecapa": 0.055,
+  "wavlm": 0.415
+ },
+ {
+  "label": "ms_my | ms_my_1761",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1761/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1761.wav",
+  "ecapa": 0.031,
+  "wavlm": 0.236
+ },
+ {
+  "label": "ms_my | ms_my_1791",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1791/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1791.wav",
+  "ecapa": -0.004,
+  "wavlm": 0.388
+ },
+ {
+  "label": "ms_my | ms_my_1771",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1771/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1771.wav",
+  "ecapa": -0.007,
+  "wavlm": 0.266
+ },
+ {
+  "label": "ms_my | ms_my_1800",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1800/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1800.wav",
+  "ecapa": -0.01,
+  "wavlm": 0.204
+ },
+ {
+  "label": "ms_my | ms_my_1776",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1776/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1776.wav",
+  "ecapa": -0.027,
+  "wavlm": 0.281
+ },
+ {
+  "label": "ms_my | ms_my_1747",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1747/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1747.wav",
+  "ecapa": 0.065,
+  "wavlm": 0.27
+ },
+ {
+  "label": "ms_my | ms_my_1826",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1826/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1826.wav",
+  "ecapa": 0.025,
+  "wavlm": 0.318
+ },
+ {
+  "label": "ms_my | ms_my_1994",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1994/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1994.wav",
+  "ecapa": 0.031,
+  "wavlm": 0.251
+ },
+ {
+  "label": "ms_my | ms_my_1754",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1754/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1754.wav",
+  "ecapa": 0.021,
+  "wavlm": 0.213
+ },
+ {
+  "label": "ms_my | ms_my_1828",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1828/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1828.wav",
+  "ecapa": 0.131,
+  "wavlm": 0.415
+ },
+ {
+  "label": "ms_my | ms_my_1717",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1717/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1717.wav",
+  "ecapa": 0.024,
+  "wavlm": 0.684
+ },
+ {
+  "label": "ms_my | ms_my_1908",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1908/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1908.wav",
+  "ecapa": -0.016,
+  "wavlm": 0.351
+ },
+ {
+  "label": "ms_my | ms_my_1773",
+  "ref": "/data/runs/multi_ipa/eval/ms_my/1773/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/ms_my_1773.wav",
+  "ecapa": -0.009,
+  "wavlm": 0.301
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1906",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1906/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1906.wav",
+  "ecapa": -0.065,
+  "wavlm": 0.346
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_2006",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/2006/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_2006.wav",
+  "ecapa": -0.08,
+  "wavlm": 0.269
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1883",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1883/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1883.wav",
+  "ecapa": 0.022,
+  "wavlm": 0.658
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1734",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1734/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1734.wav",
+  "ecapa": -0.082,
+  "wavlm": 0.545
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1890",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1890/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1890.wav",
+  "ecapa": -0.014,
+  "wavlm": 0.601
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1805",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1805/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1805.wav",
+  "ecapa": 0.043,
+  "wavlm": 0.588
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1965",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1965/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1965.wav",
+  "ecapa": -0.06,
+  "wavlm": 0.309
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1903",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1903/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1903.wav",
+  "ecapa": -0.051,
+  "wavlm": 0.559
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1953",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1953/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1953.wav",
+  "ecapa": -0.013,
+  "wavlm": 0.637
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1830",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1830/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1830.wav",
+  "ecapa": -0.035,
+  "wavlm": 0.589
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1910",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1910/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1910.wav",
+  "ecapa": -0.007,
+  "wavlm": 0.231
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1837",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1837/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1837.wav",
+  "ecapa": -0.009,
+  "wavlm": 0.519
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1905",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1905/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1905.wav",
+  "ecapa": 0.039,
+  "wavlm": 0.478
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1772",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1772/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1772.wav",
+  "ecapa": 0.09,
+  "wavlm": 0.686
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1962",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1962/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1962.wav",
+  "ecapa": -0.055,
+  "wavlm": 0.301
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1884",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1884/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1884.wav",
+  "ecapa": -0.052,
+  "wavlm": 0.579
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1958",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1958/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1958.wav",
+  "ecapa": 0.109,
+  "wavlm": 0.248
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1871",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1871/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1871.wav",
+  "ecapa": -0.038,
+  "wavlm": 0.378
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1698",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1698/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1698.wav",
+  "ecapa": 0.071,
+  "wavlm": 0.334
+ },
+ {
+  "label": "cmn_hans_cn | cmn_hans_cn_1989",
+  "ref": "/data/runs/multi_ipa/eval/cmn_hans_cn/1989/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/cmn_hans_cn_1989.wav",
+  "ecapa": 0.1,
+  "wavlm": 0.305
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1702",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1702/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1702.wav",
+  "ecapa": 0.014,
+  "wavlm": 0.232
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1678",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1678/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1678.wav",
+  "ecapa": 0.015,
+  "wavlm": 0.269
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1761",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1761/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1761.wav",
+  "ecapa": 0.008,
+  "wavlm": 0.471
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1679",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1679/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1679.wav",
+  "ecapa": 0.015,
+  "wavlm": 0.36
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1958",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1958/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1958.wav",
+  "ecapa": 0.014,
+  "wavlm": 0.403
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1879",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1879/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1879.wav",
+  "ecapa": -0.007,
+  "wavlm": 0.427
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1896",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1896/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1896.wav",
+  "ecapa": 0.016,
+  "wavlm": 0.404
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1865",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1865/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1865.wav",
+  "ecapa": 0.004,
+  "wavlm": 0.288
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1890",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1890/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1890.wav",
+  "ecapa": 0.13,
+  "wavlm": 0.418
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1857",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1857/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1857.wav",
+  "ecapa": 0.032,
+  "wavlm": 0.564
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1965",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1965/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1965.wav",
+  "ecapa": 0.073,
+  "wavlm": 0.439
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1966",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1966/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1966.wav",
+  "ecapa": 0.043,
+  "wavlm": 0.572
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1662",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1662/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1662.wav",
+  "ecapa": -0.014,
+  "wavlm": 0.405
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1908",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1908/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1908.wav",
+  "ecapa": -0.011,
+  "wavlm": 0.501
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1959",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1959/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1959.wav",
+  "ecapa": -0.015,
+  "wavlm": 0.48
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1674",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1674/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1674.wav",
+  "ecapa": 0.037,
+  "wavlm": 0.699
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1883",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1883/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1883.wav",
+  "ecapa": -0.024,
+  "wavlm": 0.375
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1738",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1738/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1738.wav",
+  "ecapa": -0.02,
+  "wavlm": 0.34
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1675",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1675/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1675.wav",
+  "ecapa": 0.042,
+  "wavlm": 0.425
+ },
+ {
+  "label": "yue_hant_hk | yue_hant_hk_1856",
+  "ref": "/data/runs/multi_ipa/eval/yue_hant_hk/1856/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/yue_hant_hk_1856.wav",
+  "ecapa": 0.064,
+  "wavlm": 0.426
+ },
+ {
+  "label": "en_us | en_us_1904",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1904/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1904.wav",
+  "ecapa": 0.033,
+  "wavlm": 0.601
+ },
+ {
+  "label": "en_us | en_us_1675",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1675/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1675.wav",
+  "ecapa": 0.011,
+  "wavlm": 0.622
+ },
+ {
+  "label": "en_us | en_us_1950",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1950/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1950.wav",
+  "ecapa": -0.04,
+  "wavlm": 0.626
+ },
+ {
+  "label": "en_us | en_us_1728",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1728/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1728.wav",
+  "ecapa": -0.028,
+  "wavlm": 0.582
+ },
+ {
+  "label": "en_us | en_us_1972",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1972/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1972.wav",
+  "ecapa": 0.126,
+  "wavlm": 0.5
+ },
+ {
+  "label": "en_us | en_us_1938",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1938/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1938.wav",
+  "ecapa": 0.093,
+  "wavlm": 0.751
+ },
+ {
+  "label": "en_us | en_us_1876",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1876/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1876.wav",
+  "ecapa": -0.008,
+  "wavlm": 0.679
+ },
+ {
+  "label": "en_us | en_us_1914",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1914/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1914.wav",
+  "ecapa": -0.011,
+  "wavlm": 0.51
+ },
+ {
+  "label": "en_us | en_us_1846",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1846/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1846.wav",
+  "ecapa": 0.081,
+  "wavlm": 0.706
+ },
+ {
+  "label": "en_us | en_us_1806",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1806/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1806.wav",
+  "ecapa": -0.069,
+  "wavlm": 0.633
+ },
+ {
+  "label": "en_us | en_us_1776",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1776/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1776.wav",
+  "ecapa": 0.019,
+  "wavlm": 0.547
+ },
+ {
+  "label": "en_us | en_us_1729",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1729/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1729.wav",
+  "ecapa": -0.003,
+  "wavlm": 0.634
+ },
+ {
+  "label": "en_us | en_us_1855",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1855/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1855.wav",
+  "ecapa": -0.066,
+  "wavlm": 0.555
+ },
+ {
+  "label": "en_us | en_us_1919",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1919/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1919.wav",
+  "ecapa": -0.061,
+  "wavlm": 0.665
+ },
+ {
+  "label": "en_us | en_us_1802",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1802/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1802.wav",
+  "ecapa": 0.057,
+  "wavlm": 0.784
+ },
+ {
+  "label": "en_us | en_us_1685",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1685/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1685.wav",
+  "ecapa": 0.004,
+  "wavlm": 0.617
+ },
+ {
+  "label": "en_us | en_us_1992",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1992/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1992.wav",
+  "ecapa": -0.053,
+  "wavlm": 0.557
+ },
+ {
+  "label": "en_us | en_us_2005",
+  "ref": "/data/runs/multi_ipa/eval/en_us/2005/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_2005.wav",
+  "ecapa": 0.042,
+  "wavlm": 0.507
+ },
+ {
+  "label": "en_us | en_us_1982",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1982/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1982.wav",
+  "ecapa": 0.079,
+  "wavlm": 0.613
+ },
+ {
+  "label": "en_us | en_us_1674",
+  "ref": "/data/runs/multi_ipa/eval/en_us/1674/ref.wav",
+  "cand": "/data/runs/eval_multi_ipa/final7m/en_us_1674.wav",
+  "ecapa": 0.009,
+  "wavlm": 0.603
+ }
+]
