@@ -1,10 +1,14 @@
 # Paradee Voice — work-in-progress research preview
 
-> **Status: WIP / research preview (non-commercial).** This is not a product and
-> **not a real-speaker zero-shot voice cloner**. The current best model partially
-> transfers synthetic Kokoro voice identity; it does **not** clone real human
-> speakers or the private test voice used during development. Details and
-> negative results are below and in [`docs/`](docs/).
+> **Status: WIP / research preview (non-commercial).** Our **8M ONNX package is
+> not a real-speaker zero-shot voice cloner**. A working real-speaker cloning
+> path was found in the external Kyutai **Pocket TTS** small models, and we
+> trained **our own fine-tuned 7m-LCV checkpoint** on 628 LCV train voices
+> (Phase 6–7): it clones real speakers and the private test voice, at lower
+> WER/UTMOS than the base and with a smaller identity margin than an ideal
+> cloner. The external/derivative weights are not redistributed; private
+> voice/clones are not published. Details, metrics and negative results below
+> and in [`docs/`](docs/).
 
 Paradee Voice explores how far an **8M-parameter, fully-offline** extension of
 [Paradee-8M](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3) can go
@@ -121,13 +125,16 @@ checkpoint is shipped. Full report: [`docs/PHASE5_LCV.md`](docs/PHASE5_LCV.md).
 
 ## What does **not** work (honest limits)
 
-- **Real human speakers are not cloned.** On 6 unseen LibriTTS-R speakers the
-  base ONNX prototype scored ECAPA **.201 per clip** vs real anchor .676 and
+- **Real human speakers are not cloned by our 8M ONNX package.** On 6 unseen
+  LibriTTS-R speakers the base ONNX prototype scored ECAPA **.201 per clip** vs real anchor .676 and
   cross-voice floor .141 (normalized identity **.076**); the Phase-2 bundle did
   not improve it (.199 / .073). It is intelligible and natural (WER 0.95%,
   UTMOS22 4.365) — which is exactly why ASR/UTMOS are not cloning gates.
-- **The private test voice was not cloned.** A consented own-voice recording
-  (kept private, not in this repo) scored ECAPA −.034…+.014 vs anchor .612.
+- **Our 8M package did not clone the private test voice.** The consented
+  own-voice recording (kept private, not in this repo) scored ECAPA −.034…+.014
+  with the base package. It is partially cloned by the external Pocket TTS path
+  (18m + 15.15 s ref ≈.563 normalized; 7m ≈.493) and by our fine-tuned 7m-LCV
+  (normalized .406); private clips not published.
 - **Naive real-audio fine-tuning failed.** A 15-speaker / 240-utterance
   (~20 min) real corpus with approximate Whisper+G2P alignment was built; every
   real-decoder variant destroyed intelligibility (WER 46–153%, UTMOS22 1.2–1.6)
