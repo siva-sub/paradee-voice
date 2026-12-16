@@ -20,6 +20,7 @@ real speakers, and a documented list of what failed.
 - 🎧 Working samples: [`samples/`](samples/) (synthetic voices only; see below)
 - 📊 Evidence: [`results/evidence/`](results/evidence/) and [`docs/`](docs/)
 - 📄 Model card: [`MODEL_CARD.md`](MODEL_CARD.md)
+- 📤 Publishing notes, exclusions and verification: [`docs/PUBLISHING.md`](docs/PUBLISHING.md)
 
 ## What actually works
 
