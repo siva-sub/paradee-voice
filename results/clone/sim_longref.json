@@ -35,16 +35,16 @@
   "wavlm": 0.91
  },
  {
-  "label": "warm_woman | official18m LONG-REF clone vs short target",
+  "label": "warm_woman | larger_baseline LONG-REF clone vs short target",
   "ref": "/data/runs/longref_clones/shortref_warm_woman.wav",
-  "cand": "/data/runs/longref_clones/official18m__long_warm_woman.wav",
+  "cand": "/data/runs/longref_clones/larger_baseline__long_warm_woman.wav",
   "ecapa": 0.319,
   "wavlm": 0.877
  },
  {
-  "label": "warm_woman | official18m LONG-REF clone vs long ref",
+  "label": "warm_woman | larger_baseline LONG-REF clone vs long ref",
   "ref": "/data/runs/longref_clones/longref_warm_woman.wav",
-  "cand": "/data/runs/longref_clones/official18m__long_warm_woman.wav",
+  "cand": "/data/runs/longref_clones/larger_baseline__long_warm_woman.wav",
   "ecapa": 0.483,
   "wavlm": 0.894
  },
@@ -84,16 +84,16 @@
   "wavlm": 0.909
  },
  {
-  "label": "sg_auntie | official18m LONG-REF clone vs short target",
+  "label": "sg_auntie | larger_baseline LONG-REF clone vs short target",
   "ref": "/data/runs/longref_clones/shortref_sg_auntie.wav",
-  "cand": "/data/runs/longref_clones/official18m__long_sg_auntie.wav",
+  "cand": "/data/runs/longref_clones/larger_baseline__long_sg_auntie.wav",
   "ecapa": 0.148,
   "wavlm": 0.866
  },
  {
-  "label": "sg_auntie | official18m LONG-REF clone vs long ref",
+  "label": "sg_auntie | larger_baseline LONG-REF clone vs long ref",
   "ref": "/data/runs/longref_clones/longref_sg_auntie.wav",
-  "cand": "/data/runs/longref_clones/official18m__long_sg_auntie.wav",
+  "cand": "/data/runs/longref_clones/larger_baseline__long_sg_auntie.wav",
   "ecapa": 0.445,
   "wavlm": 0.954
  },
@@ -133,16 +133,16 @@
   "wavlm": 0.951
  },
  {
-  "label": "old_storyteller | official18m LONG-REF clone vs short target",
+  "label": "old_storyteller | larger_baseline LONG-REF clone vs short target",
   "ref": "/data/runs/longref_clones/shortref_old_storyteller.wav",
-  "cand": "/data/runs/longref_clones/official18m__long_old_storyteller.wav",
+  "cand": "/data/runs/longref_clones/larger_baseline__long_old_storyteller.wav",
   "ecapa": 0.529,
   "wavlm": 0.947
  },
  {
-  "label": "old_storyteller | official18m LONG-REF clone vs long ref",
+  "label": "old_storyteller | larger_baseline LONG-REF clone vs long ref",
   "ref": "/data/runs/longref_clones/longref_old_storyteller.wav",
-  "cand": "/data/runs/longref_clones/official18m__long_old_storyteller.wav",
+  "cand": "/data/runs/longref_clones/larger_baseline__long_old_storyteller.wav",
   "ecapa": 0.496,
   "wavlm": 0.941
  },
@@ -182,16 +182,16 @@
   "wavlm": 0.987
  },
  {
-  "label": "newsreader | official18m LONG-REF clone vs short target",
+  "label": "newsreader | larger_baseline LONG-REF clone vs short target",
   "ref": "/data/runs/longref_clones/shortref_newsreader.wav",
-  "cand": "/data/runs/longref_clones/official18m__long_newsreader.wav",
+  "cand": "/data/runs/longref_clones/larger_baseline__long_newsreader.wav",
   "ecapa": 0.541,
   "wavlm": 0.942
  },
  {
-  "label": "newsreader | official18m LONG-REF clone vs long ref",
+  "label": "newsreader | larger_baseline LONG-REF clone vs long ref",
   "ref": "/data/runs/longref_clones/longref_newsreader.wav",
-  "cand": "/data/runs/longref_clones/official18m__long_newsreader.wav",
+  "cand": "/data/runs/longref_clones/larger_baseline__long_newsreader.wav",
   "ecapa": 0.513,
   "wavlm": 0.979
  },
@@ -231,16 +231,16 @@
   "wavlm": 0.893
  },
  {
-  "label": "haughty | official18m LONG-REF clone vs short target",
+  "label": "haughty | larger_baseline LONG-REF clone vs short target",
   "ref": "/data/runs/longref_clones/shortref_haughty.wav",
-  "cand": "/data/runs/longref_clones/official18m__long_haughty.wav",
+  "cand": "/data/runs/longref_clones/larger_baseline__long_haughty.wav",
   "ecapa": 0.18,
   "wavlm": 0.944
  },
  {
-  "label": "haughty | official18m LONG-REF clone vs long ref",
+  "label": "haughty | larger_baseline LONG-REF clone vs long ref",
   "ref": "/data/runs/longref_clones/longref_haughty.wav",
-  "cand": "/data/runs/longref_clones/official18m__long_haughty.wav",
+  "cand": "/data/runs/longref_clones/larger_baseline__long_haughty.wav",
   "ecapa": 0.592,
   "wavlm": 0.934
  }

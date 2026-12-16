@@ -298,15 +298,15 @@ Executed since the plan was written; details in
 
 - Literature review found no 8–12M system cloning real speakers with our style
   interface; only sub-20M evidence is Kyutai Pocket TTS small models.
-- Benchmarked official Pocket TTS 18m/7m/2m on our harness: **real cloning
+- Benchmarked official Pocket TTS larger-baseline/7m/2m on our harness: **real cloning
   achieved** — LCV ECAPA normalized .570/.531/.377 (base .015), real macro
   .852/.821/.665 (base .002), user .510/.415/.154 (base −.038; ≈.563/.493 with
   15.15 s reference), WER ~4–6%, UTMOS22 ~4.0–4.3.
 - Our 8M ONNX package remains best for generic TTS (WER 1–2%, UTMOS 4.3–4.4)
   but does not clone; Pocket TTS is external (MIT code, CC-BY-4.0 gated weights,
   45–107 MB fp32, PyTorch CPU, not redistributed).
-- **Next:** adopt 7m/18m as research cloning backend; quantize/ONNX-compress 2m
-  or distill 18m into 8–12M; port in-context flow-matching recipe and train on
+- **Next:** adopt 7m/larger-baseline as research cloning backend; quantize/ONNX-compress 2m
+  or distill larger-baseline into 8–12M; port in-context flow-matching recipe and train on
   LibriTTS-R/HiFiTTS-2; improve user clone with 10–20 s clean reference/default
   100M model; keep private voice private.
 
@@ -318,7 +318,7 @@ Executed since the plan was written; details in
   2.32 h, 1000 steps (best step 250) on one L4.
 - Our 7m-LCV checkpoint clones real speakers: LCV ECAPA .451/.521, real macro
   .520/.768, user .277/.406, WER 4.0–6.0%, UTMOS22 4.12–4.22 — comparable to
-  official 7m but not better; official 18m best identity; our 8M ONNX still
+  official 7m but not better; larger Pocket baseline (historical) best identity; our 8M ONNX still
   does not clone.
 - Checkpoint private (gated CC-BY-4.0 derivative); next: fine-tune on
   HiFiTTS-2/LibriTTS-R 200 h+ (5–20k steps), or from-scratch/distill to 8–12M

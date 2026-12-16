@@ -10,17 +10,14 @@ private artifacts remain private.
 - `reference_15p15s_concat.wav` — reference clip 2 (15.15 s, two clean segments)
 - `our_7m_lcv_samewords.wav` — **our own fine-tuned 7m-LCV** (step 250) saying the
   exact reference words
-- `official_18m_15p15s_samewords.wav` — official Pocket TTS 18m with the 15.15 s
   reference, same words (best private clone; external model)
-- `official_7m_7p45s_samewords.wav`, `official_18m_7p45s_samewords.wav` — baselines
+- `official_7m_7p45s_samewords.wav` — external Pocket 7m baseline
 - `05_...`–`08_...` — reference followed by clone in one file
-- `our_7m_lcv_step250.wav`, `official_18m_15p15s.wav`, `official_7m_7p45s.wav`,
-  `official_18m_7p45s.wav`, `01_...`–`04_...` — held-out-sentence set
+- `our_7m_lcv_step250.wav`, `official_7m_7p45s.wav`, `01_...`–`04_...` — held-out-sentence set
 - `comparison.html` — side-by-side page with audio players (also in the HF Space
   gallery)
 
 Metrics on the private voice (20 held-out sentences): our 7m-LCV ECAPA .277 /
-normalized .406, WavLM .838, WER 5.14%, UTMOS22 4.187; official 18m + 15.15 s
 reference ECAPA .366 / ≈.563, WavLM .945, WER 5.14%, UTMOS22 4.042; anchor .612.
 All clones are partial, not identity-grade.
 

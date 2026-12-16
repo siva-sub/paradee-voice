@@ -1,0 +1,62 @@
+{
+ "fast_news.wav": {
+  "utmos22": 4.184,
+  "utmosv2": 2.605,
+  "hnr_2_4k": 0.56
+ },
+ "fast_old.wav": {
+  "utmos22": 3.707,
+  "utmosv2": 2.266,
+  "hnr_2_4k": 1.11
+ },
+ "fast_sg.wav": {
+  "utmos22": 3.112,
+  "utmosv2": 1.998,
+  "hnr_2_4k": 1.15
+ },
+ "fast_user.wav": {
+  "utmos22": 3.84,
+  "utmosv2": 2.709,
+  "hnr_2_4k": 0.41
+ },
+ "ref_news.wav": {
+  "utmos22": 4.231,
+  "utmosv2": 3.873,
+  "hnr_2_4k": 2.35
+ },
+ "ref_old.wav": {
+  "utmos22": 3.744,
+  "utmosv2": 3.314,
+  "hnr_2_4k": 3.15
+ },
+ "ref_sg.wav": {
+  "utmos22": 4.191,
+  "utmosv2": 3.25,
+  "hnr_2_4k": 5.18
+ },
+ "ref_user.wav": {
+  "utmos22": 3.156,
+  "utmosv2": 3.135,
+  "hnr_2_4k": 1.26
+ },
+ "stock_news.wav": {
+  "utmos22": 4.403,
+  "utmosv2": 3.637,
+  "hnr_2_4k": 2.19
+ },
+ "stock_old.wav": {
+  "utmos22": 3.998,
+  "utmosv2": 2.637,
+  "hnr_2_4k": 2.96
+ },
+ "stock_sg.wav": {
+  "utmos22": 3.833,
+  "utmosv2": 2.93,
+  "hnr_2_4k": 5.82
+ },
+ "stock_user.wav": {
+  "utmos22": 3.993,
+  "utmosv2": 3.416,
+  "hnr_2_4k": 1.76
+ }
+}

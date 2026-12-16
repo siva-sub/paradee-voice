@@ -97,7 +97,7 @@ Neutral dominates training; expressive/event rows are deltas; filter teacher out
 - **E-D3 — direction ablation.** Text-side vs decoder vs both; typed vs free-text; CFG dropout 0/10/20%; train EN+ZH, test TA/MS; intensity Spearman; identity.
 - **E-D4 — tone × emotion.** ZH/YUE/NAN neutral vs 6 emotions; F0-contour tone accuracy, native tone check, naive pitch vs residual; Hokkien research pilot; stop if tone error rises.
 - **E-D5 — events.** 4–6 events × start/mid/end; tag vs tag+position vs tag+envelope; event F1, position, tagged WER, ΔSECS, tag-reading, human; breath/sigh first.
-- **E-D6 — Pocket in-context style.** 7m/18m; neutral vs expressive same-speaker prompts; SER/SECS/WER; LoRA/style token if the prompt fails.
+- **E-D6 — Pocket in-context style.** 7m/larger-baseline; neutral vs expressive same-speaker prompts; SER/SECS/WER; LoRA/style token if the prompt fails.
 - **E-D7 — Singlish/Manglish + Tiny-TTS.** 50–100 sentences with per-span language tags; mixed CER across ASR + human; compare Tiny-TTS en-my, fine-tuned Chatterbox/CosyVoice3 and our G2P; audit Tiny-TTS (53 scores, tag voicing, licence); no claims without held-out code-switch data.
 
 Evaluate with InstructTTSEval (APS/DSD/RP; EN/ZH, 1k each), [Breeze Voice Direction/Design](https://huggingface.co/datasets/BreezeBlue/TTS-Voice-Direction-Benchmark) (research only), [Seed-TTS](https://github.com/BytedanceSpeech/seed-tts-eval) (WER/SIM), NonverbalTTS (events), Rasa/EmoTa (Tamil), TextrolSpeech/SpeechCraft and ESD; plus MOS/CMOS/EMOS, ABX, SER, SECS, tone accuracy and native panels. Report judge/model/licence; no cross-judge or cross-encoder comparisons.

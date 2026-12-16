@@ -125,7 +125,7 @@ under "Not yet demonstrated".
   impersonate or reuse the voice; research preview, non-commercial; removal on
   request.
 - **A working cloning path exists, but not in our 8M package.** External Kyutai
-  Pocket TTS small models (`english_18m/7m/2m_2026-10`, MIT code, CC-BY-4.0
+  Pocket TTS small models (`english_larger-baseline/7m/2m_2026-10`, MIT code, CC-BY-4.0
   gated weights) clone real speakers on our harness: LCV ECAPA normalized
   .570/.531/.377 (base .015), real-speaker macro .852/.821/.665 (base .002),
   and the user's voice .510/.415/.154 (base −.038; ≈.563/.493 with 15.15 s ref).
@@ -142,7 +142,7 @@ under "Not yet demonstrated".
   / 2.32 h for 1000 steps (best step 250) gives real cloning: LCV ECAPA .451 /
   normalized .521, real macro .520 / .768, user .277 / .406, WER 4.0–6.0%,
   UTMOS22 4.12–4.22 — comparable to official 7m (.459/.531; .548/.821;
-  .282/.415) but not better; official 18m remains the best identity model and
+  .282/.415) but not better; larger Pocket baseline (historical) remains the best identity model and
   our 8M ONNX package still does not clone. The checkpoint is a derivative of
   gated CC-BY-4.0 Pocket TTS weights, 64 MB fp32 / 16.6M total params, private/
   experimental and not redistributed. From-scratch training needs ~400k steps

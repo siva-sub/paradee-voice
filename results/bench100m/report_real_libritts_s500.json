@@ -1,0 +1,101 @@
+{
+  "args": {
+    "lcv_dir": "",
+    "real_dir": "/data/runs/eval_libritts_s500/real",
+    "real_speakers": "3752,2803,2086,251",
+    "out": "/data/runs/identity_real_libritts_s500",
+    "lcv_limit": 30,
+    "n_targets": 5,
+    "real_targets": 5,
+    "selection": "/data/runs/lcv/selection.json",
+    "corpus": "/data/corpus/lcv_real"
+  },
+  "real": {
+    "per_speaker": {
+      "3752": {
+        "n": 5,
+        "ecapa": {
+          "gen_same": 0.5127490850477202,
+          "gen_diff": 0.16204008285656107,
+          "anchor_same": 0.7185280391627384,
+          "real_diff": 0.14323540340739985,
+          "normalized": 0.6423056000971786
+        },
+        "wavlm": {
+          "gen_same": 0.9627234972818005,
+          "gen_diff": 0.81303176025933,
+          "anchor_same": 0.958412235036503,
+          "real_diff": 0.7851600912822724,
+          "normalized": 1.0248843226518072
+        }
+      },
+      "2803": {
+        "n": 5,
+        "ecapa": {
+          "gen_same": 0.47358170697875834,
+          "gen_diff": 0.18091354930382925,
+          "anchor_same": 0.5619961206457305,
+          "real_diff": 0.2556448962851818,
+          "normalized": 0.7113952658373709
+        },
+        "wavlm": {
+          "gen_same": 0.931672415519928,
+          "gen_diff": 0.8320914487665845,
+          "anchor_same": 0.9345764386784996,
+          "real_diff": 0.7704407081388897,
+          "normalized": 0.9823071847365323
+        }
+      },
+      "2086": {
+        "n": 5,
+        "ecapa": {
+          "gen_same": 0.6281503577770213,
+          "gen_diff": 0.10063368417441312,
+          "anchor_same": 0.7905307402428711,
+          "real_diff": 0.08336383609032026,
+          "normalized": 0.7703789847738394
+        },
+        "wavlm": {
+          "gen_same": 0.9514806845578864,
+          "gen_diff": 0.7116230189714435,
+          "anchor_same": 0.9668384568723389,
+          "real_diff": 0.6137824126900524,
+          "normalized": 0.9565004690685222
+        }
+      },
+      "251": {
+        "n": 5,
+        "ecapa": {
+          "gen_same": 0.5692399116087223,
+          "gen_diff": 0.1797164599463294,
+          "anchor_same": 0.5908000881304022,
+          "real_diff": 0.14714754081445014,
+          "normalized": 0.9514030142459082
+        },
+        "wavlm": {
+          "gen_same": 0.9612567326678377,
+          "gen_diff": 0.80279469063275,
+          "anchor_same": 0.9301070577680122,
+          "real_diff": 0.7870179807198042,
+          "normalized": 1.2176942890569555
+        }
+      }
+    },
+    "macro": {
+      "ecapa": {
+        "gen_same": 0.5459302653530556,
+        "gen_diff": 0.15582594407028322,
+        "anchor_same": 0.6654637470454355,
+        "real_diff": 0.15734791914933802,
+        "normalized": 0.7688707162385744
+      },
+      "wavlm": {
+        "gen_same": 0.9517833325068631,
+        "gen_diff": 0.789885229657527,
+        "anchor_same": 0.9474835470888384,
+        "real_diff": 0.7391002982077547,
+        "normalized": 1.0453465663784542
+      }
+    }
+  }
+}

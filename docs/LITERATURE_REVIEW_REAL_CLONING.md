@@ -72,4 +72,4 @@ Diffusion variants ([Grad-TTS](https://arxiv.org/html/2105.06337v1); [U-Style](h
 
 **Architecture/loss.** Phoneme encoder + duration predictor (MAS or MFA/CTC); flow-matching/VITS-style decoder with AdaIN/FiLM at every block; frozen 192–512-d ECAPA/H-ASP/WavLM encoder (distilled to 0.6–1.5M, 128–256-d); 1–4 refs, CFG dropout 10%, optional in-context prefix; mel L1 + MPD/MRD + feature matching + SCL (α≈1–9) + optional GRPO speaker-similarity/WER reward; no teacher-forced real F0/N; 24 kHz. Gates: unseen-speaker ECAPA normalized ≥0.30 and WER ≤3% on LibriTTS-R test-clean; then ≥0.50 and UTMOS ≥4.0; then cross-domain VCTK/LCV and user voice.
 
-**Caveat.** If Pocket TTS 18.2M/6.9M shows no identity movement on your harness, 8–12M cloning is unsupported by current public evidence; prefer an 18M-class package or reframe around fixed voices/voice design plus an optional larger cloning model.
+**Caveat.** If Pocket TTS 18.2M/6.9M shows no identity movement on your harness, 8–12M cloning is unsupported by current public evidence; prefer an larger-baseline-class package or reframe around fixed voices/voice design plus an optional larger cloning model.

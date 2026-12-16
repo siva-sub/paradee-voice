@@ -37,7 +37,7 @@ evidence paths are relative to `paradee_voice/`.
   from scratch; checkpoint private.
 - **[PHASE6_POCKET_TTS.md](PHASE6_POCKET_TTS.md)** — working real-speaker
   cloning path via Kyutai Pocket TTS small models on our harness; user's voice
-  partially cloned (private; 18m + 15 s ref ≈.563 normalized).
+  partially cloned (private; larger-baseline + 15 s ref ≈.563 normalized).
 - **[LITERATURE_REVIEW_REAL_CLONING.md](LITERATURE_REVIEW_REAL_CLONING.md)** —
   what makes small zero-shot cloning work, datasets, ranked next steps.
 - **[PHASE5_LCV.md](PHASE5_LCV.md)** — LibriVox Character Voices assessment,

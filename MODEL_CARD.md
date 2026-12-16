@@ -11,76 +11,7 @@
 > comparison is public in [`samples/user_voice/`](samples/user_voice/). Details,
 > metrics and negative results below and in [`docs/`](docs/).
 >
-> **Latest (16 Dec 2026): on-device voice encoding + local cloning.** `scripts/ondevice_voice.py` records → gate → encodes a voice state on your own device (~1–1.6 MB) → clones locally, offline (7m-LCV, 64 MB; CPU RTF 0.12; encode 1.8–5.7 s). Gate rejects short/echoey refs; auto-window picks 10–20 s. Clean long-ref demo: UTMOS 4.40/3.64, ECAPA .567/WavLM .985; private user 15 s clone: ECAPA .336, UTMOS 3.99/3.42. See [`samples/ondevice_voice/`](samples/ondevice_voice/) and [`docs/ONDEVICE_VOICE.md`](docs/ONDEVICE_VOICE.md). Per-voice adaptation (5–30 min, desktop GPU) recipe in the guide; no audio leaves the device.<br><br>
-> **Echo on cloning page traced to Breeze reference audio.**
-> Breeze short target refs UTMOS22 1.99–3.61 and direction refs 1.66–3.77 were
-> reverberant; Pocket clones inherited the echo. v3 was 4.07–4.45; clean user
-> 15 s clone 4.187. Echoey refs removed from the public clean gallery
-> ([`samples/compact_clone_clean/`](samples/compact_clone_clean/)); old
-> `samples/compact_clone/` is withdrawn. Target adaptation used those echoey
-> refs and must be re-run with a UTMOS22≥3.8/UTMOSv2≥2.6/ASR gate. Report:
-> [`docs/ECHO_REGRESSION_AND_REFERENCE_QUALITY.md`](docs/ECHO_REGRESSION_AND_REFERENCE_QUALITY.md).
-> The clean gallery uses Breeze long refs (UTMOS 3.74–4.40), official 18m long
-> clones (4.13–4.41), our 7m-LCV newsreader long clone (4.40/3.64), and the user
-> 15 s demo; identity/mechanics/levers remain in
-> [`docs/COMPACT_CLONING_AND_DIRECTION.md`](docs/COMPACT_CLONING_AND_DIRECTION.md)
-> and [`docs/LITERATURE_COMPACT_CLONING_AND_DESIGN.md`](docs/LITERATURE_COMPACT_CLONING_AND_DESIGN.md).<br><br>
-> **Target-voice cloning + mechanics:** Our own
-> **Pocket 7m-LCV** clones Breeze target references (old storyteller ECAPA .51,
-> newsreader .46; official 18m .62/.48; unseen designed voices .39–.60), while
-> the 8M style-vector base stays .00–.17. Longer 10–14 s references help some
-> weak targets (SG .16→.25; 18m warm .25→.32); target-adapted 7m (LCV 628 + 29
-> Breeze clips) was mixed/negative (SG .16→.24, news .46→.43, haughty .19→.16).
-> Direction via reference clips transfers partially; no WORLD/PSOLA. The report
-> explains the mechanics (in-context latents vs 32+16-d bottleneck) and levers
-> for improving ours (per-voice 5–30 min adaptation, 200 h+ data, identity
-> reward, longer refs, compact 2m/7m no-encoder packaging, caption→reference
-> design generator) — **absence of an existing small joint system is a research
-> gap, not proof of impossibility**. See [`samples/compact_clone/`](samples/compact_clone/),
-> [`docs/COMPACT_CLONING_AND_DIRECTION.md`](docs/COMPACT_CLONING_AND_DIRECTION.md),
-> [`docs/LITERATURE_COMPACT_CLONING_AND_DESIGN.md`](docs/LITERATURE_COMPACT_CLONING_AND_DESIGN.md).<br><br>
-> v2 intonation was WITHDRAWN (echo/breakdown) and replaced by the clean v3 fix.**
-> Root cause: phase-vocoder time-stretch + WORLD F0 resynthesis (UTMOS22 collapsed to
-> 1.2–1.8 vs base 4.0–4.45; even safer WORLD/Praat PSOLA degraded UTMOSv2 to 1.9–2.6).
-> **v3** removes time-stretch and all F0 resynthesis: base TTS speed + voice choice +
-> rate/energy/whisper + energy-only text emphasis; base intonation preserved.
-> UTMOS22 within ±0.18 of base and ASR clean on 12 held-out cases; no F0-contour changes.
-> Samples: [`samples/compact_control_v3/`](samples/compact_control_v3/); report:
-> [`docs/COMPACT_INTONATION_V3.md`](docs/COMPACT_INTONATION_V3.md); literature:
-> [`docs/LITERATURE_PROSODY_EDITING_ARTIFACTS.md`](docs/LITERATURE_PROSODY_EDITING_ARTIFACTS.md);
-> withdrawn v2 archived in [`samples/compact_control_v2/`](samples/compact_control_v2/).
-> Still reference-only: Breeze (3.5B) / OmniVoice (0.6B); **no new-language compact TTS
-> yet** (Mandarin/Cantonese/Singlish planned).<br><br>
-> A compact **voice direction/design controller**
-> (0.54M, trained from scratch) is paired with our 8M base = **8.43M params /
-> 10.56 MB**; Breeze TTS 2 (3.5B) and OmniVoice (0.6B) are **reference-only** and
-> not shipped. **Breeze TTS 2 voice design/direction reference samples** and a
-> **multilingual status gallery** (our 8M models for en/ta/nan/ms; references for
-> zh/yue/Singlish) are published. From-scratch Mandarin/Cantonese/Singlish TTS
-> is planned, not done. See [`docs/COMPACT_VOICE_CONTROL.md`](docs/COMPACT_VOICE_CONTROL.md),
-> [`docs/MULTILINGUAL_TRAINING_PLAN.md`](docs/MULTILINGUAL_TRAINING_PLAN.md),
-> [`samples/compact_control/`](samples/compact_control/),
-> [`samples/breeze_tts/`](samples/breeze_tts/), [`samples/multilingual/`](samples/multilingual/).
-
-Paradee Voice explores how far an **8M-parameter, fully-offline** extension of
-[Paradee-8M](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3) can go
-toward reference-conditioned voice cloning, natural-language voice design,
-voice direction, emotion and paralinguistic events. This repository is the
-Phase-1→4 research preview: a reproduced baseline, a working continuous
-conditioning prototype, an ONNX runtime, honest evaluations on synthetic and
-real speakers, and a documented list of what failed.
-
-- 🤗 Model checkpoint: **https://huggingface.co/sivasub987/paradee-voice**
-- 💻 Code & docs: **https://github.com/siva-sub/paradee-voice**
-- 🎧 Static sample gallery: **https://huggingface.co/spaces/sivasub987/paradee-voice-demo**
-- 🎙️ Working real-voice cloning demo (external Pocket TTS): [`samples/pocket_tts/`](samples/pocket_tts/)
-- 🎧 Working samples: [`samples/`](samples/) (synthetic, CC0, and consented own-voice comparisons; see below)
-- 🎛️ Compact direction/design prototype: [`samples/compact_control/`](samples/compact_control/)
-- 🎨 Breeze TTS 2 design/direction reference: [`samples/breeze_tts/`](samples/breeze_tts/)
-- 🌏 Multilingual status: [`samples/multilingual/`](samples/multilingual/)
-- 📊 Evidence: [`results/evidence/`](results/evidence/) and [`docs/`](docs/)
-- 📄 Model card: [`MODEL_CARD.md`](MODEL_CARD.md)
-
+> **Latest (16 Dec 2026): our 7m model published; 100M benchmark; fastdec/codec checks; train-more running.** Our Pocket 7m-LCV is published at [`sivasub987/paradee-voice-pocket-7m`](https://huggingface.co/sivasub987/paradee-voice-pocket-7m) (16.6M total incl. Mimi 12.37M; 64 MB; CC-BY-4.0; on-device tool; echo gate). Benchmark vs **100M Pocket TTS** on the same harness: 100M is better than our 7m (LCV ECAPA .552 vs .457; real .660 vs .547; UTMOS22 real 4.37 vs 4.30) — train-more (LCV + LibriTTS-R 7.1 h, 2000 steps) is running. open-Supertonic 2 (115M OpenRAIL): UTMOS 4.47/3.55 but weaker speaker identity on our probes (.288 real ECAPA); fastdec-7m (2.05M decoder): compatible but hurts identity and UTMOS (not default); codecs checked: Mimi 12.37M CC-BY vs MOSS Nano 22M Apache, WideCodec 3.7 GB Apache, BiCodec NC-SA 0.5B, Supertonic 115M OpenRAIL. Details: [`docs/BENCHMARK_100M.md`](docs/BENCHMARK_100M.md), [`docs/CODEC_OPTIONS.md`](docs/CODEC_OPTIONS.md), [`docs/ONDEVICE_VOICE.md`](docs/ONDEVICE_VOICE.md), [`samples/ondevice_voice/`](samples/ondevice_voice/), [`samples/compact_clone_clean/`](samples/compact_clone_clean/).<br><br>
 ## On-device voice encoding + local cloning (16 Dec 2026)
 
 - **Tool:** `scripts/ondevice_voice.py` (`gate`, `encode`, `speak`, `list`,
@@ -112,11 +43,11 @@ real speakers, and a documented list of what failed.
 - **Working compact cloner:** our Pocket 7m-LCV (6.9M flow-LM+decoder; 16.6M
   total incl. Mimi; 64 MB fp32) clones in-context. Breeze targets ECAPA/WavLM:
   old storyteller .51/.97, newsreader .46/.94, warm .23/.84, haughty .19/.97,
-  SG .16/.85; official 18m .62/.48/.25/.26/.13. v3 base .00–.17. Unseen designed
-  voices: 7m-LCV .39–.60 (haughty .21); 18m .29–.64.
+  SG .16/.85; larger Pocket baseline .62/.48/.25/.26/.13. v3 base .00–.17. Unseen designed
+  voices: 7m-LCV .39–.60 (haughty .21); larger baseline .29–.64.
 - **Longer references:** Breeze voice-clone long refs (10–14 s) of the same
-  target; short→long clone target ECAPA: ours SG .16→.25, news .46→.49; 18m warm
-  .25→.32, news .48→.54; old 18m .62→.53; haughty worse (.19→.14) where long-ref
+  target; short→long clone target ECAPA: ours SG .16→.25, news .46→.49; larger baseline warm
+  .25→.32, news .48→.54; old larger baseline .62→.53; haughty worse (.19→.14) where long-ref
   drift was .49. Reference quality/identity drift matters; user voice 7.45→15.15 s
   earlier .415→.563.
 - **Target adaptation (real training, mixed/negative):** 7m from official on
@@ -131,7 +62,7 @@ real speakers, and a documented list of what failed.
   drift .28–.72). Keep neutral voice ref + style ref/controller; no WORLD/PSOLA.
 - **Mechanics / path:** Pocket has no speaker-encoder bottleneck; reference→12.5
   Hz latents→KV state→causal backbone+flow head→Mimi. Levers: reference
-  length/quality, target data, capacity (18m>7m), identity/prompt-consistency
+  length/quality, target data, capacity (larger baseline>7m), identity/prompt-consistency
   objective, reference/style separation, compact packaging (7m no-encoder+states,
   2m int8 ~12 MB), caption→reference design generator. **Not “no one has done it
   → impossible”; it is an engineering gap with measurable levers.**
@@ -139,7 +70,7 @@ real speakers, and a documented list of what failed.
   [`docs/COMPACT_CLONING_AND_DIRECTION.md`](docs/COMPACT_CLONING_AND_DIRECTION.md),
   [`docs/LITERATURE_COMPACT_CLONING_AND_DESIGN.md`](docs/LITERATURE_COMPACT_CLONING_AND_DESIGN.md);
   target-adapted weights private (`local_pocket_weights/targets_s250/`).
-- **Compactness:** 2m 11.7M/45 MB; 7m 16.6M/64 MB; 18m 27.9M/107 MB. 7m-LCV is
+- **Compactness:** 2m 11.7M/45 MB; 7m 16.6M/64 MB; larger baseline 27.9M/107 MB. 7m-LCV is
   the current compact clone; ≤12 MB needs 2m int8 or 7m no-encoder+states.
 
 ## v3 clean fix — echo/breakdown removed (16 Dec 2026)
@@ -253,13 +184,13 @@ the reference + clone comparison to be public so others can hear it:
 - **Side-by-side page:** [`samples/user_voice/comparison.html`](samples/user_voice/comparison.html) (audio players; also in the HF Space gallery)
 - **Reference 7.45 s:** [`samples/user_voice/reference_7p45s.wav`](samples/user_voice/reference_7p45s.wav) · **15.15 s:** [`samples/user_voice/reference_15p15s_concat.wav`](samples/user_voice/reference_15p15s_concat.wav)
 - **Our own fine-tuned 7m-LCV, same words:** [`samples/user_voice/our_7m_lcv_samewords.wav`](samples/user_voice/our_7m_lcv_samewords.wav)
-- **Best private clone (external Pocket TTS 18m + 15.15 s ref), same words:** [`samples/user_voice/official_18m_15p15s_samewords.wav`](samples/user_voice/official_18m_15p15s_samewords.wav)
+- **Best private clone (external Pocket TTS larger baseline + 15.15 s ref), same words:** [`samples/user_voice/official_larger baseline_15p15s_samewords.wav`](samples/user_voice/official_larger baseline_15p15s_samewords.wav)
 - **Reference → our clone in one file:** [`samples/user_voice/05_samewords_ref_then_our_7m_lcv.wav`](samples/user_voice/05_samewords_ref_then_our_7m_lcv.wav)
 
 The reference was transcribed with Whisper large-v3 and clones are generated
 from that exact transcript, so words/timing/timbre can be compared directly.
 Metrics (held-out sentences): our 7m-LCV ECAPA .277 / normalized .406, WER
-5.14%, UTMOS22 4.187; official 18m + 15 s ref ECAPA .366 / ≈.563, WER 5.14%,
+5.14%, UTMOS22 4.187; larger Pocket baseline + 15 s ref ECAPA .366 / ≈.563, WER 5.14%,
 UTMOS22 4.042; anchor .612 — partial, not identity-grade.
 
 **Consent/terms:** the project owner's own voice, published at their explicit
@@ -280,11 +211,11 @@ checkpoint** (a fine-tune, not from scratch):
 | Phase-2 base (8M ONNX) | .095 / .015 | .133 / .002 | −.038 / −.152 | 1.38% / 4.335 | 1.14% / 4.418 | 0.86% / 4.361 |
 | Official Pocket TTS 7m | .459 / .531 | .548 / .821 | .282 / .415 | 5.75% / 4.181 | 4.29% / 4.312 | 5.43% / 4.215 |
 | **Ours 7m-LCV (step 250)** | **.451 / .521** | **.520 / .768** | **.277 / .406** | **5.98% / 4.124** | **4.00% / 4.222** | **5.14% / 4.187** |
-| Official Pocket TTS 18m | .487 / .570 | .561 / .852 | .336 / .510 | 6.32% / 4.197 | 5.43% / 4.315 | 5.14% / 4.042 |
+| Official Pocket TTS larger baseline | .487 / .570 | .561 / .852 | .336 / .510 | 6.32% / 4.197 | 5.43% / 4.315 | 5.14% / 4.042 |
 
 Our checkpoint **clones real speakers** and matches official 7m within noise
 (slightly lower identity, small real-speaker WER gains), but does **not** beat
-the official small models; official 18m remains best identity (user .510, ≈.563
+the official small models; larger Pocket baseline remains best identity (user .510, ≈.563
 with 15 s ref). It is a fine-tune from pretrained Pocket TTS, not from scratch;
 from-scratch needs ~400k steps on ~2000 h. Weights are **private/experimental**
 (derivative of gated CC-BY-4.0 weights, not redistributed); configs, logs,
@@ -303,19 +234,19 @@ evidence; benchmarked on our exact harness, they clone real speakers:
 | Our Phase-2 base (8M ONNX) | 8.46M / 9.39 MB int8 | .095 / .015 | .133 / .002 | −.038 / −.152 | 1.38% / 4.335 |
 | Pocket TTS 2m (external) | 11.7M total / 45 MB | .349 / .377 | .468 / .665 | .135 / .154 | 7.36% / 3.601 |
 | Pocket TTS 7m (external) | 16.6M total / 64 MB | .459 / .531 | .548 / .821 | .282 / .415 | 5.75% / 4.181 |
-| Pocket TTS 18m (external) | 27.9M total / 107 MB | .487 / **.570** | .561 / **.852** | .336 / **.510** | 6.32% / 4.197 |
+| Pocket TTS larger baseline (external) | 27.9M total / 107 MB | .487 / **.570** | .561 / **.852** | .336 / **.510** | 6.32% / 4.197 |
 
 - **Working demo:** [`samples/pocket_tts/`](samples/pocket_tts/) — a **CC0
   LibriVox character voice** reference ("Mrs Jones", *Silver Box*, reader Beth
-  Thomas; research character demo, not an impersonation) + 2m/7m/18m clones;
+  Thomas; research character demo, not an impersonation) + 2m/7m/larger baseline clones;
   `python run_pocket_demo.py --reference ... --text ...`.
-- The user's own voice is **partially cloned** for the first time: 18m + 15.15 s
+- The user's own voice is **partially cloned** for the first time: larger baseline + 15.15 s
   reference ECAPA .366 (≈.563 normalized; anchor .612), WER 5.14%, UTMOS22
   4.042. The consented reference clips and comparison clones are public in
   [`samples/user_voice/`](samples/user_voice/); the full raw recording remains
   private.
-- Quality trade-off: 7m/18m give WER 4.3–6.3% and UTMOS22 4.0–4.3 (base:
-  1.4%/4.34). 7m is the best quality/size balance; 18m the best identity.
+- Quality trade-off: 7m/larger baseline give WER 4.3–6.3% and UTMOS22 4.0–4.3 (base:
+  1.4%/4.34). 7m is the best quality/size balance; larger baseline the best identity.
 - Pocket TTS is **external**: MIT code, CC-BY-4.0 gated weights, official
   weights **not redistributed**, PyTorch CPU, 45–107 MB fp32; not our 8M ONNX
   package. Full report: [`docs/PHASE6_POCKET_TTS.md`](docs/PHASE6_POCKET_TTS.md).
@@ -350,7 +281,7 @@ checkpoint is shipped. Full report: [`docs/PHASE5_LCV.md`](docs/PHASE5_LCV.md).
   UTMOS22 4.365) — which is exactly why ASR/UTMOS are not cloning gates.
 - **Our 8M package did not clone the private test voice.** The consented
   own-voice recording scored ECAPA −.034…+.014 with the base package. It is
-  partially cloned by the external Pocket TTS path (18m + 15.15 s ref ≈.563
+  partially cloned by the external Pocket TTS path (larger baseline + 15.15 s ref ≈.563
   normalized; 7m ≈.493) and by our fine-tuned 7m-LCV (normalized .406). The
   reference clips and comparison clones are published with consent in
   [`samples/user_voice/`](samples/user_voice/); the full raw recording remains

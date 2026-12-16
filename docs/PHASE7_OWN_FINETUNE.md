@@ -43,7 +43,7 @@ and [LITERATURE_REVIEW_REAL_CLONING.md](LITERATURE_REVIEW_REAL_CLONING.md).
 | Phase-2 base (our 8M ONNX, no cloning) | .095 / .015 | .429 | .133 / .002 | .587 | −.038 / −.152 | 1.38% / 4.335 | 1.14% / 4.418 | 0.86% / 4.361 |
 | Official Pocket TTS 7m | .459 / .531 | .873 | .548 / .821 | .989 | .282 / .415 | 5.75% / 4.181 | 4.29% / 4.312 | 5.43% / 4.215 |
 | **Ours 7m-LCV (step 250)** | **.451 / .521** | **.887** | **.520 / .768** | **.985** | **.277 / .406** | **5.98% / 4.124** | **4.00% / 4.222** | **5.14% / 4.187** |
-| Official Pocket TTS 18m | .487 / .570 | .900 | .561 / .852 | 1.024 | .336 / .510 | 6.32% / 4.197 | 5.43% / 4.315 | 5.14% / 4.042 |
+| Official Pocket TTS larger-baseline | .487 / .570 | .900 | .561 / .852 | 1.024 | .336 / .510 | 6.32% / 4.197 | 5.43% / 4.315 | 5.14% / 4.042 |
 
 - Our checkpoint **does clone**: LCV ECAPA .451 (normalized .521 vs base .015),
   real macro .520 (normalized .768 vs base .002), user .277 (normalized .406 vs
@@ -53,7 +53,7 @@ and [LITERATURE_REVIEW_REAL_CLONING.md](LITERATURE_REVIEW_REAL_CLONING.md).
   improvements on real speakers (2086 4.00% vs 4.29%; user 5.14% vs 5.43%) with
   slightly lower UTMOS (2086 4.222 vs 4.312; LCV 4.124 vs 4.181).
 - Fine-tuning on 2.32 h LCV did not improve the base model; it mostly adapted
-  toward LCV character speech. Official 18m remains the best identity model
+  toward LCV character speech. Larger Pocket baseline (historical) remains the best identity model
   (user .336 / ≈.563 with 15 s ref) and is still the recommended cloning model.
 - User's own voice with our checkpoint: ECAPA .277 (normalized .406), WavLM
   .838, WER 5.14%, UTMOS22 4.187 — private clips in
@@ -67,7 +67,7 @@ and [LITERATURE_REVIEW_REAL_CLONING.md](LITERATURE_REVIEW_REAL_CLONING.md).
   on one H100, ~10.7 h on 8×H100 for 400k steps; our one-L4 run would take
   days). A from-scratch 7m on LCV's 2.32 h would not produce intelligible
   speech.
-- We did **not** fine-tune 18m or 2m; 18m is the best identity model but larger
+- We did **not** fine-tune larger-baseline or 2m; larger-baseline is the best identity model but larger
   (107 MB fp32). Our 7m-LCV is 64 MB fp32 and 16.6M total params — still not
   the 8–12M/≤15 MB ONNX target.
 - Checkpoint is **not published**: it is a derivative of gated CC-BY-4.0
@@ -85,7 +85,7 @@ and [LITERATURE_REVIEW_REAL_CLONING.md](LITERATURE_REVIEW_REAL_CLONING.md).
 2. Or train from scratch / distill to an 8–12M ONNX architecture; the current
    winning recipe is in-context continuous-latent flow matching, not our 32+16-d
    style/source-filter model.
-3. Fine-tune 18m for best identity, or 2m for the smallest (~11.7M total) model;
+3. Fine-tune larger-baseline for best identity, or 2m for the smallest (~11.7M total) model;
    evaluate quantization/ONNX export for ≤15 MB.
 4. License review before releasing any Pocket TTS derivative weights.
 

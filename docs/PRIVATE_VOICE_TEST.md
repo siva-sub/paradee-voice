@@ -136,19 +136,19 @@ TTS small models (in-context reference prompt, no fine-tuning; private test only
 | Phase-2 base (private before) | 7.45 s | −.038 | −.152 | .579 / .309 | 0.86% | 4.361 |
 | Pocket TTS 2m | 7.45 s | .135 | .154 | .757 / .647 | 8.00% | 3.708 |
 | Pocket TTS 7m | 7.45 s | .282 | .415 | .812 / .752 | 5.43% | 4.215 |
-| Pocket TTS 18m | 7.45 s | .336 | **.510** | .899 / .918 | 5.14% | 4.042 |
+| Pocket TTS larger-baseline | 7.45 s | .336 | **.510** | .899 / .918 | 5.14% | 4.042 |
 | Pocket TTS 7m | 15.15 s concat | .326 | ≈**.493** | .896 / — | — | — |
-| Pocket TTS 18m | 15.15 s concat | .366 | ≈**.563** | .945 / — | — | — |
+| Pocket TTS larger-baseline | 15.15 s concat | .366 | ≈**.563** | .945 / — | — | — |
 
 Anchor same = .612 (ECAPA); user real-diff floor .048. A 10–20 s clean reference
-helps; 18m + 15.15 s (`ref_main + ref_alt`) is the best private clone so far.
+helps; larger-baseline + 15.15 s (`ref_main + ref_alt`) is the best private clone so far.
 It is still **partial** (anchor .612; normalized ≈.563), not identity-grade,
 and quality is lower (WER 5.1%, UTMOS22 4.04 vs base 0.86%/4.36). No per-speaker
 fine-tuning or inference-time optimisation was used.
 
 Private listening clips (NOT published; keep local/private, delete on request):
-`samples/private_voice/pocket_18m/`, `pocket_7m/`, `pocket_2m/` (7.45 s ref)
-and `pocket_18m_15sref/`, `pocket_7m_15sref/` (15.15 s concat ref); generated
+`samples/private_voice/pocket_larger-baseline/`, `pocket_7m/`, `pocket_2m/` (7.45 s ref)
+and `pocket_larger-baseline_15sref/`, `pocket_7m_15sref/` (15.15 s concat ref); generated
 with `scripts/gen_pocket_eval.py` and the concat test. Public demo uses a **CC0
 LibriVox reference** (`samples/pocket_tts/`), not the user's voice.
 
@@ -158,7 +158,7 @@ Fine-tuning official Pocket TTS 7m on LCV train readers (628 voices / 2.32 h;
 no user voice) produced our own checkpoint with user ECAPA **.277** / normalized
 **.406**, WavLM .838, WER **5.14%**, UTMOS22 **4.187** — essentially matching
 official 7m (.282/.415; WER 5.43%; UTMOS 4.215) and better WER, not better
-identity. Official 18m + 15.15 s reference remains the best private clone
+identity. Larger Pocket baseline (historical) + 15.15 s reference remains the best private clone
 (ECAPA .366, ≈.563 normalized; WER 5.14%, UTMOS 4.042). Private clips:
 `samples/private_voice/ours7m_s250/` (not published); checkpoint private.
 

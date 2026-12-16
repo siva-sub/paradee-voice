@@ -14,10 +14,8 @@ resynthesis, fixed in v3).
 | Breeze short target refs (5) | 1.99–3.61 (SG 1.99, old 2.78, warm 3.15, haughty 3.24, news 3.61) | 2.26–3.51 | **Reject (echoey)** |
 | Breeze direction refs (12) | 1.66–3.77 | 1.62–3.89 | **Removed** |
 | Our 7m-LCV short-ref clones | 3.81–4.46 | 1.77–3.32 | Archived (inherit echo) |
-| Official 18m short-ref clones | 3.20–4.41 | 1.58–3.42 | Archived (inherit echo) |
 | Breeze long refs (10–14 s) | 3.74–4.40 | 2.94–3.87 | Clean refs |
 | Our 7m-LCV long-ref clones | 3.48–4.40 | 2.64–3.64 | Gate: news 4.40/3.64 clean |
-| Official 18m long-ref clones | 4.13–4.41 | 2.59–3.40 | Clean demo |
 | v3 clean 8M outputs | 4.07–4.45 | 2.95–3.56 | Clean (no echo) |
 | Clean user voice 15 s + our 7m-LCV | 4.187 UTMOS22 (Phase 7) | — | Cleanest own-model demo |
 
@@ -49,7 +47,7 @@ drift in identity, so they are poor (and echoey) training/cloning references.
    UTMOS22 ≥ ~3.8, UTMOSv2 ≥ ~2.6, ASR content check, and HNR/echo check where
    available. Reject echoey refs; do not paper over them with DSP.
 2. **Use clean, longer, neutral references.** Breeze long refs (10–14 s) were
-   cleaner than short ones (3.74–4.40); official 18m long-ref clones were
+   cleaner than short ones (3.74–4.40); official larger baseline long-ref clones were
    4.13–4.41; our 7m-LCV newsreader long-ref clone 4.40/3.64. For our own model,
    the user's clean 15 s reference is the cleanest demo (ECAPA .277/.406,
    UTMOS22 4.187, WER 5.14%).
@@ -70,7 +68,7 @@ drift in identity, so they are poor (and echoey) training/cloning references.
 - 8M style-vector base still cannot clone (target ECAPA .00–.17).
 - In-context Pocket 7m-LCV clones clean references (user .277 ECAPA, old
   storyteller .51, newsreader .46 on short refs; long-ref newsreader .57 to long
-  ref); official 18m best identity.
+  ref).
 - The target-match ceiling on Breeze design voices was measured with echoey
   references and should be re-measured with clean refs / longer dry refs.
 - Design-then-clone still works mechanically, but design references must pass
@@ -84,7 +82,7 @@ drift in identity, so they are poor (and echoey) training/cloning references.
 Clean target adaptation: 7m from official on LCV 628 + **5 quality-gated long
 clean refs** (no short Breeze/direction refs); 1000 steps; best valid step 500
 (1.1203). Clone-vs-long-ref ECAPA mean: clean s500 **.508** vs old 7m .493 /
-official 18m .506; haughty .461→.575; warm .420→.407; output UTMOS: news 4.37/3.63,
+506; haughty .461→.575; warm .420→.407; output UTMOS: news 4.37/3.63,
 SG 4.46/2.98, old 4.30/2.73, haughty 3.89/3.07, warm 3.75/2.54 (**warm below
 output gate — flag/filter**). No echoey refs; clean data and clean long refs; echo
 is not reintroduced. Use UTMOS22≥3.8 / UTMOSv2≥2.6 on **outputs** as well, not

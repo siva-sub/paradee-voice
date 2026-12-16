@@ -1,0 +1,705 @@
+{
+  "args": {
+    "lcv_dir": "/data/runs/eval_supertonic/lcv",
+    "real_dir": "",
+    "real_speakers": "3752,2803,2086,2035,5895,1988,251,6345,siva",
+    "out": "/data/runs/identity_supertonic",
+    "lcv_limit": 30,
+    "n_targets": 5,
+    "real_targets": 20,
+    "selection": "/data/runs/lcv/selection.json",
+    "corpus": "/data/corpus/lcv_real"
+  },
+  "lcv": {
+    "per_voice": {
+      "ETArNX9E6RZ2BtJ-GVeCB": {
+        "reader": "Cheryl Michele",
+        "gender": "female",
+        "age": "child",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.20420148833593893,
+          "gen_diff": 0.13246841181390498,
+          "anchor_same": 0.7736033829475372,
+          "real_diff": 0.11888472715123193,
+          "normalized": 0.13031056993624232
+        },
+        "wavlm": {
+          "gen_same": 0.8707999939227026,
+          "gen_diff": 0.649561387890607,
+          "anchor_same": 0.9794453535574925,
+          "real_diff": 0.6951537099266091,
+          "normalized": 0.6178383639870466
+        }
+      },
+      "lsIBNBV1Y8dj5eOFs3Pnb": {
+        "reader": "Mozartjr",
+        "gender": "male",
+        "age": "young",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.040431216995652754,
+          "gen_diff": 0.061825819221259536,
+          "anchor_same": 0.8201345490650969,
+          "real_diff": 0.09057595180470013,
+          "normalized": -0.06873297771741498
+        },
+        "wavlm": {
+          "gen_same": 0.8626370888236126,
+          "gen_diff": 0.6736273263828559,
+          "anchor_same": 0.9761062722626558,
+          "real_diff": 0.674569791304639,
+          "normalized": 0.6236966648992576
+        }
+      },
+      "3V99y7KU7krubMVk89CJm": {
+        "reader": "Spoken4",
+        "gender": "male",
+        "age": "old",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.2525889046137207,
+          "gen_diff": 0.046391681886729826,
+          "anchor_same": 0.8289784843919459,
+          "real_diff": 0.09273526868426026,
+          "normalized": 0.21712069125935138
+        },
+        "wavlm": {
+          "gen_same": 0.9229541029890467,
+          "gen_diff": 0.5432982283130918,
+          "anchor_same": 0.9696488288379901,
+          "real_diff": 0.5139975344414355,
+          "normalized": 0.8975209191257013
+        }
+      },
+      "lTASFv6R16eA197ZHOQSX": {
+        "reader": "E.Lee",
+        "gender": "male",
+        "age": "old",
+        "delivery": "read",
+        "ecapa": {
+          "gen_same": 0.14953877658942977,
+          "gen_diff": 0.05727779778734494,
+          "anchor_same": 0.848385051394606,
+          "real_diff": 0.0824701337262952,
+          "normalized": 0.08756670136065883
+        },
+        "wavlm": {
+          "gen_same": 0.8254868127359585,
+          "gen_diff": 0.591396925431873,
+          "anchor_same": 0.9746904719883729,
+          "real_diff": 0.5830515678586584,
+          "normalized": 0.6190274825123177
+        }
+      },
+      "ix7Ucvwpv97yliMIRhVsh": {
+        "reader": "E.Lee",
+        "gender": "female",
+        "age": "young",
+        "delivery": "read",
+        "ecapa": {
+          "gen_same": 0.26934985896206415,
+          "gen_diff": 0.11832431666174181,
+          "anchor_same": 0.6970706452108794,
+          "real_diff": 0.05518896061351252,
+          "normalized": 0.3336454419678423
+        },
+        "wavlm": {
+          "gen_same": 0.9614300234582283,
+          "gen_diff": 0.5599369861183789,
+          "anchor_same": 0.9708689407881843,
+          "real_diff": 0.5898474966041013,
+          "normalized": 0.97522733307001
+        }
+      },
+      "T43z_hZCo2xv-t59VeWbG": {
+        "reader": "Chris Pyle",
+        "gender": "female",
+        "age": "adult",
+        "delivery": "read",
+        "ecapa": {
+          "gen_same": 0.2192705692689275,
+          "gen_diff": 0.04082906846429931,
+          "anchor_same": 0.8593529530125041,
+          "real_diff": 0.09549516440903674,
+          "normalized": 0.16203985441607485
+        },
+        "wavlm": {
+          "gen_same": 0.9062264083572711,
+          "gen_diff": 0.6639224934306722,
+          "anchor_same": 0.9761857292645316,
+          "real_diff": 0.6888574014566502,
+          "normalized": 0.7565178433988661
+        }
+      },
+      "DjCvbrA3DZAlTSPUA0iSp": {
+        "reader": "Jc Guan",
+        "gender": "female",
+        "age": "young",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.21843971956015693,
+          "gen_diff": 0.09216377379306309,
+          "anchor_same": 0.8171186497806056,
+          "real_diff": 0.09322770032135602,
+          "normalized": 0.17297083121751275
+        },
+        "wavlm": {
+          "gen_same": 0.8897101111361836,
+          "gen_diff": 0.6821826851849342,
+          "anchor_same": 0.9604653324110796,
+          "real_diff": 0.6608976553345526,
+          "normalized": 0.7638088929840686
+        }
+      },
+      "HoOumJl5j7VTSzvyKjBCw": {
+        "reader": "John Fricker",
+        "gender": "male",
+        "age": "adult",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.27777050721688235,
+          "gen_diff": 0.04661982760704073,
+          "anchor_same": 0.7900715056895367,
+          "real_diff": 0.06152587823102825,
+          "normalized": 0.29681686477237074
+        },
+        "wavlm": {
+          "gen_same": 0.8589682052101961,
+          "gen_diff": 0.6465118719341519,
+          "anchor_same": 0.9686897866058992,
+          "real_diff": 0.567593671063581,
+          "normalized": 0.7264456644080195
+        }
+      },
+      "9lgcZpqzGGxp9XT4Zo4os": {
+        "reader": "John Fricker",
+        "gender": "male",
+        "age": "adult",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.001381834220351237,
+          "gen_diff": 0.04079465998554362,
+          "anchor_same": 0.7857910847469761,
+          "real_diff": 0.0707962738615375,
+          "normalized": -0.09708383695152205
+        },
+        "wavlm": {
+          "gen_same": 0.9223206668190584,
+          "gen_diff": 0.6044084045896665,
+          "anchor_same": 0.9723739541839802,
+          "real_diff": 0.5985533987986592,
+          "normalized": 0.8661034374813108
+        }
+      },
+      "uRt_Hbo01pTo5zKxBJ9D3": {
+        "reader": "Natalia",
+        "gender": "female",
+        "age": "child",
+        "delivery": "read",
+        "ecapa": {
+          "gen_same": 0.35073055504393513,
+          "gen_diff": 0.13328931411317424,
+          "anchor_same": 0.7901779069929395,
+          "real_diff": 0.1445043727149885,
+          "normalized": 0.3193969883860377
+        },
+        "wavlm": {
+          "gen_same": 0.9226904214357567,
+          "gen_diff": 0.5953533052699609,
+          "anchor_same": 0.9649888762871748,
+          "real_diff": 0.5526059232339805,
+          "normalized": 0.8974291867831844
+        }
+      },
+      "FhKgYk2uBHrZU0KRrJzU9": {
+        "reader": "Rosalinger",
+        "gender": "female",
+        "age": "adult",
+        "delivery": "read",
+        "ecapa": {
+          "gen_same": 0.27285614303521794,
+          "gen_diff": 0.09596585516435417,
+          "anchor_same": 0.8164727608984998,
+          "real_diff": 0.0971535172718123,
+          "normalized": 0.2442623735151896
+        },
+        "wavlm": {
+          "gen_same": 0.9004076228502005,
+          "gen_diff": 0.6779483927981615,
+          "anchor_same": 0.9817944109429715,
+          "real_diff": 0.7041604379233626,
+          "normalized": 0.7068558029567125
+        }
+      },
+      "zEYsu0ctJcxrMX22MtoRZ": {
+        "reader": "Navin",
+        "gender": "male",
+        "age": "adult",
+        "delivery": "read",
+        "ecapa": {
+          "gen_same": 0.2336355254284129,
+          "gen_diff": 0.11709098725730753,
+          "anchor_same": 0.7851750667570679,
+          "real_diff": 0.1304838645091239,
+          "normalized": 0.15755773189727926
+        },
+        "wavlm": {
+          "gen_same": 0.8591591945926064,
+          "gen_diff": 0.6541035049381582,
+          "anchor_same": 0.9769315910715752,
+          "real_diff": 0.7102302004700034,
+          "normalized": 0.5584110146058054
+        }
+      },
+      "V7vP0RIr_Ye8F8WtpFhc4": {
+        "reader": "Navin",
+        "gender": "male",
+        "age": "child",
+        "delivery": "read",
+        "ecapa": {
+          "gen_same": 0.06944469597023722,
+          "gen_diff": 0.09251611241753058,
+          "anchor_same": 0.7597760589036824,
+          "real_diff": 0.07876578919875712,
+          "normalized": -0.013687155162224842
+        },
+        "wavlm": {
+          "gen_same": 0.7936800593056453,
+          "gen_diff": 0.6277136157913332,
+          "anchor_same": 0.9533890598228343,
+          "real_diff": 0.6047416530796632,
+          "normalized": 0.5419182892852045
+        }
+      },
+      "Xggy6MW9u4nqttdkleosw": {
+        "reader": "Diego T.",
+        "gender": "female",
+        "age": "young",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.21508313705297613,
+          "gen_diff": 0.10058981729954052,
+          "anchor_same": 0.7509671238653326,
+          "real_diff": 0.13351792941180476,
+          "normalized": 0.13210027379396047
+        },
+        "wavlm": {
+          "gen_same": 0.887360504597084,
+          "gen_diff": 0.6587731378568946,
+          "anchor_same": 0.9712430820867105,
+          "real_diff": 0.672934078948635,
+          "normalized": 0.7188064168120313
+        }
+      },
+      "xnvCgsWqi6pNVE6nQKWMR": {
+        "reader": "Paul Andrews",
+        "gender": "male",
+        "age": "old",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.15847261227414156,
+          "gen_diff": 0.05677885182331693,
+          "anchor_same": 0.8552010822173319,
+          "real_diff": 0.07441222453643269,
+          "normalized": 0.10766084442775632
+        },
+        "wavlm": {
+          "gen_same": 0.8899138699086866,
+          "gen_diff": 0.6320510922134687,
+          "anchor_same": 0.9909238954258198,
+          "real_diff": 0.5974299150277965,
+          "normalized": 0.7432996931364476
+        }
+      },
+      "OhogZe_AZSBFqQKiOaO6s": {
+        "reader": "Anjieliu",
+        "gender": "female",
+        "age": "young",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.2796514687923853,
+          "gen_diff": 0.149658196915036,
+          "anchor_same": 0.8471374710178406,
+          "real_diff": 0.0933147426629308,
+          "normalized": 0.247189052704875
+        },
+        "wavlm": {
+          "gen_same": 0.8974035102803445,
+          "gen_diff": 0.5928448273465721,
+          "anchor_same": 0.962016662439851,
+          "real_diff": 0.629352949027465,
+          "normalized": 0.8057703634198032
+        }
+      },
+      "As_wyYyOwN8t-99D4fy99": {
+        "reader": "Peac",
+        "gender": "male",
+        "age": "old",
+        "delivery": "read",
+        "ecapa": {
+          "gen_same": 0.17368113967571658,
+          "gen_diff": 0.05790038240121211,
+          "anchor_same": 0.8305508414573335,
+          "real_diff": 0.0631147728074624,
+          "normalized": 0.14407241382695304
+        },
+        "wavlm": {
+          "gen_same": 0.849528328276248,
+          "gen_diff": 0.5880956466233472,
+          "anchor_same": 0.9802058358684922,
+          "real_diff": 0.5932782045110556,
+          "normalized": 0.6622688663153997
+        }
+      },
+      "tTUWznIWYlcjQNVasHR9s": {
+        "reader": "Patti Cunningham",
+        "gender": "male",
+        "age": "young",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.25861141134141064,
+          "gen_diff": 0.04836527078517822,
+          "anchor_same": 0.8673850590744272,
+          "real_diff": 0.03873982812716332,
+          "normalized": 0.2653386214060529
+        },
+        "wavlm": {
+          "gen_same": 0.7316915085460163,
+          "gen_diff": 0.60822745889791,
+          "anchor_same": 0.9794430155915892,
+          "real_diff": 0.5589306465369133,
+          "normalized": 0.4108341982840468
+        }
+      },
+      "VR6TsqceaWAi24qArgA_H": {
+        "reader": "Patti Cunningham",
+        "gender": "female",
+        "age": "old",
+        "delivery": "read",
+        "ecapa": {
+          "gen_same": 0.20446843305201154,
+          "gen_diff": 0.08465794831346071,
+          "anchor_same": 0.8245601128987574,
+          "real_diff": 0.08056167720415343,
+          "normalized": 0.1665416886692478
+        },
+        "wavlm": {
+          "gen_same": 0.8621532395009297,
+          "gen_diff": 0.6687034054977969,
+          "anchor_same": 0.9487328908249043,
+          "real_diff": 0.6929355855317176,
+          "normalized": 0.6615302447195845
+        }
+      },
+      "FrbHaCpfSy-Hi3CNsVTgq": {
+        "reader": "Laurenburwell",
+        "gender": "female",
+        "age": "young",
+        "delivery": "read",
+        "ecapa": {
+          "gen_same": 0.29820112579295743,
+          "gen_diff": 0.08876601296947167,
+          "anchor_same": 0.8078131474578267,
+          "real_diff": 0.14697086038171314,
+          "normalized": 0.22884471585551863
+        },
+        "wavlm": {
+          "gen_same": 0.9008671836597777,
+          "gen_diff": 0.6632238915364727,
+          "anchor_same": 0.9813762027293533,
+          "real_diff": 0.6669207444606734,
+          "normalized": 0.7439732179786608
+        }
+      },
+      "AhyELOCtjJHOScwX4e0oA": {
+        "reader": "Rashada",
+        "gender": "female",
+        "age": "adult",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.29842932777466313,
+          "gen_diff": 0.09171156600583415,
+          "anchor_same": 0.7298335066085111,
+          "real_diff": 0.09255600788776912,
+          "normalized": 0.32305129288286494
+        },
+        "wavlm": {
+          "gen_same": 0.8919172550689289,
+          "gen_diff": 0.6468270145719431,
+          "anchor_same": 0.9597947757326316,
+          "real_diff": 0.6902905646984706,
+          "normalized": 0.7481392947322116
+        }
+      },
+      "-Jrs-jLUa6wtAe9fQn2B1": {
+        "reader": "Rashada",
+        "gender": "female",
+        "age": "adult",
+        "delivery": "read",
+        "ecapa": {
+          "gen_same": 0.26626767791507144,
+          "gen_diff": 0.09501897686143093,
+          "anchor_same": 0.8166425566631043,
+          "real_diff": 0.08994253590861322,
+          "normalized": 0.2426381408705478
+        },
+        "wavlm": {
+          "gen_same": 0.8680853829957462,
+          "gen_diff": 0.6438733726397085,
+          "anchor_same": 0.9766010529284114,
+          "real_diff": 0.719651614273436,
+          "normalized": 0.5776769527082836
+        }
+      },
+      "v4VqDBUEB8gTuhI5XBpBW": {
+        "reader": "Lex Hankins",
+        "gender": "male",
+        "age": "adult",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.2090954160864127,
+          "gen_diff": 0.06652559443162528,
+          "anchor_same": 0.7082779392785703,
+          "real_diff": 0.07749002569639583,
+          "normalized": 0.20863651245732415
+        },
+        "wavlm": {
+          "gen_same": 0.8627995601508406,
+          "gen_diff": 0.6106990757935682,
+          "anchor_same": 0.9685057626429677,
+          "real_diff": 0.662146193566662,
+          "normalized": 0.6549603369307565
+        }
+      },
+      "z7OpznBopb-ZcUhI8rLNC": {
+        "reader": "Mark F. Smith",
+        "gender": "male",
+        "age": "adult",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.16943471252483314,
+          "gen_diff": 0.05396232485451859,
+          "anchor_same": 0.7059056944279187,
+          "real_diff": 0.07596679122219606,
+          "normalized": 0.14837616922368857
+        },
+        "wavlm": {
+          "gen_same": 0.8417113964601685,
+          "gen_diff": 0.625786679631621,
+          "anchor_same": 0.9323548862162662,
+          "real_diff": 0.5424089825339307,
+          "normalized": 0.7675485525039922
+        }
+      },
+      "qtsv9N7O5QKCmFpzrgIBh": {
+        "reader": "Mark F. Smith",
+        "gender": "male",
+        "age": "old",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.0878145884393096,
+          "gen_diff": 0.03924181719453541,
+          "anchor_same": 0.7993439248439895,
+          "real_diff": 0.08402602684056519,
+          "normalized": 0.005296332734465249
+        },
+        "wavlm": {
+          "gen_same": 0.8963683409862748,
+          "gen_diff": 0.5210749634890729,
+          "anchor_same": 0.9712225821200258,
+          "real_diff": 0.573284606284073,
+          "normalized": 0.8118947029961043
+        }
+      },
+      "R6NsJMFO5d9oWtz1By54a": {
+        "reader": "Patricia Silveira",
+        "gender": "male",
+        "age": "young",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.3117862088388625,
+          "gen_diff": 0.10555186212776312,
+          "anchor_same": 0.6568761536256933,
+          "real_diff": 0.08453702427826333,
+          "normalized": 0.3970533778106423
+        },
+        "wavlm": {
+          "gen_same": 0.9538615143863227,
+          "gen_diff": 0.6479841030194557,
+          "anchor_same": 0.9834934380226761,
+          "real_diff": 0.6924669642760309,
+          "normalized": 0.8981813466834305
+        }
+      },
+      "XrZaRb3mF1LVrSX0HciOL": {
+        "reader": "Shreya Sethi",
+        "gender": "female",
+        "age": "child",
+        "delivery": "acted",
+        "ecapa": {
+          "gen_same": 0.03179284796629618,
+          "gen_diff": 0.13476970258130874,
+          "anchor_same": 0.7961310276008605,
+          "real_diff": 0.05970557003410963,
+          "normalized": -0.03790298363671572
+        },
+        "wavlm": {
+          "gen_same": 0.6771333591577392,
+          "gen_diff": 0.6738667105079216,
+          "anchor_same": 0.973941415732724,
+          "real_diff": 0.6123256288085739,
+          "normalized": 0.17921709364629845
+        }
+      },
+      "VaeBhW8QwEjVGgIoXn-P1": {
+        "reader": "Johnny Alexander",
+        "gender": "male",
+        "age": "adult",
+        "delivery": "read",
+        "ecapa": {
+          "gen_same": 0.11208630421285506,
+          "gen_diff": 0.06472010180351635,
+          "anchor_same": 0.8443819961135051,
+          "real_diff": 0.07748227410489059,
+          "normalized": 0.045121975031275054
+        },
+        "wavlm": {
+          "gen_same": 0.4709008569670772,
+          "gen_diff": 0.6466027154518269,
+          "anchor_same": 0.9847405467098561,
+          "real_diff": 0.5284980418795682,
+          "normalized": -0.12624247916996656
+        }
+      }
+    },
+    "macro": {
+      "ecapa": {
+        "gen_same": 0.20123272167788683,
+        "gen_diff": 0.08263485901932296,
+        "anchor_same": 0.7933255620336742,
+        "real_diff": 0.08871949620007515,
+        "normalized": 0.16307866096270907
+      },
+      "wavlm": {
+        "gen_same": 0.8563630900920947,
+        "gen_diff": 0.6285214008268366,
+        "anchor_same": 0.9710776661820365,
+        "real_diff": 0.6277541129236034,
+        "normalized": 0.6717378463283781
+      }
+    },
+    "groups": {
+      "gender": {
+        "female": {
+          "n": 13,
+          "ecapa": {
+            "gen_same": 0.24067248865789242,
+            "normalized": 0.20500678773686143,
+            "anchor_same": 0.7943754803811692
+          },
+          "wavlm": {
+            "gen_same": 0.879706539724684,
+            "normalized": 0.7040608467074433,
+            "anchor_same": 0.9698042096712324
+          }
+        },
+        "male": {
+          "n": 15,
+          "ecapa": {
+            "gen_same": 0.16705159029521524,
+            "normalized": 0.12674095109177705,
+            "anchor_same": 0.7924156327991788
+          },
+          "wavlm": {
+            "gen_same": 0.8361321004105171,
+            "normalized": 0.6437245793331885,
+            "anchor_same": 0.9721813284914003
+          }
+        }
+      },
+      "delivery": {
+        "acted": {
+          "n": 16,
+          "ecapa": {
+            "gen_same": 0.18843658762712462,
+            "normalized": 0.1530126022700909,
+            "anchor_same": 0.7832972899488859
+          },
+          "wavlm": {
+            "gen_same": 0.8660969367777004,
+            "normalized": 0.7021291213769079,
+            "anchor_same": 0.9699793152418974
+          }
+        },
+        "read": {
+          "n": 12,
+          "ecapa": {
+            "gen_same": 0.21829423374556975,
+            "normalized": 0.17650007255286668,
+            "anchor_same": 0.8066965914800589
+          },
+          "wavlm": {
+            "gen_same": 0.8433846278446203,
+            "normalized": 0.6312161462636718,
+            "anchor_same": 0.9725421341022219
+          }
+        }
+      },
+      "age": {
+        "adult": {
+          "n": 10,
+          "ecapa": {
+            "gen_same": 0.20602280176836274,
+            "normalized": 0.17314170781150928,
+            "anchor_same": 0.7841905064196194
+          },
+          "wavlm": {
+            "gen_same": 0.8382496549472094,
+            "normalized": 0.6236416420555992,
+            "anchor_same": 0.9697972496299091
+          }
+        },
+        "child": {
+          "n": 4,
+          "ecapa": {
+            "gen_same": 0.1640423968291019,
+            "normalized": 0.09952935488083486,
+            "anchor_same": 0.7799220941112549
+          },
+          "wavlm": {
+            "gen_same": 0.816075958455461,
+            "normalized": 0.5591007334254334,
+            "anchor_same": 0.9679411763500563
+          }
+        },
+        "old": {
+          "n": 6,
+          "ecapa": {
+            "gen_same": 0.17109407577405497,
+            "normalized": 0.12137644537973878,
+            "anchor_same": 0.8311699162006607
+          },
+          "wavlm": {
+            "gen_same": 0.874400782399524,
+            "normalized": 0.7325903181342591,
+            "anchor_same": 0.9725707508442675
+          }
+        },
+        "young": {
+          "n": 8,
+          "ecapa": {
+            "gen_same": 0.2364442684170582,
+            "normalized": 0.21355116712987365,
+            "anchor_same": 0.7830628498872129
+          },
+          "wavlm": {
+            "gen_same": 0.8856201806109462,
+            "normalized": 0.7425373042664136,
+            "anchor_same": 0.9731266182915125
+          }
+        }
+      }
+    }
+  }
+}

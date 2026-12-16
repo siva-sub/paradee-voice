@@ -17,7 +17,7 @@ because we traced the recent echo to Breeze reference audio, not to our renderer
 - Runs offline: `HF_HUB_OFFLINE=1` by default for the local config; no network
   call, no upload, no transcript required.
 - 7m is the current compact clone. 7m without encoder + precomputed states or
-  2m int8 (~12 MB) are future packaging; 2m/7m/18m totals are 11.7M/16.6M/27.9M.
+  2m int8 (~12 MB) are future packaging; 2m/7m totals are 11.7M/16.6M.
 
 ## 2. Quickstart
 
@@ -107,7 +107,7 @@ No echo (clean references; no post-hoc DSP). User clips/states remain private in
 - **Per-voice adaptation** (5–30 min clean speech, full fine-tune or LoRA) is the
   reliable exact-match lever; it needs a desktop GPU/offline training run, not a
   phone. Recipe: Pocket `training.train` on one speaker; initialize from our
-  7m-LCV or official 7m/18m; 500–2000 steps; keep 1–2 s held-out clips for
+  7m-LCV or official 7m; 500–2000 steps; keep 1–2 s held-out clips for
   identity/WER/UTMOS; gate clean refs; >5 min preferred.
 - **Clean target adaptation (this session):** 7m fine-tuned from official on 628
   LCV train voices + 5 **quality-gated long clean references** (no echoey Breeze
@@ -115,25 +115,25 @@ No echo (clean references; no post-hoc DSP). User clips/states remain private in
   was step 500 (1.1203; step 250 1.1205; step 750 1.1325); step 500 evaluated
   (`local_pocket_weights/clean_s500/`). Clone-vs-long-ref ECAPA:
 
-  | Target | Old 7m-LCV | Clean s250 | **Clean s500** | Official 18m | Clean s500 UTMOS22/v2 |
+  | Target | Old 7m-LCV | Clean s250 | **Clean s500** | Clean s500 UTMOS22/v2 |
   |---|---:|---:|---:|---:|---:|
-  | warm woman | .420 | .432 | .407 | .483 | 3.75 / 2.54 (below output gate) |
-  | SG auntie | .523 | .513 | .496 | .445 | 4.46 / 2.98 |
-  | old storyteller | .495 | .523 | .506 | .496 | 4.30 / 2.73 |
-  | newsreader | .567 | .527 | **.558** | .513 | 4.37 / 3.63 |
-  | haughty | .461 | .446 | **.575** | .592 | 3.89 / 3.07 |
-  | **mean** | .493 | .488 | **.508** | .506 | — |
+  | warm woman | .420 | .432 | .407 | 3.75 / 2.54 (below output gate) |
+  | SG auntie | .523 | .513 | .496 | 4.46 / 2.98 |
+  | old storyteller | .495 | .523 | .506 | 4.30 / 2.73 |
+  | newsreader | .567 | .527 | **.558** | 4.37 / 3.63 |
+  | haughty | .461 | .446 | **.575** | 3.89 / 3.07 |
+  | **mean** | .493 | .488 | **.508** | — |
 
-  Clean adaptation is a **modest positive**: mean .508 vs old 7m .493 and ≈18m
+  Clean adaptation is a **modest positive**: mean .508 vs old 7m .493 and ≈larger baseline
   .506; haughty +.114; newsreader/SG/old near parity; warm lower; no echoey
   references (no short Breeze/direction clips). Warm output is below the
   UTMOS output gate (3.75/2.54) and should be filtered/flagged; weak/expressive
   targets still need per-voice data. This replaces the contaminated target-adapt
   result. Log: `results/pocket_clean_train.log`; samples:
   `samples/ondevice_voice/clean_adapt/`.
-- **General training:** 7m/18m on 200 h+ clean corpora (HiFiTTS-2/LibriTTS-R),
-  identity/prompt-consistency reward, clean 10–20 s refs; 18m for best identity,
-  7m for compact.
+- **General training:** 7m on 200 h+ clean corpora (HiFiTTS-2/LibriTTS-R),
+  identity/prompt-consistency reward, clean 10–20 s refs; keep the 7m footprint.
+  Baseline against the 100M Pocket TTS is in `BENCHMARK_100M.md`.
 
 ## 6. Limits
 

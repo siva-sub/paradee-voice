@@ -80,15 +80,15 @@ published.
 
 Added [PHASE6_POCKET_TTS.md](PHASE6_POCKET_TTS.md) and
 [LITERATURE_REVIEW_REAL_CLONING.md](LITERATURE_REVIEW_REAL_CLONING.md), the
-Pocket TTS benchmark results (`results/eval_pocket_{2m,7m,18m}_report.json`,
+Pocket TTS benchmark results (`results/eval_pocket_{2m,7m,larger-baseline}_report.json`,
 `eval_pocket_usercon*` logs) and a working external cloning demo:
 
 - `samples/pocket_tts/` — CC0 LibriVox reference (`yJXnC3u3DhUBQYykKyy6g`,
-  "Mrs Jones" from *Silver Box*, reader Beth Thomas) + 2m/7m/18m Pocket TTS
+  "Mrs Jones" from *Silver Box*, reader Beth Thomas) + 2m/7m/larger-baseline Pocket TTS
   clones; research character-voice demo, **not an impersonation**.
 - `run_pocket_demo.py`, `requirements-pocket.txt`, `scripts/gen_pocket_eval.py`,
   `scripts/eval_generated_identity.py`.
-- Result: Pocket TTS 7m/18m clone real speakers (LCV ECAPA normalized
+- Result: Pocket TTS 7m/larger-baseline clone real speakers (LCV ECAPA normalized
   .531/.570 vs base .015; real .821/.852 vs .002; user .415/.510 with 7.45 s
   reference, ≈.493/.563 with 15.15 s) at WER ~4–6%, UTMOS22 ~4.0–4.3.
   **Pocket TTS weights are official CC-BY-4.0 gated weights and are NOT
@@ -102,7 +102,7 @@ comparison for their own voice are now public:
 
 - `samples/user_voice/` (GitHub + HF model repo + HF Space gallery): 7.45 s and
   15.15 s reference clips, same-words clones (our fine-tuned 7m-LCV, official
-  Pocket TTS 7m/18m), held-out-sentence clones, reference→clone single files,
+  Pocket TTS 7m/larger-baseline), held-out-sentence clones, reference→clone single files,
   and `comparison.html`.
 - Terms/consent: reference recording of the project owner, published for
   research comparison only; do **not** impersonate or reuse this voice,

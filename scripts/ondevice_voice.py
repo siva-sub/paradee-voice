@@ -36,7 +36,10 @@ def _read_audio(path: str, sr: int = 24000):
 
 def _features(y, sr=24000):
     import librosa
-    from paradee_voice.eval_metrics import hnr_diagnostic
+    try:
+        from paradee_voice.eval_metrics import hnr_diagnostic
+    except Exception:
+        hnr_diagnostic = None
     dur = len(y) / sr
     hop = int(0.02 * sr); n = max(1, len(y) // hop)
     rms = np.sqrt(np.mean(y[:n*hop].reshape(n, hop) ** 2, axis=1) + 1e-12)
@@ -52,10 +55,12 @@ def _features(y, sr=24000):
         if hi < len(ac): echo = float(np.max(ac[lo:hi]))
     except Exception:
         pass
-    hnr = 0.0
-    try: hnr = float(hnr_diagnostic(y).get("hnr_2_4khz_db", 0.0))
+    hnr = None
+    try:
+        if hnr_diagnostic is not None:
+            hnr = float(hnr_diagnostic(y).get("hnr_2_4khz_db", 0.0))
     except Exception: pass
-    return {"duration": round(dur, 2), "speech_ratio": round(speech, 2), "clipping": round(clip, 4), "rms_db": round(rms_db, 1), "spectral_flatness": round(flat, 4), "echo_score": round(echo, 2), "hnr_2_4khz_db": round(hnr, 2)}
+    return {"duration": round(dur, 2), "speech_ratio": round(speech, 2), "clipping": round(clip, 4), "rms_db": round(rms_db, 1), "spectral_flatness": round(flat, 4), "echo_score": round(echo, 2), "hnr_2_4khz_db": (round(hnr, 2) if hnr is not None else None)}
 
 
 def gate(y, sr=24000, strict=True, utmos=False, min_seconds=MIN_SECONDS):
@@ -68,7 +73,7 @@ def gate(y, sr=24000, strict=True, utmos=False, min_seconds=MIN_SECONDS):
     if f["speech_ratio"] < 0.40: reasons.append(f"little speech ({f['speech_ratio']*100:.0f}% active); trim silence/noise.")
     if f["spectral_flatness"] > (0.30 if strict else 0.45): reasons.append(f"noisy/reverberant spectrum (flatness {f['spectral_flatness']}); record in a quiet, dry room.")
     if f["echo_score"] > 0.85: reasons.append(f"strong echo/reverb signature (echo {f['echo_score']}); record closer to the mic / add soft furnishings.")
-    if f["hnr_2_4khz_db"] < 1.0: warnings.append(f"low harmonicity ({f['hnr_2_4khz_db']} dB) — breathy/whispery or noisy; use a clear neutral voice for enrolment (or override for whisper style).")
+    if f["hnr_2_4khz_db"] is not None and f["hnr_2_4khz_db"] < 1.0: warnings.append(f"low harmonicity ({f['hnr_2_4khz_db']} dB) — breathy/whispery or noisy; use a clear neutral voice for enrolment (or override for whisper style).")
     if f["rms_db"] < -35: warnings.append(f"very quiet ({f['rms_db']} dB); increase gain.")
     if f["rms_db"] > -10: warnings.append(f"very hot ({f['rms_db']} dB); risk of clipping.")
     if not (RECOMMENDED[0] <= f["duration"] <= RECOMMENDED[1]) and f["duration"] >= min_seconds:
@@ -103,11 +108,17 @@ def _resolve_model_config(config_path: str, out_dir: Path):
     """Make local relative paths absolute so the tool works from any cwd/device."""
     import yaml
     cfg = yaml.safe_load(Path(config_path).read_text())
-    base = ROOT
+    cfg_dir = Path(config_path).resolve().parent if config_path else ROOT
+    def _abs(p):
+        if not p or os.path.isabs(p): return p
+        for base in (cfg_dir, ROOT):
+            cand = (base / p).resolve()
+            if cand.exists(): return str(cand)
+        return str((cfg_dir / p).resolve())
     for k in ("weights_path", "weights_path_without_voice_cloning"):
-        if cfg.get(k) and not os.path.isabs(cfg[k]): cfg[k] = str((base / cfg[k]).resolve())
+        cfg[k] = _abs(cfg.get(k))
     lt = cfg.get("flow_lm", {}).get("lookup_table", {})
-    if lt.get("tokenizer_path") and not os.path.isabs(lt["tokenizer_path"]): lt["tokenizer_path"] = str((base / lt["tokenizer_path"]).resolve())
+    lt["tokenizer_path"] = _abs(lt.get("tokenizer_path"))
     out_dir.mkdir(parents=True, exist_ok=True); p = out_dir / "_model_config_resolved.yaml"
     p.write_text(yaml.safe_dump(cfg, sort_keys=False)); return p
 

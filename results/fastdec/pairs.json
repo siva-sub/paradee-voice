@@ -1,0 +1,42 @@
+[
+ {
+  "label": "news | stock vs ref",
+  "ref": "/data/runs/fastdec/ref_news.wav",
+  "cand": "/data/runs/fastdec/stock_news.wav"
+ },
+ {
+  "label": "news | fast vs ref",
+  "ref": "/data/runs/fastdec/ref_news.wav",
+  "cand": "/data/runs/fastdec/fast_news.wav"
+ },
+ {
+  "label": "old | stock vs ref",
+  "ref": "/data/runs/fastdec/ref_old.wav",
+  "cand": "/data/runs/fastdec/stock_old.wav"
+ },
+ {
+  "label": "old | fast vs ref",
+  "ref": "/data/runs/fastdec/ref_old.wav",
+  "cand": "/data/runs/fastdec/fast_old.wav"
+ },
+ {
+  "label": "sg | stock vs ref",
+  "ref": "/data/runs/fastdec/ref_sg.wav",
+  "cand": "/data/runs/fastdec/stock_sg.wav"
+ },
+ {
+  "label": "sg | fast vs ref",
+  "ref": "/data/runs/fastdec/ref_sg.wav",
+  "cand": "/data/runs/fastdec/fast_sg.wav"
+ },
+ {
+  "label": "user | stock vs ref",
+  "ref": "/data/runs/fastdec/ref_user.wav",
+  "cand": "/data/runs/fastdec/stock_user.wav"
+ },
+ {
+  "label": "user | fast vs ref",
+  "ref": "/data/runs/fastdec/ref_user.wav",
+  "cand": "/data/runs/fastdec/fast_user.wav"
+ }
+]

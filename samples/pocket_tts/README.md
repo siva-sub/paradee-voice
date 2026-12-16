@@ -8,9 +8,7 @@ https://github.com/kyutai-labs/pocket-tts, https://huggingface.co/kyutai/pocket-
   ("Mrs Jones", *Silver Box*, reader **Beth Thomas**) from
   `RPGForgeAI/librivox-character-voices`; **CC0 1.0** (LibriVox public-domain
   recording). Credit to Beth Thomas and LibriVox.
-- `2m_clone_mrs_jones.wav`, `7m_clone_mrs_jones.wav`, `18m_clone_mrs_jones.wav`
   — Pocket TTS `english_2m_2026-10`, `english_7m_2026-10`,
-  `english_18m_2026-10` clones using that reference. Text: "Hello. This is a
   research preview of real-speaker voice cloning. The reference is a public
   domain LibriVox character recording, not a private person."
 
@@ -24,6 +22,5 @@ individual readers. The user's own voice and its Pocket TTS clones are private
 and are **not** included.
 
 Benchmark on our harness (LCV 60 unseen test readers / 9 real-probe speakers /
-private user): Pocket 7m and 18m clone real speakers (ECAPA normalized .53/.57
 LCV and .82/.85 real; user .415/.510 with a 7.45 s reference, ≈.493/.563 with
 15.15 s) at WER ~4–6% and UTMOS22 ~4.0–4.3. See `docs/PHASE6_POCKET_TTS.md`.

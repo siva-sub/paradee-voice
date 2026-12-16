@@ -14,9 +14,9 @@
   "wavlm": 0.826
  },
  {
-  "label": "d_news_00 | official18m clone vs target voice",
+  "label": "d_news_00 | larger_baseline clone vs target voice",
   "ref": "/data/runs/clone_direction/ref_news_target.wav",
-  "cand": "/data/runs/clone_direction/official18m__d_news_00.wav",
+  "cand": "/data/runs/clone_direction/larger_baseline__d_news_00.wav",
   "ecapa": 0.524,
   "wavlm": 0.945
  },
@@ -35,9 +35,9 @@
   "wavlm": 0.726
  },
  {
-  "label": "d_news_01 | official18m clone vs target voice",
+  "label": "d_news_01 | larger_baseline clone vs target voice",
   "ref": "/data/runs/clone_direction/ref_news_target.wav",
-  "cand": "/data/runs/clone_direction/official18m__d_news_01.wav",
+  "cand": "/data/runs/clone_direction/larger_baseline__d_news_01.wav",
   "ecapa": 0.391,
   "wavlm": 0.848
  },
@@ -56,9 +56,9 @@
   "wavlm": 0.733
  },
  {
-  "label": "d_news_02 | official18m clone vs target voice",
+  "label": "d_news_02 | larger_baseline clone vs target voice",
   "ref": "/data/runs/clone_direction/ref_news_target.wav",
-  "cand": "/data/runs/clone_direction/official18m__d_news_02.wav",
+  "cand": "/data/runs/clone_direction/larger_baseline__d_news_02.wav",
   "ecapa": 0.314,
   "wavlm": 0.759
  },
@@ -77,9 +77,9 @@
   "wavlm": 0.65
  },
  {
-  "label": "d_news_03 | official18m clone vs target voice",
+  "label": "d_news_03 | larger_baseline clone vs target voice",
   "ref": "/data/runs/clone_direction/ref_news_target.wav",
-  "cand": "/data/runs/clone_direction/official18m__d_news_03.wav",
+  "cand": "/data/runs/clone_direction/larger_baseline__d_news_03.wav",
   "ecapa": 0.344,
   "wavlm": 0.832
  },
@@ -98,9 +98,9 @@
   "wavlm": 0.667
  },
  {
-  "label": "d_news_04 | official18m clone vs target voice",
+  "label": "d_news_04 | larger_baseline clone vs target voice",
   "ref": "/data/runs/clone_direction/ref_news_target.wav",
-  "cand": "/data/runs/clone_direction/official18m__d_news_04.wav",
+  "cand": "/data/runs/clone_direction/larger_baseline__d_news_04.wav",
   "ecapa": 0.337,
   "wavlm": 0.665
  },
@@ -119,9 +119,9 @@
   "wavlm": 0.902
  },
  {
-  "label": "d_news_05 | official18m clone vs target voice",
+  "label": "d_news_05 | larger_baseline clone vs target voice",
   "ref": "/data/runs/clone_direction/ref_news_target.wav",
-  "cand": "/data/runs/clone_direction/official18m__d_news_05.wav",
+  "cand": "/data/runs/clone_direction/larger_baseline__d_news_05.wav",
   "ecapa": 0.469,
   "wavlm": 0.843
  },
@@ -140,9 +140,9 @@
   "wavlm": 0.854
  },
  {
-  "label": "d_sg_00 | official18m clone vs target voice",
+  "label": "d_sg_00 | larger_baseline clone vs target voice",
   "ref": "/data/runs/clone_direction/ref_sg_target.wav",
-  "cand": "/data/runs/clone_direction/official18m__d_sg_00.wav",
+  "cand": "/data/runs/clone_direction/larger_baseline__d_sg_00.wav",
   "ecapa": 0.151,
   "wavlm": 0.861
  },
@@ -161,9 +161,9 @@
   "wavlm": 0.777
  },
  {
-  "label": "d_sg_01 | official18m clone vs target voice",
+  "label": "d_sg_01 | larger_baseline clone vs target voice",
   "ref": "/data/runs/clone_direction/ref_sg_target.wav",
-  "cand": "/data/runs/clone_direction/official18m__d_sg_01.wav",
+  "cand": "/data/runs/clone_direction/larger_baseline__d_sg_01.wav",
   "ecapa": 0.019,
   "wavlm": 0.709
  },
@@ -182,9 +182,9 @@
   "wavlm": 0.821
  },
  {
-  "label": "d_sg_02 | official18m clone vs target voice",
+  "label": "d_sg_02 | larger_baseline clone vs target voice",
   "ref": "/data/runs/clone_direction/ref_sg_target.wav",
-  "cand": "/data/runs/clone_direction/official18m__d_sg_02.wav",
+  "cand": "/data/runs/clone_direction/larger_baseline__d_sg_02.wav",
   "ecapa": 0.075,
   "wavlm": 0.826
  },
@@ -203,9 +203,9 @@
   "wavlm": 0.808
  },
  {
-  "label": "d_sg_03 | official18m clone vs target voice",
+  "label": "d_sg_03 | larger_baseline clone vs target voice",
   "ref": "/data/runs/clone_direction/ref_sg_target.wav",
-  "cand": "/data/runs/clone_direction/official18m__d_sg_03.wav",
+  "cand": "/data/runs/clone_direction/larger_baseline__d_sg_03.wav",
   "ecapa": 0.07,
   "wavlm": 0.794
  },
@@ -224,9 +224,9 @@
   "wavlm": 0.719
  },
  {
-  "label": "d_sg_04 | official18m clone vs target voice",
+  "label": "d_sg_04 | larger_baseline clone vs target voice",
   "ref": "/data/runs/clone_direction/ref_sg_target.wav",
-  "cand": "/data/runs/clone_direction/official18m__d_sg_04.wav",
+  "cand": "/data/runs/clone_direction/larger_baseline__d_sg_04.wav",
   "ecapa": 0.033,
   "wavlm": 0.841
  },
@@ -245,9 +245,9 @@
   "wavlm": 0.654
  },
  {
-  "label": "d_sg_05 | official18m clone vs target voice",
+  "label": "d_sg_05 | larger_baseline clone vs target voice",
   "ref": "/data/runs/clone_direction/ref_sg_target.wav",
-  "cand": "/data/runs/clone_direction/official18m__d_sg_05.wav",
+  "cand": "/data/runs/clone_direction/larger_baseline__d_sg_05.wav",
   "ecapa": 0.119,
   "wavlm": 0.775
  }

@@ -14,25 +14,31 @@ import numpy as np, soundfile as sf, torch
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", default="english_18m_2026-10")
+    ap.add_argument("--model", default="english_2026-10")
     ap.add_argument("--name", default="")
     ap.add_argument("--out", default="")
     ap.add_argument("--lcv-limit", type=int, default=60)
     ap.add_argument("--lcv-targets", type=int, default=5)
-    ap.add_argument("--real-targets", type=int, default=20)
     ap.add_argument("--refs-dir", default="/tmp/pocket_eval/refs")
     ap.add_argument("--no-real", action="store_true")
+    ap.add_argument("--real-speakers", default="3752,2803,2086,251")
+    ap.add_argument("--real-targets", type=int, default=5)
+    ap.add_argument("--config", default="", help="local Pocket TTS model config YAML (for our fine-tuned weights)")
     ap.add_argument("--seed", type=int, default=1234)
     args = ap.parse_args()
     name = args.name or args.model.replace("english_", "").replace("_2026-10", "")
     out = Path(args.out or f"/tmp/pocket_eval/{name}")
     refs = Path(args.refs_dir)
-    held = [json.loads(l) for l in open("/data/runs/real_speaker_probe/data/heldout_targets.jsonl")] if Path("/data/runs/real_speaker_probe/data/heldout_targets.jsonl").exists() else [json.loads(l) for l in open("results/real_speaker_probe/data/heldout_targets.jsonl")]
+    hp = Path("/data/runs/real_speaker_probe/data/heldout_targets.jsonl")
+    if not hp.exists(): hp = Path("results/real_speaker_probe/data/heldout_targets.jsonl")
+    held = [json.loads(l) for l in open(hp)]
     texts = [r["text"] for r in held]
     from pocket_tts import TTSModel
     from huggingface_hub import hf_hub_download
     # LCV test refs (first 6 s of the CC0 clip = prepared ref_0)
-    sel = json.load(open("results/lcv/selection.json"))
+    sp = Path("/data/runs/lcv/selection.json")
+    if not sp.exists(): sp = Path("results/lcv/selection.json")
+    sel = json.load(open(sp))
     rows = sel["rows"]["test"][: args.lcv_limit]
     (refs / "lcv").mkdir(parents=True, exist_ok=True)
     lcv_refs = {}
@@ -47,15 +53,13 @@ def main():
         lcv_refs[r["id"]] = str(p)
     # real speakers
     real_refs = {}
-    for s in ["3752", "2803", "2086", "2035", "5895", "1988"]:
-        p = Path(f"results/real_speaker_probe/data/refs/{s}/ref_main.wav")
-        if p.exists(): real_refs[s] = str(p)
-    for s in ["251", "6345"]:
-        p = Path(f"results/real_extra/{s}/ref_main.wav")
-        if p.exists(): real_refs[s] = str(p)
-    if Path("results/private_voice/ref_main.wav").exists(): real_refs["siva"] = "results/private_voice/ref_main.wav"
+    for s in [x.strip() for x in args.real_speakers.split(",") if x.strip()]:
+        for p in [Path(f"/data/runs/real_speaker_probe/data/refs/{s}/ref_main.wav"), Path(f"results/real_speaker_probe/data/refs/{s}/ref_main.wav"), Path(f"/data/runs/real_extra/{s}/ref_main.wav"), Path(f"results/real_extra/{s}/ref_main.wav")]:
+            if p.exists(): real_refs[s] = str(p); break
     print("model", args.model, "name", name, "lcv", len(lcv_refs), "real", len(real_refs), "out", out, flush=True)
-    t0 = time.time(); model = TTSModel.load_model(language=args.model); print("loaded", round(time.time() - t0, 1), "s", flush=True)
+    t0 = time.time()
+    model = TTSModel.load_model(config=args.config) if args.config else TTSModel.load_model(language=args.model)
+    print("loaded", round(time.time() - t0, 1), "s", flush=True)
     # LCV
     for vi, (cid, refp) in enumerate(lcv_refs.items()):
         d = out / "lcv" / cid; d.mkdir(parents=True, exist_ok=True)
