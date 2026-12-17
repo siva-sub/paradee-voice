@@ -15,6 +15,8 @@ used as a multilingual cloner**. This is expected from the compute/data availabl
 45k-step teacher-answer backbone distillation + 100k-step head; gabrione used 15k steps on MLS/FLEURS/Common Voice;
 we used 19 h, 2000 teacher steps and 2000 ordinary fine-tune steps after an aggressive PCA prune.
 
+> **Teardown (2026-12-17):** all Modal Volumes were deleted and all Modal apps are stopped (0 running containers). Modal bills Volumes at $0.09/GiB-month after the included 1 TiB/month (per modal.com/pricing, checked 2026-12-17); stopped apps/containers do not accrue compute. Published artifacts remain on Hugging Face and GitHub; only Modal storage was removed.
+
 ## 1. Teacher extension (24-layer)
 
 - **Base:** `gabrione/pocket-tts-phonemes-multilang` (`eu14-s9-15000`), CC-BY-4.0; 24-layer FlowLM (d_model 1024,
